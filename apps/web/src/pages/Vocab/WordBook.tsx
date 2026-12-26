@@ -10,6 +10,7 @@ import {
 } from '@daily-learning/shared';
 import { useState } from 'react';
 import { useRemoveWord, useVocabList } from '../../api/hooks';
+import { AddWordForm, type AddWordFormProps } from './AddWordForm';
 import styles from './VocabPage.module.css';
 
 const SOURCES: { value: VocabSource | 'all'; label: string }[] = [
@@ -24,20 +25,35 @@ export interface WordBookProps {
   /** Review this word now. */
   onPick: (wordId: number) => void;
   onRemoved: (wordId: number) => void;
+  /** A word was added: generate its audio. */
+  onAdded: AddWordFormProps['onAdded'];
+  audio: AddWordFormProps['audio'];
 }
 
-export function WordBook({ currentId, onPick, onRemoved }: WordBookProps) {
+export function WordBook({ currentId, onPick, onRemoved, onAdded, audio }: WordBookProps) {
   const [source, setSource] = useState<VocabSource | 'all'>('all');
   const [status, setStatus] = useState<VocabStatus | 'all'>('all');
   const [confirmId, setConfirmId] = useState<number | null>(null);
+  const [adding, setAdding] = useState(false);
   const list = useVocabList({ source, status });
   const remove = useRemoveWord();
 
   return (
     <aside className={styles.book} aria-labelledby="word-book-title">
-      <h2 id="word-book-title" className={styles.h2}>
-        Sổ từ của tôi
-      </h2>
+      <div className={styles.bookHead}>
+        <h2 id="word-book-title" className={styles.h2}>
+          Sổ từ của tôi
+        </h2>
+        <button
+          type="button"
+          className={styles.textButton}
+          aria-expanded={adding}
+          onClick={() => setAdding(!adding)}
+        >
+          {adding ? 'Đóng' : 'Thêm từ'}
+        </button>
+      </div>
+      {adding && <AddWordForm onAdded={onAdded} audio={audio} />}
       <div role="group" aria-label="Lọc theo nguồn" className={styles.chips}>
         {SOURCES.map((s) => (
           <button
@@ -77,7 +93,7 @@ export function WordBook({ currentId, onPick, onRemoved }: WordBookProps) {
       ) : list.data.items.length === 0 ? (
         <p className={styles.muted}>
           {source === 'all' && status === 'all'
-            ? 'Chưa có từ nào. Bấm "Lưu vào sổ từ để ôn" khi đọc hoặc nghe bài.'
+            ? 'Chưa có từ nào. Bấm "Thêm từ", hoặc "Lưu vào sổ từ để ôn" khi đọc hoặc nghe bài.'
             : 'Không có từ nào khớp bộ lọc.'}
         </p>
       ) : (

@@ -25,10 +25,11 @@ export function playWord(card: ReviewCardDto): boolean {
   return true;
 }
 
-/** Play the example sentence from the lesson audio; false when it has none. */
+/** Play the example sentence; false when it has none. */
 export function playExample(card: ReviewCardDto): boolean {
   const a = card.exampleAudio;
   if (!a) return false;
-  playClip(a.url, a.startMs, a.endMs);
+  if (a.endMs === null) playUrl(a.url);
+  else playClip(a.url, a.startMs, a.endMs);
   return true;
 }

@@ -87,9 +87,10 @@ const book: VocabListResponse = {
 
 interface Setup {
   due: DueReviewsResponse;
+  audioFails?: boolean;
 }
 
-function renderPage({ due }: Setup) {
+function renderPage({ due, audioFails = false }: Setup) {
   const calls: { method: string; url: string; body: unknown }[] = [];
   let current = due;
   const fetchMock = vi.fn((url: string, init?: RequestInit) => {
@@ -150,6 +151,16 @@ function renderPage({ due }: Setup) {
         counts: current.counts,
       };
       return json(res);
+    }
+    if (url === '/api/vocab' && method === 'POST') return json({ wordId: 9, lemma: body.word });
+    if (url === '/api/vocab/9/audio') {
+      return audioFails
+        ? Promise.resolve(
+            new Response(JSON.stringify({ error: 'tts_failed', message: 'Không tạo được' }), {
+              status: 502,
+            }),
+          )
+        : json({ wordId: 9 });
     }
     if (url.startsWith('/api/vocab/') && method === 'DELETE')
       return json({ wordId: 1, senseId: null, saved: false });
@@ -494,5 +505,54 @@ describe('VocabPage accessibility', () => {
     await expectNoAxeViolations();
     await user.click(screen.getByRole('button', { name: 'Phím tắt' }));
     await expectNoAxeViolations();
+  });
+});
+
+describe('adding a word', () => {
+  async function addWord() {
+    const user = userEvent.setup();
+    await user.click(await screen.findByRole('button', { name: 'Thêm từ' }));
+    const form = screen.getByRole('form', { name: 'Thêm từ' });
+    const save = within(form).getByRole('button', { name: 'Lưu vào sổ từ' });
+    expect(save).toBeDisabled();
+    await user.type(within(form).getByLabelText('Từ'), 'reluctant');
+    await user.type(within(form).getByLabelText('Nghĩa'), 'miễn cưỡng');
+    await user.type(within(form).getByLabelText('Câu ví dụ'), 'She was reluctant to leave.');
+    await user.click(save);
+    return form;
+  }
+
+  it('saves the word, then generates its audio', async () => {
+    const { calls, container } = renderPage({ due: twoCards });
+    const form = await addWord();
+    expect(await within(form).findByText('Đã thêm "reluctant" kèm âm thanh.')).toBeVisible();
+    expect(calls.filter((c) => c.method === 'POST')).toEqual([
+      {
+        method: 'POST',
+        url: '/api/vocab',
+        body: {
+          word: 'reluctant',
+          meaningVi: 'miễn cưỡng',
+          example: 'She was reluctant to leave.',
+        },
+      },
+      { method: 'POST', url: '/api/vocab/9/audio', body: undefined },
+    ]);
+    expect(within(form).getByLabelText('Từ')).toHaveValue('');
+    expect(within(form).getByLabelText('Từ')).toHaveFocus();
+    await expectNoAxeViolations(container);
+  });
+
+  it('reports failed audio and offers to generate it from the card', async () => {
+    const { calls } = renderPage({
+      due: { ...twoCards, cards: [card(9, 'reluctant', { audioMissing: true })] },
+      audioFails: true,
+    });
+    const form = await addWord();
+    expect(await within(form).findByRole('alert')).toHaveTextContent('Không tạo được');
+    await userEvent.click(screen.getByRole('button', { name: 'Tạo âm thanh' }));
+    await waitFor(() =>
+      expect(calls.filter((c) => c.url === '/api/vocab/9/audio')).toHaveLength(2),
+    );
   });
 });

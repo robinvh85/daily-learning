@@ -58,7 +58,11 @@ export const Flashcard = forwardRef<FlashcardHandle, FlashcardProps>(function Fl
                 ? `Nghe phát âm ${card.lemma}`
                 : `Nghe phát âm ${card.lemma} (chưa có audio)`
             }
-            title={card.audioUrl ? undefined : 'Chưa có audio: chạy npm run content:tts-words'}
+            title={
+              card.audioUrl || card.audioMissing
+                ? undefined
+                : 'Chưa có audio: chạy npm run content:tts-words'
+            }
             disabled={!card.audioUrl}
             onClick={() => playWord(card)}
           >
@@ -75,7 +79,9 @@ export const Flashcard = forwardRef<FlashcardHandle, FlashcardProps>(function Fl
                 type="button"
                 className={styles.speaker}
                 aria-label="Nghe câu ví dụ"
-                title="Nghe câu ví dụ trong bài"
+                title={
+                  card.exampleAudio.endMs === null ? 'Nghe câu ví dụ' : 'Nghe câu ví dụ trong bài'
+                }
                 onClick={() => playExample(card)}
               >
                 <SpeakerIcon />
@@ -89,7 +95,7 @@ export const Flashcard = forwardRef<FlashcardHandle, FlashcardProps>(function Fl
               <span lang="en">{card.ipaUs}</span>
               {card.pos && (
                 <>
-                  {' · '}
+                  {card.ipaUs && ' · '}
                   <span className={styles.pos}>{posLabel(card.pos)}</span>
                 </>
               )}

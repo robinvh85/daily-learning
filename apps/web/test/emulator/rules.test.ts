@@ -113,6 +113,22 @@ describe('firestore.rules', () => {
     );
   });
 
+  it('lets learners read the TTS config, never write it, and validates word audio', async () => {
+    const l = await learner();
+    const stranger = await learner({ learner: false });
+    const config = (x: Learner) => doc(x.db, 'config', 'tts');
+    await getDoc(config(l));
+    await denied(getDoc(config(stranger)));
+    await denied(setDoc(config(l), { apiKey: 'x' }));
+    await denied(
+      setDoc(doc(l.db, 'users', l.uid, 'wordAudio', 'run'), {
+        exampleText: 'I run.',
+        word: null,
+        example: 'not bytes',
+      }),
+    );
+  });
+
   it('validates the profile and saved word cards', async () => {
     const l = await learner();
     await denied(

@@ -8,11 +8,13 @@
  * | `users/{uid}/grammarProgress/{slug}`  | status, step, score of a grammar point         |
  * | `users/{uid}/grammarCards/{slug}`     | FSRS card of a completed grammar point         |
  * | `users/{uid}/words/{lemma}`           | a saved word and its FSRS card                 |
+ * | `users/{uid}/wordAudio/{lemma}`       | generated audio of a word the learner added    |
  * | `users/{uid}/dailyActivity/{date}`    | study seconds, lessons and reviews of a day    |
  * | `users/{uid}/answers/{auto}`          | every answer (write-only log)                  |
  * | `users/{uid}/reviewLogs/{auto}`       | every rating (write-only log)                  |
  *
- * The first six are small (one user) and kept in memory by snapshot listeners, so screens are
+ * All but the logs and `wordAudio` (read when a card needs it) are small (one user) and kept in
+ * memory by snapshot listeners, so screens are
  * computed locally and a refetch costs no Firestore reads. Writes go through the same listeners
  * (Firestore applies local writes to them at once), so the next read sees them.
  *
@@ -26,9 +28,10 @@ import {
 } from '@daily-learning/shared';
 import {
   addDoc,
+  Bytes,
   collection,
-  deleteDoc,
   doc,
+  getDoc,
   increment,
   onSnapshot,
   setDoc,
@@ -44,6 +47,7 @@ import {
 } from 'firebase/firestore';
 import type { CardColumns, ReviewResult } from './logic/srs';
 import { localDate } from './logic/srs';
+import type { TtsWebConfig } from './tts';
 
 export interface Profile {
   displayName: string;
@@ -59,12 +63,27 @@ export interface ProgressDoc {
   updatedAt: Date;
 }
 
+/** What the learner typed for a word they added themselves. */
+export interface CustomWord {
+  meaningVi: string;
+  example: string;
+}
+
+/** Playable URLs (`blob:`) of a word the learner added. */
+export interface WordAudio {
+  /** Null when the dictionary already has the pronunciation. */
+  wordUrl: string | null;
+  exampleUrl: string;
+}
+
 export interface SavedWordDoc extends CardColumns {
   lemma: string;
   /** Saved sense key (null → first sense). */
   sense: string | null;
   /** Slug of the lesson the word was saved from. */
   sourceLesson: string | null;
+  /** Set when the learner added the word; replaces the dictionary meaning and example. */
+  custom: CustomWord | null;
   createdAt: Date;
 }
 
@@ -119,6 +138,9 @@ function readWord(d: DocumentData): SavedWordDoc {
     lemma: String(d.lemma),
     sense: typeof d.sense === 'string' ? d.sense : null,
     sourceLesson: typeof d.sourceLesson === 'string' ? d.sourceLesson : null,
+    custom: d.custom
+      ? { meaningVi: String(d.custom.meaningVi), example: String(d.custom.example) }
+      : null,
     due: toDate(d.due) ?? new Date(0),
     stability: num(d.stability),
     difficulty: num(d.difficulty),
@@ -172,6 +194,9 @@ export class UserStore {
   readonly words = new Map<string, SavedWordDoc>();
   /** Keyed by local date `YYYY-MM-DD`. */
   readonly activity = new Map<string, ActivityDoc>();
+
+  /** Loaded audio, keyed by lemma. */
+  private readonly audio = new Map<string, WordAudio & { example: string }>();
 
   private readonly unsubscribe: Unsubscribe[] = [];
   /**
@@ -281,6 +306,7 @@ export class UserStore {
 
   dispose(): void {
     for (const u of this.unsubscribe.splice(0)) u();
+    for (const lemma of [...this.audio.keys()]) this.forgetAudio(lemma);
   }
 
   private ref(...path: string[]) {
@@ -395,13 +421,68 @@ export class UserStore {
       lemma: w.lemma,
       sense: w.sense,
       sourceLesson: w.sourceLesson,
+      ...(w.custom ? { custom: { ...w.custom } } : {}),
       ...cardFields(w),
       createdAt: Timestamp.fromDate(w.createdAt),
     });
   }
 
   async removeWord(lemma: string): Promise<void> {
-    await deleteDoc(this.ref('words', wordDocId(lemma)));
+    const batch = writeBatch(this.db);
+    batch.delete(this.ref('words', wordDocId(lemma)));
+    if (this.words.get(lemma)?.custom) batch.delete(this.ref('wordAudio', wordDocId(lemma)));
+    this.forgetAudio(lemma);
+    await batch.commit();
+  }
+
+  private forgetAudio(lemma: string): void {
+    const a = this.audio.get(lemma);
+    if (!a) return;
+    if (a.wordUrl) URL.revokeObjectURL(a.wordUrl);
+    URL.revokeObjectURL(a.exampleUrl);
+    this.audio.delete(lemma);
+  }
+
+  private keepAudio(lemma: string, example: string, word: Uint8Array | null, clip: Uint8Array) {
+    this.forgetAudio(lemma);
+    const url = (b: Uint8Array) =>
+      URL.createObjectURL(new Blob([b as Uint8Array<ArrayBuffer>], { type: 'audio/mpeg' }));
+    const a = { example, wordUrl: word && url(word), exampleUrl: url(clip) };
+    this.audio.set(lemma, a);
+    return a;
+  }
+
+  /** Generated audio of an added word, or null when there is none for this example sentence. */
+  async wordAudio(lemma: string, example: string): Promise<WordAudio | null> {
+    const loaded = this.audio.get(lemma);
+    if (loaded?.example === example) return loaded;
+    const d = (await getDoc(this.ref('wordAudio', wordDocId(lemma)))).data();
+    if (!d || d.exampleText !== example || !(d.example instanceof Bytes)) return null;
+    // Another call may have loaded it meanwhile: keep its URLs valid.
+    const now = this.audio.get(lemma);
+    if (now?.example === example) return now;
+    const word = d.word instanceof Bytes ? d.word.toUint8Array() : null;
+    return this.keepAudio(lemma, example, word, d.example.toUint8Array());
+  }
+
+  async saveWordAudio(
+    lemma: string,
+    example: string,
+    word: Uint8Array | null,
+    clip: Uint8Array,
+  ): Promise<void> {
+    await setDoc(this.ref('wordAudio', wordDocId(lemma)), {
+      exampleText: example,
+      word: word && Bytes.fromUint8Array(word),
+      example: Bytes.fromUint8Array(clip),
+    });
+    this.keepAudio(lemma, example, word, clip);
+  }
+
+  /** `config/tts`, or null when audio generation is not set up (`npm run tts:web-key`). */
+  async ttsConfig(): Promise<TtsWebConfig | null> {
+    const snap = await getDoc(doc(this.db, 'config', 'tts'));
+    return snap.exists() ? (snap.data() as TtsWebConfig) : null;
   }
 
   async postponeWord(lemma: string, due: Date): Promise<void> {

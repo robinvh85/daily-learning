@@ -4,6 +4,7 @@ import { ApiRequestError } from '../../src/api/errors';
 import * as g from '../../src/backend/grammarHandlers';
 import * as h from '../../src/backend/handlers';
 import { localDate } from '../../src/backend/logic/srs';
+import type { TtsWebConfig } from '../../src/backend/tts';
 import { newLearner, reopen, repoContent, type Learner } from './helpers';
 
 const learners: Learner[] = [];
@@ -299,6 +300,88 @@ describe('vocabulary and reviews', () => {
     const { card } = await h.getReviewCard(l.ctx, wordId);
     expect(card.exampleAudio).not.toBeNull();
     expect(ex[1].map((e) => e.textEn)).toContain(card.example);
+  });
+});
+
+describe('words added by the learner', () => {
+  const body = {
+    word: '  Serendipity ',
+    meaningVi: 'sự tình cờ may mắn',
+    example: 'Meeting her was pure serendipity.',
+  };
+  const config: TtsWebConfig = {
+    apiKey: 'k',
+    voice: { name: 'en-US-Chirp3-HD-Kore', speakingRate: null },
+  };
+  function withTts(l: Learner) {
+    const texts: string[] = [];
+    l.store.ttsConfig = async () => config;
+    l.ctx.synthesize = async (text) => {
+      texts.push(text);
+      return new TextEncoder().encode(text);
+    };
+    return texts;
+  }
+  const textAt = async (url: string) => (await fetch(url)).text();
+
+  it('adds a word outside the dictionary, with generated audio that survives a reload', async () => {
+    const l = await learner(T0);
+    const texts = withTts(l);
+    const { wordId, lemma } = await h.addWord(l.ctx, body);
+    expect(lemma).toBe('Serendipity');
+    const before = (await h.dueReviews(l.ctx)).cards[0]!;
+    expect(before).toMatchObject({
+      wordId,
+      meaningVi: body.meaningVi,
+      example: body.example,
+      audioUrl: null,
+      exampleAudio: null,
+      audioMissing: true,
+    });
+
+    await h.generateWordAudio(l.ctx, wordId);
+    await h.generateWordAudio(l.ctx, wordId); // already there: nothing sent again
+    expect(texts).toEqual(['Serendipity', body.example]);
+
+    const store = await reopen(l);
+    const { card } = await h.getReviewCard({ ...l.ctx, store }, wordId);
+    expect(card.audioMissing).toBe(false);
+    expect(await textAt(card.audioUrl!)).toBe('Serendipity');
+    expect(await textAt(card.exampleAudio!.url)).toBe(body.example);
+
+    await h.submitReview(l.ctx, wordId, 3);
+    expect((await h.listVocab(l.ctx, {})).items[0]).toMatchObject({ wordId, status: 'learning' });
+
+    await expectStatus(h.addWord(l.ctx, { ...body, word: 'serendipity' }), 409);
+    await h.removeWord(l.ctx, wordId);
+    expect((await h.listVocab(l.ctx, {})).items).toEqual([]);
+    expect((await getDocs(collection(l.db, 'users', l.uid, 'wordAudio'))).size).toBe(0);
+    store.dispose();
+  });
+
+  it('uses the dictionary entry and pronunciation of a known word', async () => {
+    const l = await learner(T0);
+    const texts = withTts(l);
+    const { wordId, lemma } = await h.addWord(l.ctx, { ...body, word: 'Account' });
+    expect({ wordId, lemma }).toEqual({ wordId: wordOf('account').id, lemma: 'account' });
+    await h.generateWordAudio(l.ctx, wordId);
+    expect(texts).toEqual([body.example]);
+    const { card } = await h.getReviewCard(l.ctx, wordId);
+    expect(card).toMatchObject({
+      audioUrl: wordOf('account').audioUrl,
+      ipaUs: wordOf('account').ipaUs,
+      meaningVi: body.meaningVi,
+      example: body.example,
+    });
+  });
+
+  it('keeps the word when audio fails, and rejects missing texts', async () => {
+    const l = await learner(T0);
+    await expectStatus(h.addWord(l.ctx, { ...body, example: '  ' }), 400);
+    const { wordId } = await h.addWord(l.ctx, body);
+    l.store.ttsConfig = async () => null;
+    await expectStatus(h.generateWordAudio(l.ctx, wordId), 503);
+    expect((await h.getReviewCard(l.ctx, wordId)).card.audioMissing).toBe(true);
   });
 });
 

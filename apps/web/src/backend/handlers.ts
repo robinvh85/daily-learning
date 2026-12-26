@@ -3,13 +3,16 @@
  * (`content.ts`) and the learner's Firestore data (`userStore.ts`). Every function returns the
  * response type of its `/api/*` path in `@daily-learning/shared/api`.
  */
-import { HEARTBEAT_MAX_SECONDS } from '@daily-learning/shared/api';
+import { CUSTOM_WORD_LIMITS, HEARTBEAT_MAX_SECONDS } from '@daily-learning/shared/api';
 import type {
+  AddWordBody,
+  AddWordResponse,
   AnswerBody,
   AnswerResponse,
   CardStateDto,
   DashboardResponse,
   DueReviewsResponse,
+  GenerateAudioResponse,
   HeartbeatResponse,
   LessonDetailResponse,
   LessonListQuery,
@@ -56,12 +59,14 @@ import {
   vocabStatus,
 } from './logic/srs';
 import { computeStreak, weekMinutes } from './logic/streak';
+import type { Synthesize } from './tts';
 import type { ProgressDoc, SavedWordDoc, UserStore } from './userStore';
 
 export interface BackendContext {
   content: ContentStore;
   store: UserStore;
   now: () => Date;
+  synthesize: Synthesize;
 }
 
 const notFound = (what: string) => new ApiRequestError(404, 'not_found', `${what} not found`);
@@ -102,17 +107,62 @@ function sourceLessonDto(l: CatalogLesson | undefined): SourceLessonDto | null {
   return l ? { id: l.id, slug: l.slug, kind: l.kind, title: l.title } : null;
 }
 
-/** A saved word joined with the dictionary (null when the word left the dictionary). */
 interface SavedWord {
   doc: SavedWordDoc;
   word: CatalogWord;
-  /** The saved sense, or the first sense. */
+  /** The learner's own meaning, the saved sense, or the first sense. */
   sense: CatalogWord['senses'][number] | null;
   sourceLesson: CatalogLesson | undefined;
 }
 
+/**
+ * Id of an added word that is not in the dictionary: a hash of the lemma (cyrb53) in
+ * [2^48, 2^49), above every id of the content files.
+ */
+export function customWordId(lemma: string): number {
+  let a = 0xdeadbeef;
+  let b = 0x41c6ce57;
+  for (let i = 0; i < lemma.length; i++) {
+    const c = lemma.charCodeAt(i);
+    a = Math.imul(a ^ c, 2654435761);
+    b = Math.imul(b ^ c, 1597334677);
+  }
+  a = Math.imul(a ^ (a >>> 16), 2246822507) ^ Math.imul(b ^ (b >>> 13), 3266489909);
+  b = Math.imul(b ^ (b >>> 16), 2246822507) ^ Math.imul(a ^ (a >>> 13), 3266489909);
+  return 2 ** 48 + (b & 0xffff) * 2 ** 32 + (a >>> 0);
+}
+
+/**
+ * Join a saved word with the dictionary. A word the learner added needs no dictionary entry; null
+ * for any other word that left the dictionary.
+ */
 function joinSaved(index: ContentIndex, doc: SavedWordDoc): SavedWord | null {
-  const word = index.wordByLemma.get(doc.lemma);
+  const entry = index.wordByLemma.get(doc.lemma);
+  if (doc.custom) {
+    const id = entry?.id ?? customWordId(doc.lemma);
+    const sense = {
+      id,
+      key: 'custom',
+      pos: '',
+      meaningVi: doc.custom.meaningVi,
+      definitionEn: '',
+      collocations: [],
+      example: doc.custom.example,
+    };
+    const word: CatalogWord = entry ?? {
+      id,
+      lemma: doc.lemma,
+      ipaUs: '',
+      cefr: 'A2',
+      isPhrase: doc.lemma.includes(' '),
+      status: 'draft',
+      audioUrl: null,
+      oxford3000: false,
+      senses: [sense],
+    };
+    return { doc, word, sense, sourceLesson: undefined };
+  }
+  const word = entry;
   if (!word) return null;
   return {
     doc,
@@ -132,9 +182,7 @@ function savedWords(index: ContentIndex, store: UserStore): SavedWord[] {
 }
 
 function savedById(index: ContentIndex, store: UserStore, wordId: number): SavedWord {
-  const word = index.wordById.get(wordId);
-  const doc = word && store.words.get(word.lemma);
-  const s = doc && joinSaved(index, doc);
+  const s = savedWords(index, store).find((x) => x.word.id === wordId);
   if (!s) throw notFound(`Saved word ${wordId}`);
   return s;
 }
@@ -326,16 +374,83 @@ export async function saveWord(
     lemma: word.lemma,
     sense: sense?.key ?? null,
     sourceLesson: source?.slug ?? null,
+    custom: null,
     ...newCardColumns(t),
     createdAt: t,
   });
   return { wordId, senseId: sense?.id ?? null, saved: true };
 }
 
+function requiredText(value: unknown, label: string, max: number): string {
+  const text = typeof value === 'string' ? value.trim().replace(/\s+/g, ' ') : '';
+  if (!text) throw badRequest(`Hãy nhập ${label}.`);
+  if (text.length > max) throw badRequest(`Rút gọn ${label} còn tối đa ${max} ký tự.`);
+  return text;
+}
+
+/** Add the learner's own word. A dictionary word keeps its IPA and pronunciation. */
+export async function addWord(ctx: BackendContext, body: AddWordBody): Promise<AddWordResponse> {
+  const typed = requiredText(body.word, 'từ', CUSTOM_WORD_LIMITS.word).replace(/’/g, "'");
+  const custom = {
+    meaningVi: requiredText(body.meaningVi, 'nghĩa', CUSTOM_WORD_LIMITS.meaningVi),
+    example: requiredText(body.example, 'câu ví dụ', CUSTOM_WORD_LIMITS.example),
+  };
+  const index = await ctx.content.catalog();
+  const same = (lemma: string) => lemma.toLowerCase() === typed.toLowerCase();
+  const lemma =
+    index.wordByLemma.get(typed)?.lemma ??
+    index.catalog.words.find((w) => same(w.lemma))?.lemma ??
+    [...ctx.store.words.keys()].find(same) ??
+    typed;
+  const existing = ctx.store.words.get(lemma);
+  if (existing && joinSaved(index, existing)) {
+    throw new ApiRequestError(409, 'word_exists', `"${lemma}" đã có trong sổ từ.`);
+  }
+  const t = ctx.now();
+  const doc: SavedWordDoc = {
+    // A word that left the dictionary keeps its review history.
+    ...(existing ?? { ...newCardColumns(t), createdAt: t }),
+    lemma,
+    sense: null,
+    sourceLesson: null,
+    custom,
+  };
+  await ctx.store.saveWord(doc);
+  return { wordId: joinSaved(index, doc)!.word.id, lemma };
+}
+
+/** Generate the audio of an added word: its example, and the word unless the dictionary has it. */
+export async function generateWordAudio(
+  ctx: BackendContext,
+  wordId: number,
+): Promise<GenerateAudioResponse> {
+  const { store } = ctx;
+  const { word, doc } = savedById(await ctx.content.catalog(), store, wordId);
+  if (!doc.custom) throw badRequest(`Word ${wordId} was not added by the learner`);
+  const { example } = doc.custom;
+  if (await store.wordAudio(word.lemma, example)) return { wordId };
+  const config = await store.ttsConfig();
+  if (!config) {
+    throw new ApiRequestError(
+      503,
+      'tts_not_configured',
+      'Chưa cài đặt tạo âm thanh. Hãy liên hệ người quản lý app.',
+    );
+  }
+  const [wordClip, exampleClip] = await Promise.all([
+    word.audioUrl ? null : ctx.synthesize(word.lemma, config.voice, config.apiKey),
+    ctx.synthesize(example, config.voice, config.apiKey),
+  ]);
+  // Removed (or replaced) while the audio was being made: nothing to attach it to.
+  if (store.words.get(word.lemma)?.custom?.example !== example) return { wordId };
+  await store.saveWordAudio(word.lemma, example, wordClip, exampleClip);
+  return { wordId };
+}
+
 export async function removeWord(ctx: BackendContext, wordId: number): Promise<SavedWordResponse> {
   const index = await ctx.content.catalog();
-  const word = index.wordById.get(wordId);
-  if (word && ctx.store.words.has(word.lemma)) await ctx.store.removeWord(word.lemma);
+  const s = savedWords(index, ctx.store).find((x) => x.word.id === wordId);
+  if (s) await ctx.store.removeWord(s.word.lemma);
   return { wordId, senseId: null, saved: false };
 }
 
@@ -413,7 +528,13 @@ export async function vocabStats(ctx: BackendContext): Promise<VocabStatsRespons
 async function reviewCard(ctx: BackendContext, s: SavedWord, t: Date): Promise<ReviewCardDto> {
   // Prefer a sentence the learner met in a lesson, so it can be played from the lesson audio:
   // the source lesson first, then the saved sense, then library order.
-  const examples = (await ctx.content.examples()).byWord[s.word.id] ?? [];
+  // A word the learner added always shows their own example.
+  const { custom } = s.doc;
+  const examples = custom ? [] : ((await ctx.content.examples()).byWord[s.word.id] ?? []);
+  // Unreachable audio (offline, not cached) must not block the review.
+  const audio = custom
+    ? await ctx.store.wordAudio(s.word.lemma, custom.example).catch(() => null)
+    : null;
   const sourceId = s.sourceLesson?.id ?? null;
   const senseId = s.sense?.id ?? null;
   const rank = (e: (typeof examples)[number]) =>
@@ -427,9 +548,12 @@ async function reviewCard(ctx: BackendContext, s: SavedWord, t: Date): Promise<R
     pos: s.sense?.pos ?? '',
     meaningVi: s.sense?.meaningVi ?? '',
     example: ex?.textEn ?? s.sense?.example ?? '',
-    exampleAudio: ex ? { url: ex.audioUrl, startMs: ex.startMs, endMs: ex.endMs } : null,
+    exampleAudio: ex
+      ? { url: ex.audioUrl, startMs: ex.startMs, endMs: ex.endMs }
+      : audio && { url: audio.exampleUrl, startMs: 0, endMs: null },
     sourceLesson: sourceLessonDto(s.sourceLesson),
-    audioUrl: s.word.audioUrl,
+    audioUrl: s.word.audioUrl ?? audio?.wordUrl ?? null,
+    audioMissing: custom !== null && audio === null,
     status: vocabStatus(s.doc.state, s.doc.stability),
     due: s.doc.due.toISOString(),
     previews: previewRatings(s.doc, t).map((p) => ({

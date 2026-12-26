@@ -15,7 +15,7 @@ export function loadTtsConfig(contentDir: string): TtsConfig {
   if (!result.success) {
     throw new Error(`content/${TTS_CONFIG_FILE}: ${z.prettifyError(result.error)}`);
   }
-  for (const role of ['speakerA', 'speakerB', 'narrator', 'word'] as const) {
+  for (const role of ['speakerA', 'speakerB', 'narrator', 'word', 'learnerWord'] as const) {
     if (!voiceTier(result.data[role])) {
       throw new Error(
         `content/${TTS_CONFIG_FILE}: ${role} "${result.data[role]}" is not a Chirp3-HD, Neural2 or WaveNet voice`,

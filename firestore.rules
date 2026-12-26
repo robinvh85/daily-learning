@@ -24,6 +24,11 @@ service cloud.firestore {
         && (d.lastReview == null || d.lastReview is timestamp);
     }
 
+    // Key and voice for the audio of added words, written by `npm run tts:web-key`.
+    match /config/tts {
+      allow get: if request.auth != null && request.auth.token.learner == true;
+    }
+
     match /users/{uid} {
       allow read: if isOwner(uid);
       allow create, update: if isOwner(uid)
@@ -61,6 +66,16 @@ service cloud.firestore {
         allow create, update: if isOwner(uid)
           && request.resource.data.lemma is string
           && isCard(request.resource.data);
+      }
+
+      // Generated audio of a word the learner added (MP3 bytes; a document holds at most 1 MiB).
+      match /wordAudio/{wordId} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && request.resource.data.keys().hasOnly(['exampleText', 'word', 'example'])
+          && request.resource.data.exampleText is string
+          && (request.resource.data.word == null || request.resource.data.word is bytes)
+          && request.resource.data.example is bytes;
       }
 
       match /dailyActivity/{date} {

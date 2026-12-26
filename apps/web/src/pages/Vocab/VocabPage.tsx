@@ -17,6 +17,7 @@ import { Link } from 'react-router-dom';
 import {
   queryKeys,
   useDueReviews,
+  useGenerateAudio,
   usePostponeReview,
   useReviewCard,
   useSubmitReview,
@@ -53,6 +54,7 @@ export function VocabPage() {
   useDocumentTitle('Ôn từ vựng');
   const submit = useSubmitReview();
   const postpone = usePostponeReview();
+  const audio = useGenerateAudio();
   const busy = submit.isPending || postpone.isPending;
   const [flippedFor, setFlippedFor] = useState<number | null>(null);
   /** Word picked in the word book, shown until answered. */
@@ -282,6 +284,27 @@ export function VocabPage() {
                   Không lưu được kết quả: {(submit.error ?? postpone.error)?.message}
                 </p>
               )}
+              {card.audioMissing && (
+                <div className={styles.cardBar}>
+                  {audio.isError && audio.variables === card.wordId ? (
+                    <p role="alert" className={styles.error}>
+                      {audio.error.message}
+                    </p>
+                  ) : (
+                    <p className={styles.picked}>Từ này chưa có âm thanh.</p>
+                  )}
+                  <button
+                    type="button"
+                    className={styles.textButton}
+                    disabled={audio.isPending}
+                    onClick={() => audio.mutate(card.wordId)}
+                  >
+                    {audio.isPending && audio.variables === card.wordId
+                      ? 'Đang tạo âm thanh…'
+                      : 'Tạo âm thanh'}
+                  </button>
+                </div>
+              )}
               <div className={styles.cardBar}>
                 <p className={styles.picked}>
                   {pickedId !== null
@@ -334,6 +357,8 @@ export function VocabPage() {
           <WordBook
             currentId={card?.wordId ?? null}
             onPick={pick}
+            onAdded={(wordId) => audio.mutate(wordId)}
+            audio={{ wordId: audio.variables, status: audio.status, error: audio.error }}
             onRemoved={(wordId) => setPickedId((id) => (id === wordId ? null : id))}
           />
         </div>

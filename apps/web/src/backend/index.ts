@@ -11,6 +11,7 @@ import { ContentStore, httpContentSource } from './content';
 import { getFirebase } from './firebase';
 import type { BackendContext } from './handlers';
 import { route, type RouterDeps } from './router';
+import { googleSynthesize } from './tts';
 import { UserStore } from './userStore';
 
 const content = new ContentStore(httpContentSource);
@@ -124,7 +125,12 @@ const deps: RouterDeps = {
     await auth.authStateReady();
     const user = auth.currentUser;
     if (!user) throw new ApiRequestError(401, 'unauthorized', 'Login required');
-    return { content, store: await storeFor(user), now: () => new Date() };
+    return {
+      content,
+      store: await storeFor(user),
+      now: () => new Date(),
+      synthesize: googleSynthesize,
+    };
   },
 };
 

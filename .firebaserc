@@ -1,5 +1,8 @@
 {
   "projects": {
-    "default": "demo-daily-learning"
-  }
+    "default": "demo-daily-learning",
+    "prod": "daily-learning-vh"
+  },
+  "targets": {},
+  "etags": {}
 }

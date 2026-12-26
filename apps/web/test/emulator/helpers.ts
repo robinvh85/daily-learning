@@ -102,7 +102,12 @@ export async function newLearner(
     db,
     uid: cred.user.uid,
     store,
-    ctx: { content: new ContentStore(memoryContentSource()), store, now: () => t },
+    ctx: {
+      content: new ContentStore(memoryContentSource()),
+      store,
+      now: () => t,
+      synthesize: () => Promise.reject(new Error('no TTS in this test')),
+    },
     setNow(d) {
       t = new Date(d);
     },

@@ -16,6 +16,11 @@ narrator: en-US-Chirp3-HD-Kore
 # Word pronunciation (content/words/<lemma-slug>.mp3).
 word: en-US-Neural2-F
 
+# Words learners add in the app (word and example), generated in the browser. Free up to 1 million
+# characters a month for Chirp3-HD and Neural2, 4 million for WaveNet. After changing it, run
+# npm run tts:web-key again.
+learnerWord: en-US-Chirp3-HD-Kore
+
 # 0.25–2.0, Neural2/WaveNet only.
 speakingRate: 0.95
 

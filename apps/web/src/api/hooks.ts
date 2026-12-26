@@ -1,9 +1,12 @@
 /** TanStack Query hooks for the REST API (plan section 5). */
 import type {
+  AddWordBody,
+  AddWordResponse,
   AnswerBody,
   AnswerResponse,
   DashboardResponse,
   DueReviewsResponse,
+  GenerateAudioResponse,
   GrammarAnswerBody,
   GrammarAnswerResponse,
   GrammarDetailResponse,
@@ -189,6 +192,25 @@ export function useVocabList(q: VocabListQuery) {
     queryFn: ({ signal }) =>
       api<VocabListResponse>(`/vocab?source=${source}&status=${status}`, { signal }),
     placeholderData: (prev) => prev,
+  });
+}
+
+/** Add the learner's own word (its audio is generated separately). */
+export function useAddWord() {
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: (body: AddWordBody) => api<AddWordResponse>('/vocab', { method: 'POST', body }),
+    onSettled: () => invalidateVocab(qc),
+  });
+}
+
+/** Generate the audio of an added word. */
+export function useGenerateAudio() {
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: (wordId: number) =>
+      api<GenerateAudioResponse>(`/vocab/${wordId}/audio`, { method: 'POST' }),
+    onSuccess: () => void qc.invalidateQueries({ queryKey: ['reviews'] }),
   });
 }
 

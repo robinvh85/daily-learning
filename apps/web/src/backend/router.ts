@@ -1,5 +1,6 @@
 /** Dispatch an `/api/*` path (without the prefix) to its handler. */
 import type {
+  AddWordBody,
   AnswerBody,
   GrammarAnswerBody,
   GrammarProgressBody,
@@ -86,6 +87,12 @@ const routes: [method: string, pattern: RegExp, handler: Handler][] = [
         source: str(q.get('source')) as VocabListQuery['source'],
         status: str(q.get('status')) as VocabListQuery['status'],
       }),
+  ],
+  ['POST', /^\/vocab$/, async (_m, _q, b, d) => h.addWord(await d.context(), body<AddWordBody>(b))],
+  [
+    'POST',
+    /^\/vocab\/(\d+)\/audio$/,
+    async (m, _q, _b, d) => h.generateWordAudio(await d.context(), id(m[1])),
   ],
   [
     'POST',

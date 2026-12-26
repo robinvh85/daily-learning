@@ -33,9 +33,11 @@ flowchart LR
 | `users/{uid}`                       | tên chào, trình độ, mục tiêu phút mỗi ngày               |
 | `users/{uid}/lessonProgress/{slug}` | trạng thái, bước, điểm của một bài                       |
 | `users/{uid}/words/{lemma}`         | từ đã lưu + thẻ FSRS (id document = lemma đã encode URL) |
+| `users/{uid}/wordAudio/{lemma}`     | âm thanh (mp3) của từ người học tự thêm                  |
 | `users/{uid}/dailyActivity/{ngày}`  | giây học, số bài, số lượt ôn trong ngày (giờ VN)         |
 | `users/{uid}/answers/{id}`          | mọi câu trả lời (chỉ thêm, không sửa)                    |
 | `users/{uid}/reviewLogs/{id}`       | mọi lượt chấm thẻ (chỉ thêm, không sửa)                  |
+| `config/tts`                        | API key + giọng để tạo âm thanh cho từ tự thêm           |
 
 Dữ liệu người học tham chiếu nội dung bằng khóa tự nhiên (slug, lemma, key nghĩa), không dùng id
 số. Id số trong file JSON là hash của khóa tự nhiên nên không đổi giữa các lần build.
@@ -217,8 +219,8 @@ riêng, `there's` là dạng của `there is`).
 
 ## Tạo audio (chạy trên Mac)
 
-Audio tạo một lần bằng Google Cloud Text-to-Speech (kế hoạch 2.4) rồi commit vào git; app không gọi
-TTS khi đang học. Cần `GOOGLE_TTS_API_KEY` trong `.env` (API key chỉ cho phép Text-to-Speech API).
+Audio tạo một lần bằng Google Cloud Text-to-Speech (kế hoạch 2.4) rồi commit vào git; app chỉ gọi
+TTS cho [từ người học tự thêm](#từ-người-học-tự-thêm). Cần `GOOGLE_TTS_API_KEY` trong `.env` (API key chỉ cho phép Text-to-Speech API).
 Trước lần chạy đầu, đặt **budget alert** trong Google Cloud Billing (ví dụ 1 USD).
 
 Chạy theo thứ tự:
@@ -261,6 +263,32 @@ Cách hoạt động:
   YAML, `timings.json` hay cache). URL audio có `?v=<hash file>` nên Hosting cho cache 1 năm; JSON
   trong `/content/data/` thì `no-cache` (trình duyệt hỏi lại server mỗi lần mở app).
 
+## Từ người học tự thêm
+
+Ở trang **Từ vựng → Sổ từ của tôi → Thêm từ**, người học nhập từ, nghĩa và câu ví dụ. Từ được lưu
+vào sổ và vào hàng ôn, rồi trình duyệt gọi Google TTS để tạo âm thanh cho từ và câu ví dụ, lưu ở
+`wordAudio/{lemma}` (chỉ tạo một lần, lần sau phát lại bản đã lưu). Từ đã có trong từ điển thì giữ
+IPA và phát âm sẵn có, chỉ tạo âm thanh cho câu ví dụ. Tạo lỗi thì từ vẫn được lưu, thẻ từ có nút
+**Tạo âm thanh** để thử lại.
+
+Cài đặt một lần (chưa cài thì vẫn thêm được từ, nhưng không có âm thanh):
+
+1. Google Cloud Console → Credentials → tạo **API key riêng** cho web. Người học đọc được key này
+   trong trình duyệt nên phải giới hạn: _API restrictions_ → chỉ Cloud Text-to-Speech API;
+   _Application restrictions_ → Websites → `https://<project-id>.web.app/*` (và tên miền riêng nếu
+   có). Nên hạ thêm quota của Text-to-Speech API để chặn chi phí.
+2. Ghi key vào `GOOGLE_TTS_WEB_API_KEY` trong `.env`.
+3. `npm run deploy` (rules mới), rồi `npm run tts:web-key -- --project <project-id>` (cần
+   [credential](#credential-cho-các-script-quản-trị)). Chạy lại khi đổi key hoặc đổi giọng trong
+   `content/tts.config.yaml`; `--remove` để tắt.
+
+Giọng đọc là `learnerWord` trong `content/tts.config.yaml` (Chirp 3 HD Kore, cùng giọng với bài đọc).
+Google miễn phí 1 triệu ký tự Chirp 3 HD mỗi tháng (WaveNet: 4 triệu), tính chung với `content:tts`
+nếu cùng tài khoản billing. Mỗi từ dài nhất 360 ký tự, tức khoảng 2.700 từ một tháng. Vượt thì Google
+tự tính phí, app không tự chặn.
+
+Chạy local: `npm run tts:web-key -- --emulator` (không có key web thì dùng `GOOGLE_TTS_API_KEY`).
+
 ## Lệnh
 
 | Lệnh                                | Tác dụng                                                                             |
@@ -280,6 +308,7 @@ Cách hoạt động:
 | `npm run content:tts:voices`        | Liệt kê giọng en-US (`-- --sample`: file nghe thử trong `tmp/voice-samples/`)        |
 | `npm run content:tts -- <slug>`     | Audio bài: `audio.mp3` + `timings.json` (`--all`, `--dry-run`, `--force`)            |
 | `npm run content:tts-words`         | Phát âm từ `content/words/<lemma>.mp3` cho từ chưa có audio                          |
+| `npm run tts:web-key -- …`          | Đưa API key tạo âm thanh cho từ tự thêm lên Firestore (`--remove` để tắt)            |
 | `npm run user:grant -- <email> …`   | Cấp quyền (`--revoke` thu hồi, `--list` liệt kê); `--emulator` hoặc `--project <id>` |
 | `npm run migrate:sqlite -- …`       | Chép tiến độ từ `data/app.db` cũ sang Firestore (`--dry-run` để đếm trước)           |
 | `npm run format`                    | Prettier (ghi); `format:check` chỉ kiểm tra                                          |

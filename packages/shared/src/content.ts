@@ -676,6 +676,8 @@ export const ttsConfigSchema = z.strictObject({
   narrator: voiceName,
   /** Word pronunciation (`content/words/<lemma-slug>.mp3`). */
   word: voiceName,
+  /** Words learners add in the app (word and example). */
+  learnerWord: voiceName.default('en-US-Chirp3-HD-Kore'),
   /** 0.25–2.0. Ignored for voices that do not support it (Chirp 3 HD). */
   speakingRate: z.number().min(0.25).max(2).default(1),
   /** Silence between two segments, in milliseconds. */

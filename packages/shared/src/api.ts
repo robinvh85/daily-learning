@@ -228,6 +228,27 @@ export interface SavedWordResponse {
   saved: boolean;
 }
 
+/** Longest accepted texts of a learner's own word (also bounds the text sent to TTS). */
+export const CUSTOM_WORD_LIMITS = { word: 60, meaningVi: 200, example: 300 } as const;
+
+/** `POST /api/vocab`: add the learner's own word, in the dictionary or not. */
+export interface AddWordBody {
+  word: string;
+  meaningVi: string;
+  example: string;
+}
+
+export interface AddWordResponse {
+  wordId: number;
+  /** The word as saved (dictionary spelling when it is a dictionary word). */
+  lemma: string;
+}
+
+/** `POST /api/vocab/:wordId/audio`: generate the audio of a word added with `POST /api/vocab`. */
+export interface GenerateAudioResponse {
+  wordId: number;
+}
+
 /** `GET /api/vocab/saved?lesson=<slug>` */
 export interface SavedWordsResponse {
   wordIds: number[];
@@ -292,11 +313,11 @@ export interface ReviewPreviewDto {
   interval: string;
 }
 
-/** A slice of an audio file. */
+/** A slice of an audio file (`endMs` null: up to the end). */
 export interface AudioClipDto {
   url: string;
   startMs: number;
-  endMs: number;
+  endMs: number | null;
 }
 
 export interface ReviewCardDto {
@@ -305,13 +326,18 @@ export interface ReviewCardDto {
   ipaUs: string;
   pos: string;
   meaningVi: string;
-  /** A lesson sentence with the word when one has audio, else the dictionary example. */
+  /**
+   * The learner's own example, else a lesson sentence with the word when one has audio, else the
+   * dictionary example.
+   */
   example: string;
-  /** Where `example` is spoken in the lesson audio, or null (dictionary example, no audio). */
+  /** Where `example` is spoken, or null (no audio). */
   exampleAudio: AudioClipDto | null;
   sourceLesson: SourceLessonDto | null;
   /** Pronunciation URL, or null without audio. */
   audioUrl: string | null;
+  /** A word added by the learner whose audio is not generated yet. */
+  audioMissing?: boolean;
   status: VocabStatus;
   due: string;
   /** One preview per rating 1..4, computed with FSRS `repeat()`. */
