@@ -136,6 +136,11 @@
   background: var(--color-ground);
 }
 
+.textButton:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
 .textButton kbd {
   font-family: inherit;
   font-size: var(--fs-xs);
@@ -275,6 +280,22 @@
   align-items: center;
   justify-content: space-between;
   gap: 8px;
+}
+
+.allLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--touch);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+.pager {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
 }
 
 /* Add / edit a word */

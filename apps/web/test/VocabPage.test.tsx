@@ -316,12 +316,12 @@ describe('VocabPage', () => {
     const { calls } = renderPage({ due: twoCards });
     await screen.findByRole('heading', { name: 'run' });
     // "owner" is not due: its card is fetched on its own.
-    await user.click(await screen.findByRole('button', { name: 'Ôn từ owner: chủ' }));
+    await user.click(await screen.findByRole('button', { name: 'Ôn từ owner' }));
     expect(await screen.findByRole('heading', { name: 'owner' })).toBeInTheDocument();
     expect(calls.some((c) => c.url === '/api/reviews/card/3')).toBe(true);
     expect(screen.getByText('Đang ôn từ bạn chọn trong sổ từ.')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Xem nghĩa' })).toHaveFocus();
-    const row = screen.getByRole('button', { name: 'Ôn từ owner: chủ' }).closest('li')!;
+    const row = screen.getByRole('button', { name: 'Ôn từ owner' }).closest('li')!;
     expect(row).toHaveAttribute('aria-current', 'true');
 
     await user.keyboard(' ');
@@ -340,7 +340,7 @@ describe('VocabPage', () => {
     const user = userEvent.setup();
     const { calls } = renderPage({ due: twoCards });
     await screen.findByRole('heading', { name: 'run' });
-    await user.click(await screen.findByRole('button', { name: 'Ôn từ platform: sân ga' }));
+    await user.click(await screen.findByRole('button', { name: 'Ôn từ platform' }));
     expect(screen.getByRole('heading', { name: 'platform' })).toBeInTheDocument();
     expect(calls.some((c) => c.url.startsWith('/api/reviews/card/'))).toBe(false);
     await user.click(screen.getByRole('button', { name: 'Về thẻ đến hạn N' }));
@@ -490,7 +490,7 @@ describe('VocabPage', () => {
     const user = userEvent.setup();
     const { calls } = renderPage({ due: twoCards });
     const list = await screen.findByRole('list', { name: 'Danh sách từ đã lưu' });
-    expect(within(list).getByText('điều hành')).toBeInTheDocument();
+    expect(within(list).queryByText('điều hành')).toBeNull();
     expect(within(list).getAllByTitle('danh từ')[0]).toHaveTextContent('(n)');
     expect(within(list).getAllByText('/x/')).toHaveLength(3);
     expect(within(list).getByText('Đang ôn')).toBeInTheDocument();
@@ -512,6 +512,25 @@ describe('VocabPage', () => {
     const confirm = screen.getByRole('group', { name: 'Xóa run?' });
     await user.click(within(confirm).getByRole('button', { name: 'Xóa run khỏi sổ từ' }));
     await waitFor(() => expect(calls.find((c) => c.method === 'DELETE')?.url).toBe('/api/vocab/1'));
+  });
+});
+
+describe('the word book of a learner with many words', () => {
+  it('shows 50 words at most and links to all words with the same filters', async () => {
+    const user = userEvent.setup();
+    const words = Array.from({ length: 60 }, (_, i) => ({
+      ...book.items[1]!,
+      wordId: 100 + i,
+      lemma: `word${i}`,
+    }));
+    renderPage({ due: twoCards, words });
+    const list = await screen.findByRole('list', { name: 'Danh sách từ đã lưu' });
+    expect(within(list).getAllByRole('listitem')).toHaveLength(50);
+    expect(screen.getByText('50 / 60 từ')).toBeInTheDocument();
+    const all = screen.getByRole('link', { name: 'Xem tất cả' });
+    expect(all).toHaveAttribute('href', '/vocab/words');
+    await user.click(screen.getByRole('button', { name: 'Mới' }));
+    expect(all).toHaveAttribute('href', '/vocab/words?status=new');
   });
 });
 

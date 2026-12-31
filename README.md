@@ -265,7 +265,7 @@ Cách hoạt động:
 
 ## Từ người học tự thêm
 
-Ở trang **Từ vựng → Sổ từ của tôi → Thêm từ**, người học nhập từ, nghĩa và câu ví dụ
+Ở trang **Từ vựng → Sổ từ của tôi → Thêm từ** (hoặc trang quản lý tất cả từ `/vocab/words`), người học nhập từ, nghĩa và câu ví dụ
 (loại từ và phiên âm không bắt buộc; nghĩa có thể xuống dòng). Từ được lưu
 vào sổ và vào hàng ôn, rồi trình duyệt gọi Google TTS để tạo âm thanh cho từ và câu ví dụ, lưu ở
 `wordAudio/{lemma}` (chỉ tạo một lần, lần sau phát lại bản đã lưu). Từ đã có trong từ điển thì giữ

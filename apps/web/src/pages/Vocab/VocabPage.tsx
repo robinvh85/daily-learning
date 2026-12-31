@@ -13,7 +13,7 @@
 import { formatIntervalVi, type ReviewRating } from '@daily-learning/shared';
 import { useQueryClient } from '@tanstack/react-query';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
 import {
   queryKeys,
   useDueReviews,
@@ -57,8 +57,16 @@ export function VocabPage() {
   const audio = useGenerateAudio();
   const busy = submit.isPending || postpone.isPending;
   const [flippedFor, setFlippedFor] = useState<number | null>(null);
-  /** Word picked in the word book, shown until answered. */
-  const [pickedId, setPickedId] = useState<number | null>(null);
+  const location = useLocation();
+  const navigate = useNavigate();
+  /** Word picked in the word book or on `/vocab/words`, shown until answered. */
+  const [pickedId, setPickedId] = useState<number | null>(
+    () => (location.state as { wordId?: number } | null)?.wordId ?? null,
+  );
+  // Used once: a reload or Back must not pick the word again.
+  useEffect(() => {
+    if (location.state) void navigate('.', { replace: true, state: null });
+  }, [location.state, navigate]);
   /** Due cards skipped with "Từ khác", in skip order: they go to the end of the queue. */
   const [skipped, setSkipped] = useState<number[]>([]);
   const [helpOpen, setHelpOpen] = useState(false);

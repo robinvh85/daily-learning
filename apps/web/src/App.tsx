@@ -12,6 +12,7 @@ import { LoginPage, NoAccessPage } from './pages/Login/LoginPage';
 import { PlaceholderPage } from './pages/Placeholder/PlaceholderPage';
 import { ReadingPage } from './pages/Reading/ReadingPage';
 import { VocabPage } from './pages/Vocab/VocabPage';
+import { WordsPage } from './pages/Vocab/WordsPage';
 
 export function App() {
   const me = useMe();
@@ -53,6 +54,7 @@ export function App() {
         <Route path="/grammar/review" element={<GrammarReviewPage />} />
         <Route path="/grammar/:slug" element={<GrammarPage />} />
         <Route path="/vocab" element={<VocabPage />} />
+        <Route path="/vocab/words" element={<WordsPage />} />
         <Route path="/login" element={<Navigate to="/" replace />} />
         <Route
           path="*"
