@@ -1,7 +1,8 @@
 import type { WordDto } from '@daily-learning/shared/api';
-import { cambridgeUrl, posLabel } from '../../lib/labels';
+import { cambridgeUrl } from '../../lib/labels';
 import { playUrl } from '../../lib/playUrl';
 import { ExternalIcon, SpeakerIcon } from '../Icons';
+import { PosTag } from '../PosTag/PosTag';
 import styles from './WordCard.module.css';
 
 export interface WordCardProps {
@@ -60,9 +61,17 @@ export function WordCard({
         </div>
       </div>
       <div className={styles.head}>
-        <h2 className={styles.lemma} lang="en">
-          {word.lemma}
-        </h2>
+        <div>
+          <div className={styles.title}>
+            <h2 className={styles.lemma} lang="en">
+              {word.lemma}
+            </h2>
+            <PosTag pos={sense?.pos} />
+          </div>
+          <div className={styles.ipa} lang="en">
+            {word.ipaUs}
+          </div>
+        </div>
         {word.audioUrl ? (
           <button
             type="button"
@@ -89,15 +98,6 @@ export function WordCard({
           Trong bài: <span lang="en">{surface}</span>
         </div>
       )}
-      <div className={styles.meta}>
-        <span lang="en">{word.ipaUs}</span>
-        {sense && (
-          <>
-            {' · '}
-            <span className={styles.pos}>{posLabel(sense.pos)}</span>
-          </>
-        )}
-      </div>
       {sense && (
         <>
           <div className={styles.meaning}>{sense.meaningVi}</div>

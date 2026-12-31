@@ -65,6 +65,10 @@ export interface ProgressDoc {
 
 /** What the learner typed for a word they added themselves. */
 export interface CustomWord {
+  /** Empty when the learner left it out. */
+  pos: string;
+  /** Between slashes, or empty when the learner left it out. */
+  ipaUs: string;
   meaningVi: string;
   example: string;
 }
@@ -139,7 +143,13 @@ function readWord(d: DocumentData): SavedWordDoc {
     sense: typeof d.sense === 'string' ? d.sense : null,
     sourceLesson: typeof d.sourceLesson === 'string' ? d.sourceLesson : null,
     custom: d.custom
-      ? { meaningVi: String(d.custom.meaningVi), example: String(d.custom.example) }
+      ? {
+          // Words added before these fields existed have neither.
+          pos: typeof d.custom.pos === 'string' ? d.custom.pos : '',
+          ipaUs: typeof d.custom.ipaUs === 'string' ? d.custom.ipaUs : '',
+          meaningVi: String(d.custom.meaningVi),
+          example: String(d.custom.example),
+        }
       : null,
     due: toDate(d.due) ?? new Date(0),
     stability: num(d.stability),

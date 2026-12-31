@@ -29,7 +29,7 @@
   align-items: center;
   gap: 10px;
   min-height: var(--touch);
-  padding: 0 10px;
+  padding: 4px 10px;
   border-radius: var(--radius-sm);
   border: none;
   background: transparent;
@@ -52,6 +52,16 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
+}
+
+.wordCol {
+  display: flex;
+  flex-direction: column;
+}
+
+.ipa {
+  font-size: var(--fs-sm);
+  color: var(--color-ink-soft);
 }
 
 .savedDot {

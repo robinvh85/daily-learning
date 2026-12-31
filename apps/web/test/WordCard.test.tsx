@@ -10,7 +10,7 @@ describe('WordCard', () => {
     render(<WordCard word={runWord} senseId={71} surface="run" onToggleSave={() => {}} />);
     expect(screen.getByRole('heading', { name: 'run' })).toBeInTheDocument();
     expect(screen.getByText('/rʌn/')).toBeInTheDocument();
-    expect(screen.getByText('động từ')).toBeInTheDocument();
+    expect(screen.getByTitle('động từ')).toHaveTextContent('(v)');
     expect(screen.getByText('điều hành, quản lý (cửa hàng, công ty)')).toBeInTheDocument();
     expect(screen.queryByText('chạy')).toBeNull();
     expect(screen.getByText('“She wants to run her own business.”')).toBeInTheDocument();

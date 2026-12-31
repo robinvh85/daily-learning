@@ -229,11 +229,15 @@ export interface SavedWordResponse {
 }
 
 /** Longest accepted texts of a learner's own word (also bounds the text sent to TTS). */
-export const CUSTOM_WORD_LIMITS = { word: 60, meaningVi: 200, example: 300 } as const;
+export const CUSTOM_WORD_LIMITS = { word: 60, ipaUs: 80, meaningVi: 200, example: 300 } as const;
 
 /** `POST /api/vocab`: add the learner's own word, in the dictionary or not. */
 export interface AddWordBody {
   word: string;
+  /** One of `PARTS_OF_SPEECH`; empty or missing when unknown. */
+  pos?: string;
+  /** With or without slashes; empty or missing when unknown. A dictionary word keeps its own. */
+  ipaUs?: string;
   meaningVi: string;
   example: string;
 }
@@ -272,6 +276,10 @@ export interface SourceLessonDto {
 export interface VocabItemDto {
   wordId: number;
   lemma: string;
+  /** Empty when unknown (a word the learner added). */
+  ipaUs: string;
+  /** Part of speech of the saved sense; empty when unknown. */
+  pos: string;
   /** Vietnamese meaning of the saved sense (first sense when none was saved). */
   meaningVi: string;
   status: VocabStatus;

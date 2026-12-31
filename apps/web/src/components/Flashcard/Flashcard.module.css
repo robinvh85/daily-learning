@@ -24,6 +24,13 @@
   color: var(--color-muted);
 }
 
+.title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
 .head {
   display: flex;
   align-items: center;
@@ -91,13 +98,9 @@
   align-items: center;
 }
 
-.meta {
+.ipa {
   font-size: var(--fs-base);
   color: var(--color-ink-soft);
-}
-
-.pos {
-  font-style: italic;
 }
 
 .meaning {

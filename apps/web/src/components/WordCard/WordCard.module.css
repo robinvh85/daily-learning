@@ -68,6 +68,13 @@
   gap: 12px;
 }
 
+.title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 8px;
+}
+
 .lemma {
   margin: 0;
   font-family: var(--font-reading);
@@ -100,13 +107,9 @@
   color: var(--color-muted);
 }
 
-.meta {
+.ipa {
   font-size: var(--fs-base);
   color: var(--color-ink-soft);
-}
-
-.pos {
-  font-style: italic;
 }
 
 .meaning {

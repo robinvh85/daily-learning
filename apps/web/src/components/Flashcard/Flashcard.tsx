@@ -1,13 +1,13 @@
 /**
- * Review card (mockup Vocab.dc.html): front = word + example, "Xem nghĩa" flips it, then the
+ * Review card (mockup Vocab.dc.html): front = word, part of speech, IPA + example, "Xem nghĩa" flips it, then the
  * 4 rating buttons show the real FSRS intervals from the server, with "Mai ôn" (postpone to
  * tomorrow, no rating) between Khó and Nhớ when Nhớ is more than a day away.
  */
 import { POSTPONE_LABEL, REVIEW_RATING_LABELS, type ReviewRating } from '@daily-learning/shared';
 import type { ReviewCardDto } from '@daily-learning/shared/api';
 import { forwardRef, useImperativeHandle, useRef } from 'react';
-import { posLabel } from '../../lib/labels';
 import { SpeakerIcon } from '../Icons';
+import { PosTag } from '../PosTag/PosTag';
 import styles from './Flashcard.module.css';
 import { playExample, playWord, reviewChoices } from './review';
 
@@ -46,28 +46,36 @@ export const Flashcard = forwardRef<FlashcardHandle, FlashcardProps>(function Fl
             Từ bài: <span lang="en">{card.sourceLesson.title}</span>
           </div>
         )}
-        <div className={styles.head}>
-          <h2 className={styles.word} lang="en">
-            {card.lemma}
-          </h2>
-          <button
-            type="button"
-            className={styles.speaker}
-            aria-label={
-              card.audioUrl
-                ? `Nghe phát âm ${card.lemma}`
-                : `Nghe phát âm ${card.lemma} (chưa có audio)`
-            }
-            title={
-              card.audioUrl || card.audioMissing
-                ? undefined
-                : 'Chưa có audio: chạy npm run content:tts-words'
-            }
-            disabled={!card.audioUrl}
-            onClick={() => playWord(card)}
-          >
-            <SpeakerIcon />
-          </button>
+        <div className={styles.title}>
+          <div className={styles.head}>
+            <h2 className={styles.word} lang="en">
+              {card.lemma}
+            </h2>
+            <PosTag pos={card.pos} />
+            <button
+              type="button"
+              className={styles.speaker}
+              aria-label={
+                card.audioUrl
+                  ? `Nghe phát âm ${card.lemma}`
+                  : `Nghe phát âm ${card.lemma} (chưa có audio)`
+              }
+              title={
+                card.audioUrl || card.audioMissing
+                  ? undefined
+                  : 'Chưa có audio: chạy npm run content:tts-words'
+              }
+              disabled={!card.audioUrl}
+              onClick={() => playWord(card)}
+            >
+              <SpeakerIcon />
+            </button>
+          </div>
+          {card.ipaUs && (
+            <div className={styles.ipa} lang="en">
+              {card.ipaUs}
+            </div>
+          )}
         </div>
         {card.example && (
           <div className={styles.exampleRow}>
@@ -91,15 +99,6 @@ export const Flashcard = forwardRef<FlashcardHandle, FlashcardProps>(function Fl
         )}
         {flipped && (
           <div className={styles.back} aria-live="polite">
-            <div className={styles.meta}>
-              <span lang="en">{card.ipaUs}</span>
-              {card.pos && (
-                <>
-                  {card.ipaUs && ' · '}
-                  <span className={styles.pos}>{posLabel(card.pos)}</span>
-                </>
-              )}
-            </div>
             <div className={styles.meaning}>{card.meaningVi}</div>
           </div>
         )}

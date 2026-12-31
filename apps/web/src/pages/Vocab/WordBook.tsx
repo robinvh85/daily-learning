@@ -10,6 +10,7 @@ import {
 } from '@daily-learning/shared';
 import { useState } from 'react';
 import { useRemoveWord, useVocabList } from '../../api/hooks';
+import { PosTag } from '../../components/PosTag/PosTag';
 import { AddWordForm, type AddWordFormProps } from './AddWordForm';
 import styles from './VocabPage.module.css';
 
@@ -110,9 +111,17 @@ export function WordBook({ currentId, onPick, onRemoved, onAdded, audio }: WordB
                 aria-label={`Ôn từ ${it.lemma}: ${it.meaningVi}`}
                 onClick={() => onPick(it.wordId)}
               >
-                <span className={styles.rowWord} lang="en">
-                  {it.lemma}
+                <span>
+                  <span className={styles.rowWord} lang="en">
+                    {it.lemma}
+                  </span>{' '}
+                  <PosTag pos={it.pos} />
                 </span>
+                {it.ipaUs && (
+                  <span className={styles.rowIpa} lang="en">
+                    {it.ipaUs}
+                  </span>
+                )}
                 <span className={styles.rowMeaning}>{it.meaningVi}</span>
               </button>
               {confirmId === it.wordId ? (

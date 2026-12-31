@@ -1,4 +1,5 @@
 import type { FocusWordDto, WordDto } from '@daily-learning/shared/api';
+import { PosTag } from '../PosTag/PosTag';
 import styles from './FocusWordList.module.css';
 
 export interface FocusWordListProps {
@@ -36,13 +37,19 @@ export function FocusWordList({
                 aria-pressed={selected}
                 onClick={() => onSelect(f)}
               >
-                <span className={styles.word} lang="en">
-                  {w.lemma}
-                  {saved && (
-                    <span className={styles.savedDot} title="Đã lưu">
-                      <span className="visually-hidden"> (đã lưu)</span>
-                    </span>
-                  )}
+                <span className={styles.wordCol}>
+                  <span className={styles.word}>
+                    <span lang="en">{w.lemma}</span>
+                    <PosTag pos={sense?.pos} />
+                    {saved && (
+                      <span className={styles.savedDot} title="Đã lưu">
+                        <span className="visually-hidden"> (đã lưu)</span>
+                      </span>
+                    )}
+                  </span>
+                  <span className={styles.ipa} lang="en">
+                    {w.ipaUs}
+                  </span>
                 </span>
                 <span className={styles.meaning}>{sense?.meaningVi}</span>
               </button>

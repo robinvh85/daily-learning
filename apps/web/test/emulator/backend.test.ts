@@ -359,6 +359,21 @@ describe('words added by the learner', () => {
     store.dispose();
   });
 
+  it('keeps the part of speech and IPA, both optional', async () => {
+    const l = await learner(T0);
+    await h.addWord(l.ctx, { ...body, pos: 'noun', ipaUs: '[ˌserənˈdɪpəti]' });
+    await h.addWord(l.ctx, { ...body, word: 'zyzzyva' });
+    await expectStatus(h.addWord(l.ctx, { ...body, word: 'other', pos: 'nope' }), 400);
+    const store = await reopen(l);
+    const { items } = await h.listVocab({ ...l.ctx, store }, {});
+    expect(items.find((i) => i.lemma === 'Serendipity')).toMatchObject({
+      pos: 'noun',
+      ipaUs: '/ˌserənˈdɪpəti/',
+    });
+    expect(items.find((i) => i.lemma === 'zyzzyva')).toMatchObject({ pos: '', ipaUs: '' });
+    store.dispose();
+  });
+
   it('uses the dictionary entry and pronunciation of a known word', async () => {
     const l = await learner(T0);
     const texts = withTts(l);

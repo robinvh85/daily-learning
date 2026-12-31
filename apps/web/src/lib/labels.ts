@@ -21,6 +21,29 @@ export function posLabel(pos: string): string {
   return POS_VI[pos] ?? pos;
 }
 
+/** Dictionary-style abbreviations. */
+const POS_ABBR: Record<string, string> = {
+  noun: 'n',
+  verb: 'v',
+  'modal verb': 'modal v',
+  'phrasal verb': 'phr v',
+  adjective: 'adj',
+  adverb: 'adv',
+  pronoun: 'pron',
+  determiner: 'det',
+  preposition: 'prep',
+  conjunction: 'conj',
+  exclamation: 'excl',
+  number: 'num',
+  'infinitive marker': 'inf',
+  contraction: 'contr',
+  phrase: 'phr',
+};
+
+export function posAbbr(pos: string): string {
+  return POS_ABBR[pos] ?? pos;
+}
+
 const TOPIC_VI: Record<string, string> = {
   'daily-life': 'Đời sống hằng ngày',
   travel: 'Du lịch',

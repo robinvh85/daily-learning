@@ -37,7 +37,7 @@ import type {
   VocabStatsResponse,
   WordDto,
 } from '@daily-learning/shared/api';
-import type { ReviewRating } from '@daily-learning/shared';
+import { PARTS_OF_SPEECH, type ReviewRating } from '@daily-learning/shared';
 import type { CatalogLesson, CatalogWord, LessonData } from '@daily-learning/shared/content-data';
 import { ApiRequestError } from '../api/errors';
 import type { ContentIndex, ContentStore } from './content';
@@ -132,6 +132,12 @@ export function customWordId(lemma: string): number {
   return 2 ** 48 + (b & 0xffff) * 2 ** 32 + (a >>> 0);
 }
 
+/** The part of speech of a dictionary word when all its senses share it, else ''. */
+function onlyPos(word: CatalogWord): string {
+  const [first, ...rest] = new Set(word.senses.map((s) => s.pos));
+  return first && rest.length === 0 ? first : '';
+}
+
 /**
  * Join a saved word with the dictionary. A word the learner added needs no dictionary entry; null
  * for any other word that left the dictionary.
@@ -143,7 +149,7 @@ function joinSaved(index: ContentIndex, doc: SavedWordDoc): SavedWord | null {
     const sense = {
       id,
       key: 'custom',
-      pos: '',
+      pos: doc.custom.pos || (entry ? onlyPos(entry) : ''),
       meaningVi: doc.custom.meaningVi,
       definitionEn: '',
       collocations: [],
@@ -152,7 +158,7 @@ function joinSaved(index: ContentIndex, doc: SavedWordDoc): SavedWord | null {
     const word: CatalogWord = entry ?? {
       id,
       lemma: doc.lemma,
-      ipaUs: '',
+      ipaUs: doc.custom.ipaUs,
       cefr: 'A2',
       isPhrase: doc.lemma.includes(' '),
       status: 'draft',
@@ -388,10 +394,25 @@ function requiredText(value: unknown, label: string, max: number): string {
   return text;
 }
 
+function optionalPos(value: unknown): string {
+  if (value === undefined || value === '') return '';
+  const pos = PARTS_OF_SPEECH.find((p) => p === value);
+  if (!pos) throw badRequest('Hãy chọn loại từ trong danh sách.');
+  return pos;
+}
+
+/** IPA typed with or without slashes (or brackets), stored between slashes like the dictionary. */
+function optionalIpa(value: unknown): string {
+  const ipa = typeof value === 'string' ? value.replace(/[/[\]]/g, '').trim() : '';
+  return ipa && `/${requiredText(ipa, 'phiên âm', CUSTOM_WORD_LIMITS.ipaUs)}/`;
+}
+
 /** Add the learner's own word. A dictionary word keeps its IPA and pronunciation. */
 export async function addWord(ctx: BackendContext, body: AddWordBody): Promise<AddWordResponse> {
   const typed = requiredText(body.word, 'từ', CUSTOM_WORD_LIMITS.word).replace(/’/g, "'");
   const custom = {
+    pos: optionalPos(body.pos),
+    ipaUs: optionalIpa(body.ipaUs),
     meaningVi: requiredText(body.meaningVi, 'nghĩa', CUSTOM_WORD_LIMITS.meaningVi),
     example: requiredText(body.example, 'câu ví dụ', CUSTOM_WORD_LIMITS.example),
   };
@@ -497,6 +518,8 @@ export async function listVocab(
     items: items.map(({ s, status: st }) => ({
       wordId: s.word.id,
       lemma: s.word.lemma,
+      ipaUs: s.word.ipaUs,
+      pos: s.sense?.pos ?? '',
       meaningVi: s.sense?.meaningVi ?? '',
       status: st,
       sourceLesson: sourceLessonDto(s.sourceLesson),

@@ -1,0 +1,8 @@
+.pos {
+  font-size: var(--fs-sm);
+  font-weight: 400;
+  font-style: italic;
+  color: var(--color-muted);
+  text-decoration: none;
+  white-space: nowrap;
+}

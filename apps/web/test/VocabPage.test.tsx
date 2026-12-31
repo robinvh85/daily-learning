@@ -58,6 +58,8 @@ const book: VocabListResponse = {
     {
       wordId: 1,
       lemma: 'run',
+      ipaUs: '/x/',
+      pos: 'noun',
       meaningVi: 'điều hành',
       status: 'learning',
       sourceLesson: null,
@@ -67,6 +69,8 @@ const book: VocabListResponse = {
     {
       wordId: 2,
       lemma: 'platform',
+      ipaUs: '/x/',
+      pos: 'noun',
       meaningVi: 'sân ga',
       status: 'new',
       sourceLesson: null,
@@ -76,6 +80,8 @@ const book: VocabListResponse = {
     {
       wordId: 3,
       lemma: 'owner',
+      ipaUs: '/x/',
+      pos: 'noun',
       meaningVi: 'chủ',
       status: 'known',
       sourceLesson: null,
@@ -202,7 +208,7 @@ describe('VocabPage', () => {
     renderPage({ due: twoCards });
     await user.click(await screen.findByRole('button', { name: 'Xem nghĩa' }));
     expect(screen.getByText('nghĩa của run')).toBeInTheDocument();
-    expect(screen.getByText('động từ')).toBeInTheDocument();
+    expect(screen.getByTitle('động từ')).toHaveTextContent('(v)');
     const group = screen.getByRole('group', { name: 'Bạn nhớ từ này thế nào?' });
     expect(
       within(group)
@@ -407,6 +413,14 @@ describe('VocabPage', () => {
     remove.mockRestore();
   });
 
+  it('shows the part of speech and the IPA before the card is flipped', async () => {
+    renderPage({ due: twoCards });
+    const article = await screen.findByRole('article', { name: 'Thẻ từ run' });
+    expect(within(article).getByTitle('động từ')).toHaveTextContent('(v)');
+    expect(within(article).getByText('/rʌn/')).toBeInTheDocument();
+    expect(within(article).queryByText('nghĩa của run')).toBeNull();
+  });
+
   it('plays the word audio', async () => {
     const stub = installMediaStub();
     try {
@@ -472,6 +486,8 @@ describe('VocabPage', () => {
     const { calls } = renderPage({ due: twoCards });
     const list = await screen.findByRole('list', { name: 'Danh sách từ đã lưu' });
     expect(within(list).getByText('điều hành')).toBeInTheDocument();
+    expect(within(list).getAllByTitle('danh từ')[0]).toHaveTextContent('(n)');
+    expect(within(list).getAllByText('/x/')).toHaveLength(3);
     expect(within(list).getByText('Đang ôn')).toBeInTheDocument();
     expect(within(list).getByText('Mới')).toBeInTheDocument();
 
@@ -516,6 +532,8 @@ describe('adding a word', () => {
     const save = within(form).getByRole('button', { name: 'Lưu vào sổ từ' });
     expect(save).toBeDisabled();
     await user.type(within(form).getByLabelText('Từ'), 'reluctant');
+    await user.selectOptions(within(form).getByLabelText(/^Loại từ/), 'adjective');
+    await user.type(within(form).getByLabelText(/^Phiên âm/), 'rɪˈlʌktənt');
     await user.type(within(form).getByLabelText('Nghĩa'), 'miễn cưỡng');
     await user.type(within(form).getByLabelText('Câu ví dụ'), 'She was reluctant to leave.');
     await user.click(save);
@@ -532,6 +550,8 @@ describe('adding a word', () => {
         url: '/api/vocab',
         body: {
           word: 'reluctant',
+          pos: 'adjective',
+          ipaUs: 'rɪˈlʌktənt',
           meaningVi: 'miễn cưỡng',
           example: 'She was reluctant to leave.',
         },
