@@ -1,0 +1,13 @@
+lemma: believe
+ipa_us: /bɪˈliːv/
+cefr: A1
+oxford3000: true
+forms: [believes, believed, believing]
+senses:
+  - key: believe
+    pos: verb
+    vi: tin, tin rằng
+    en: to think that something is true
+    collocations: [believe a story, hard to believe]
+    example: I can’t believe it’s already December!
+status: draft

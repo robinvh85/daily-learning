@@ -1,0 +1,13 @@
+lemma: novel
+ipa_us: /ˈnɑːvl/
+cefr: A2
+oxford3000: true
+forms: [novels]
+senses:
+  - key: novel
+    pos: noun
+    vi: tiểu thuyết
+    en: a long written story about people and events that are not real
+    collocations: [read a novel, a famous novel]
+    example: She is writing her first novel.
+status: draft

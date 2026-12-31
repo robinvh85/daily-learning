@@ -82,6 +82,7 @@ senses:
   work: job
   stop: stop
   get: become # "Getting wet"
+  may: month
 
 ignore: [Ho Chi Minh City]
 
@@ -125,3 +126,9 @@ questions:
     feedback_ok: 'Đúng: “I check the weather forecast every morning before I go out.”'
     feedback_wrong: Chưa đúng. Đọc câu đầu của đoạn 4.
     evidence: p4s1
+
+grammar:
+  - point: conditionals-zero-first
+    segment: p4s2
+    match: If … says … leave
+    note: 'Thói quen: cả hai vế đều hiện tại đơn (loại 0).'

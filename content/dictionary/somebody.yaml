@@ -1,0 +1,12 @@
+lemma: somebody
+ipa_us: /ˈsʌmbədi/
+cefr: A1
+oxford3000: true
+senses:
+  - key: somebody
+    pos: pronoun
+    vi: ai đó, có người
+    en: a person; “someone”
+    collocations: [somebody else, somebody new]
+    example: Somebody left a bag on the bus.
+status: draft

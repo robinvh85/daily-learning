@@ -1,0 +1,12 @@
+lemma: yesterday
+ipa_us: /ˈjestərdeɪ/
+cefr: A1
+oxford3000: true
+senses:
+  - key: yesterday
+    pos: adverb
+    vi: hôm qua
+    en: on the day before today
+    collocations: [yesterday morning, late yesterday]
+    example: I called you yesterday.
+status: draft

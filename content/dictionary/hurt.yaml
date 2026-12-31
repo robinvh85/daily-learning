@@ -1,0 +1,13 @@
+lemma: hurt
+ipa_us: /hɝːt/
+cefr: A2
+oxford3000: true
+forms: [hurts, hurting]
+senses:
+  - key: hurt
+    pos: verb
+    vi: đau, làm đau
+    en: to feel painful, or to cause pain
+    collocations: [my back hurts, hurt your foot]
+    example: My feet hurt after the long walk.
+status: draft

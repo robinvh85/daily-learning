@@ -1,0 +1,113 @@
+slug: present-perfect-for-since
+title: Hiện tại hoàn thành với for và since
+title_en: Present perfect with for and since
+level: A2+
+group: tenses
+summary: Dùng have / has + V3 với for hoặc since để nói về việc bắt đầu trong quá khứ và vẫn còn đến
+  bây giờ.
+discover:
+  question: Bà Hoa bây giờ còn bán phở không? Sau for và sau since là loại thông tin gì?
+  answer:
+    Vẫn còn bán, nên dùng has sold chứ không dùng sold. for + khoảng thời gian (for ten years);
+    since + mốc bắt đầu (since 2015, since she opened the shop).
+  pinned:
+    - making-a-doctors-appointment#l4
+    - introducing-yourself-at-work#l6
+form:
+  - label: for + khoảng thời gian
+    pattern: S + have / has + V3 + for + khoảng thời gian
+    example: I've worked here for four years.
+  - label: since + mốc bắt đầu
+    pattern: S + have / has + V3 + since + mốc thời gian
+    example: I've lived here since 2015.
+  - label: since + mệnh đề
+    pattern: S + have / has + V3 + since + S + quá khứ đơn
+    example: I've known her since I was ten.
+  - label: Hỏi bao lâu
+    pattern: How long + have / has + S + V3?
+    example: How long have you studied English?
+  - label: Phủ định
+    pattern: S + haven't / hasn't + V3 + for / since ...
+    example: I haven't seen him since Monday.
+usage:
+  - Việc bắt đầu trong quá khứ và đến bây giờ vẫn đúng.
+  - for trả lời "được bao lâu" (for two weeks, for a long time); since trả lời "từ khi nào" (since
+    Monday, since last year).
+  - Việc đã kết thúc thì dùng quá khứ đơn - I worked there for two years (bây giờ không làm nữa).
+  - Tiếng Việt nói "tôi sống ở đây mười năm rồi", tiếng Anh dùng hiện tại hoàn thành - I have lived
+    here for ten years, không dùng I live.
+signals:
+  - for ten years
+  - for a long time
+  - since 2015
+  - since then
+  - How long
+common_mistakes:
+  - wrong: I live here since 2015.
+    right: I have lived here since 2015.
+    why: Việc kéo dài từ quá khứ đến nay → have lived.
+  - wrong: I've worked here since three years.
+    right: I've worked here for three years.
+    why: three years là khoảng thời gian → for.
+  - wrong: How long do you know her?
+    right: How long have you known her?
+    why: Hỏi khoảng thời gian tính đến bây giờ → How long have you + V3.
+exercises:
+  - type: choice
+    prompt: She has worked at the hotel ___ 2022.
+    options:
+      - for
+      - since
+      - from
+    correct: 1
+    explain: 2022 là mốc bắt đầu → since.
+  - type: choice
+    prompt: We have known each other ___ ten years.
+    options:
+      - for
+      - since
+      - in
+    correct: 0
+    explain: ten years là khoảng thời gian → for.
+  - type: choice
+    prompt: How long ___ you had this phone?
+    options:
+      - do
+      - did
+      - have
+    correct: 2
+    explain: had ở đây là V3 → have you had.
+  - type: gap
+    prompt: I ___ (live) in this city since I was a child.
+    answer: have lived
+    accept:
+      - "'ve lived"
+    explain: since + mốc → have + V3.
+  - type: gap
+    prompt: He ___ (not / call) me since last week.
+    answer: hasn't called
+    accept:
+      - has not called
+    explain: he → hasn't + V3.
+  - type: order
+    words:
+      - have
+      - you
+      - worked
+      - how
+      - long
+      - here
+    answer: How long have you worked here?
+    explain: How long + have + S + V3.
+  - type: find_error
+    sentence: My aunt has been a teacher since twenty years.
+    wrong: since
+    right: for
+    explain: twenty years là khoảng thời gian → for.
+  - type: find_error
+    sentence: I know him since 2010.
+    wrong: know
+    right: have known
+    explain: Từ 2010 đến nay → have known.
+detect: \b(since|for (a|\w+) (long time|years?|months?|weeks?|days?)|how long have)\b
+status: draft

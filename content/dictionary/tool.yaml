@@ -1,0 +1,13 @@
+lemma: tool
+ipa_us: /tuːl/
+cefr: A2
+oxford3000: true
+forms: [tools]
+senses:
+  - key: tool
+    pos: noun
+    vi: công cụ, dụng cụ
+    en: something that helps you do a job
+    collocations: [a useful tool, a new tool]
+    example: This app is a useful tool for learning.
+status: draft

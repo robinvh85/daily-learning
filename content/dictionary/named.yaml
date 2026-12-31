@@ -1,0 +1,12 @@
+lemma: named
+ipa_us: /neɪmd/
+cefr: A2
+oxford3000: false
+senses:
+  - key: named
+    pos: adjective
+    vi: tên là
+    en: having the name
+    collocations: [a man named Tom, a cat named Milo]
+    example: I have a friend named Anna.
+status: draft

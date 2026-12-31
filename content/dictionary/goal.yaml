@@ -1,0 +1,13 @@
+lemma: goal
+ipa_us: /ɡoʊl/
+cefr: A2
+oxford3000: true
+forms: [goals]
+senses:
+  - key: aim
+    pos: noun
+    vi: mục tiêu
+    en: something that you want to do in the future
+    collocations: [set a goal, the same goal]
+    example: My goal is to read one book a month.
+status: draft

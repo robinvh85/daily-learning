@@ -1,0 +1,13 @@
+lemma: fridge
+ipa_us: /frɪdʒ/
+cefr: A2
+oxford3000: true
+forms: [fridges]
+senses:
+  - key: fridge
+    pos: noun
+    vi: tủ lạnh
+    en: a kitchen machine that keeps food cold
+    collocations: [in the fridge, a big fridge]
+    example: There is some milk in the fridge.
+status: draft

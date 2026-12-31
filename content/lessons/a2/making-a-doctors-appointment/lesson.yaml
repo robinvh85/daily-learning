@@ -149,3 +149,7 @@ grammar:
     segment: l9
     match: Can I get
     note: 'Lễ tân lịch sự xin thông tin: Can I get your name…?'
+  - point: present-perfect-for-since
+    segment: l4
+    match: I've had … since Monday
+    note: since + mốc bắt đầu; bây giờ vẫn còn ho.

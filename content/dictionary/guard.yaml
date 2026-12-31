@@ -1,0 +1,13 @@
+lemma: guard
+ipa_us: /ɡɑːrd/
+cefr: B1
+oxford3000: true
+forms: [guards]
+senses:
+  - key: person
+    pos: noun
+    vi: bảo vệ
+    en: a person who keeps a place safe
+    collocations: [a security guard, a night guard]
+    example: The guard opens the door at seven.
+status: draft

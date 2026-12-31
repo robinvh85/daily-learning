@@ -1,0 +1,13 @@
+lemma: picnic
+ipa_us: /ˈpɪknɪk/
+cefr: A2
+oxford3000: false
+forms: [picnics]
+senses:
+  - key: picnic
+    pos: noun
+    vi: buổi dã ngoại (ăn ngoài trời)
+    en: a meal that you take with you and eat outside
+    collocations: [have a picnic, a family picnic]
+    example: We had a picnic in the park.
+status: draft

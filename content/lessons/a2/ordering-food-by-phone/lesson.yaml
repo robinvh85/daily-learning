@@ -84,6 +84,9 @@ senses:
   so: very # "Thank you so much"
   much: thanks # "Thank you so/very much"
   card: plastic # "a card machine"
+  drink: drink
+  that: that
+  free: no_cost
 
 ignore: [Golden Bowl, Maple]
 

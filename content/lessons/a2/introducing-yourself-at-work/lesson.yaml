@@ -90,6 +90,11 @@ senses:
   time: time
   do: auxiliary
   to: direction
+  which: which
+  that: that
+  kind: kind
+  around: approximately
+  could: request
 
 ignore: [David, Minh]
 
@@ -162,3 +167,7 @@ grammar:
     segment: l9
     match: any questions
     note: 'any + danh từ số nhiều trong câu có if / câu hỏi.'
+  - point: present-perfect-for-since
+    segment: l6
+    match: How long have you worked
+    note: Hỏi khoảng thời gian tính đến bây giờ.

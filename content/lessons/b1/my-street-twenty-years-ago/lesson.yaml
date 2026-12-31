@@ -1,0 +1,167 @@
+# Reading lesson (day 23). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: B1
+topic: daily-life
+title: My Street, Twenty Years Ago
+order: 23
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: When I walk down my street today, I see cafés, phone stores, and tall apartment buildings.
+    text_vi: Hôm nay đi dọc con phố của mình, tôi thấy quán cà phê, cửa hàng điện thoại và những tòa chung cư cao.
+  - id: p1s2
+    paragraph: 1
+    text_en: It is hard to believe that this place used to be so quiet.
+    text_vi: Khó mà tin nơi này từng yên tĩnh đến vậy.
+  - id: p2s1
+    paragraph: 2
+    text_en: Twenty years ago, there used to be a rice field behind our house.
+    text_vi: Hai mươi năm trước, sau nhà tôi từng có một cánh đồng lúa.
+  - id: p2s2
+    paragraph: 2
+    text_en: My friends and I used to fly kites there after school.
+    text_vi: Tan học, tôi và bạn bè hay thả diều ở đó.
+  - id: p2s3
+    paragraph: 2
+    text_en: We didn’t use to have phones, so our mothers stood at the door and shouted our names at dinnertime.
+    text_vi: Hồi đó chúng tôi không có điện thoại, nên đến giờ cơm, các mẹ đứng ở cửa gọi tên từng đứa.
+  - id: p3s1
+    paragraph: 3
+    text_en: The shop on the corner used to belong to an old man named Mr. Tu.
+    text_vi: Cửa tiệm ở góc phố từng là của một ông cụ tên Tư.
+  - id: p3s2
+    paragraph: 3
+    text_en: He used to repair radios, and he let us listen to music while he worked.
+    text_vi: Ông từng sửa radio, và cho chúng tôi nghe nhạc trong lúc ông làm việc.
+  - id: p3s3
+    paragraph: 3
+    text_en: Today, that shop sells bubble tea, and there is always a line outside.
+    text_vi: Bây giờ, tiệm đó bán trà sữa, và bên ngoài lúc nào cũng có người xếp hàng.
+  - id: p4s1
+    paragraph: 4
+    text_en: Some changes are good.
+    text_vi: Một số thay đổi là tốt.
+  - id: p4s2
+    paragraph: 4
+    text_en: The road used to flood every summer, but now it stays dry.
+    text_vi: Con đường từng ngập mỗi mùa hè, nhưng giờ thì khô ráo.
+  - id: p4s3
+    paragraph: 4
+    text_en: My parents can walk to a clinic in five minutes.
+    text_vi: Bố mẹ tôi đi bộ năm phút là tới phòng khám.
+  - id: p4s4
+    paragraph: 4
+    text_en: Still, I sometimes miss the sound of the frogs at night.
+    text_vi: Dù vậy, đôi khi tôi vẫn nhớ tiếng ếch kêu ban đêm.
+  - id: p5s1
+    paragraph: 5
+    text_en: Last week, I bought a kite for my daughter.
+    text_vi: Tuần trước, tôi mua cho con gái một con diều.
+  - id: p5s2
+    paragraph: 5
+    text_en: There is no rice field anymore, so we flew it from the roof of our building.
+    text_vi: Không còn cánh đồng lúa nữa, nên hai bố con thả diều trên sân thượng tòa nhà.
+
+focus_words: [rice field, kite, belong to, radio, line, frog, roof, believe, daughter]
+
+senses:
+  walk: verb
+  see: see
+  be: linking
+  to: infinitive
+  'to#2': direction # "walk to a clinic"
+  that: conjunction
+  'that#2': that # "Today, that shop sells"
+  so: so
+  'so#1': very # "be so quiet."
+  have: own
+  at: time
+  'at#1': place # "stood at the door"
+  on: place
+  work: work
+  change: noun
+  stay: keep_being
+  dry: weather
+  in: time
+  still: however
+  miss: long_for
+  sound: noise
+  last: previous
+  for: purpose
+
+ignore: [Tu]
+
+questions:
+  - prompt: What was behind the writer’s house twenty years ago?
+    options:
+      - A school
+      - A rice field
+      - A radio shop
+    correct: 1
+    feedback_ok: 'Đúng: “There used to be a rice field behind our house.”'
+    feedback_wrong: Chưa đúng. Đọc câu đầu của đoạn 2.
+    evidence: p2s1
+  - prompt: How did the children know it was time for dinner?
+    options:
+      - They had phones
+      - They heard the radio
+      - Their mothers shouted their names
+    correct: 2
+    feedback_ok: 'Đúng: các mẹ đứng ở cửa gọi tên.'
+    feedback_wrong: Chưa đúng. Đọc câu cuối của đoạn 2.
+    evidence: p2s3
+  - prompt: What did Mr. Tu use to do?
+    options:
+      - Repair radios
+      - Sell bubble tea
+      - Teach music
+    correct: 0
+    feedback_ok: 'Đúng: “He used to repair radios.”'
+    feedback_wrong: Chưa đúng. Trà sữa là chuyện bây giờ. Đọc câu thứ hai của đoạn 3.
+    evidence: p3s2
+  - prompt: Which change does the writer think is good?
+    options:
+      - There are no frogs now
+      - The road doesn’t flood anymore
+      - The street is busier
+    correct: 1
+    feedback_ok: 'Đúng: con đường từng ngập mỗi mùa hè, giờ khô ráo.'
+    feedback_wrong: Chưa đúng. Đọc lại đầu đoạn 4.
+    evidence: p4s2
+  - prompt: Why did they fly the kite from the roof?
+    options:
+      - The roof is quieter
+      - The weather was bad
+      - The rice field is gone
+    correct: 2
+    feedback_ok: 'Đúng: “There is no rice field anymore.”'
+    feedback_wrong: Chưa đúng. Đọc câu cuối của bài.
+    evidence: p5s2
+
+grammar:
+  - point: used-to
+    segment: p1s2
+    match: used to be
+    note: 'Trạng thái ngày xưa, bây giờ không còn: used to + V.'
+  - point: used-to
+    segment: p2s1
+    match: there used to be
+    note: there used to be = ngày xưa từng có.
+  - point: used-to
+    segment: p2s2
+    match: used to fly
+    note: Thói quen lặp lại trong quá khứ.
+  - point: used-to
+    segment: p2s3
+    match: didn't use to have
+    note: "Phủ định: didn't use to (use không có d)."
+  - point: used-to
+    segment: p3s1
+    match: used to belong
+    note: Ngày xưa là của ông Tư, giờ không phải nữa.
+  - point: used-to
+    segment: p4s2
+    match: used to flood
+    note: 'Đối lập với hiện tại: but now it stays dry.'

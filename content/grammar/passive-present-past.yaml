@@ -1,0 +1,103 @@
+slug: passive-present-past
+title: 'Câu bị động: hiện tại và quá khứ đơn'
+title_en: 'Passive voice: present and past simple'
+level: B1
+group: sentence
+summary: Dùng câu bị động khi việc xảy ra với ai / cái gì quan trọng hơn người làm, hoặc khi không
+  biết, không cần nói ai làm.
+discover:
+  question: Trong "The package was sent on Monday", câu có cho biết ai gửi không? Động từ gồm mấy phần?
+  answer: Không nói ai gửi, vì điều quan trọng là gói hàng. Động từ gồm be (am / is / are / was /
+    were) + V3.
+form:
+  - label: Hiện tại
+    pattern: S + am / is / are + V3
+    example: Coffee is grown in this area.
+  - label: Quá khứ
+    pattern: S + was / were + V3
+    example: The package was sent on Monday.
+  - label: Phủ định
+    pattern: S + be + not + V3
+    example: The box wasn't opened.
+  - label: Nghi vấn
+    pattern: Be + S + V3? · Wh- + be + S + V3?
+    example: When was the package delivered?
+  - label: Nói rõ người làm
+    pattern: ... + by + người / vật làm
+    example: This book was written by a doctor.
+usage:
+  - Nói về quy trình, cách làm ra một thứ - The beans are picked, dried, and roasted.
+  - Không biết hoặc không cần nói ai làm - My bike was stolen.
+  - be chia theo chủ ngữ và thì; V3 giữ nguyên - it is made, they are made, it was made.
+  - Chỉ thêm by khi người làm là thông tin quan trọng.
+signals:
+  - by
+  - every year
+  - in the nineteenth century
+  - yesterday
+common_mistakes:
+  - wrong: The coffee is grow here.
+    right: The coffee is grown here.
+    why: 'Sau be phải là V3: grown.'
+  - wrong: The package sent on Monday.
+    right: The package was sent on Monday.
+    why: Gói hàng không tự gửi → cần was + V3.
+  - wrong: The house was build in 1990.
+    right: The house was built in 1990.
+    why: build → built (V3).
+exercises:
+  - type: choice
+    prompt: English ___ in many countries.
+    options:
+      - speaks
+      - is spoken
+      - is speaking
+    correct: 1
+    explain: Tiếng Anh được nói → is + V3 (spoken).
+  - type: choice
+    prompt: The windows ___ yesterday.
+    options:
+      - are cleaned
+      - was cleaned
+      - were cleaned
+    correct: 2
+    explain: yesterday + chủ ngữ số nhiều → were cleaned.
+  - type: choice
+    prompt: This soup was made ___ my grandmother.
+    options:
+      - from
+      - by
+      - with
+    correct: 1
+    explain: Người làm → by.
+  - type: gap
+    prompt: These shoes ___ (make) in Vietnam.
+    answer: are made
+    explain: Chủ ngữ số nhiều, sự thật hiện tại → are made.
+  - type: gap
+    prompt: The letter ___ (write) in 1950.
+    answer: was written
+    explain: in 1950 → was + V3 (written).
+  - type: order
+    words:
+      - a
+      - opened
+      - neighbor
+      - by
+      - the
+      - was
+      - box
+    answer: The box was opened by a neighbor.
+    explain: S + was + V3 + by + người làm.
+  - type: find_error
+    sentence: Breakfast is serve at seven.
+    wrong: serve
+    right: served
+    explain: 'Sau is là V3: served.'
+  - type: find_error
+    sentence: My phone was took by a child.
+    wrong: took
+    right: taken
+    explain: take → took → taken; bị động dùng V3.
+detect: \b(is|are|was|were|be)\b.*\b(\w+ed|sent|grown|brought|taken|written|made|ground|broken)\b
+status: draft

@@ -1,0 +1,12 @@
+lemma: pink
+ipa_us: /pɪŋk/
+cefr: A1
+oxford3000: true
+senses:
+  - key: pink
+    pos: adjective
+    vi: (màu) hồng
+    en: having a color between red and white
+    collocations: [a pink shirt, light pink]
+    example: The flowers in the garden are pink.
+status: draft

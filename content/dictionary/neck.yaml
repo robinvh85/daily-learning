@@ -1,0 +1,13 @@
+lemma: neck
+ipa_us: /nek/
+cefr: A2
+oxford3000: true
+forms: [necks]
+senses:
+  - key: neck
+    pos: noun
+    vi: cổ
+    en: the part of your body between your head and your shoulders
+    collocations: [a long neck, my neck hurts]
+    example: My neck hurts when I turn my head.
+status: draft

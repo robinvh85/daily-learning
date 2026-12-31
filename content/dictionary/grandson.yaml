@@ -1,0 +1,13 @@
+lemma: grandson
+ipa_us: /ˈɡrænsʌn/
+cefr: B1
+oxford3000: false
+forms: [grandsons]
+senses:
+  - key: grandson
+    pos: noun
+    vi: cháu trai (của ông bà)
+    en: the son of your son or daughter
+    collocations: [a new grandson, their grandson]
+    example: Her grandson visits her every Sunday.
+status: draft

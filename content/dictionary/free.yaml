@@ -9,4 +9,10 @@ senses:
     en: costing no money
     collocations: [free delivery, free tickets, for free]
     example: Children under five travel for free.
+  - key: available
+    pos: adjective
+    vi: rảnh, rỗi
+    en: not busy or working
+    collocations: [free on Sunday, a free day]
+    example: Are you free tomorrow evening?
 status: reviewed

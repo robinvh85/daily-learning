@@ -1,0 +1,13 @@
+lemma: plane
+ipa_us: /pleɪn/
+cefr: A1
+oxford3000: true
+forms: [planes]
+senses:
+  - key: plane
+    pos: noun
+    vi: máy bay
+    en: a vehicle with wings that flies
+    collocations: [by plane, on the plane]
+    example: The plane leaves at noon.
+status: draft

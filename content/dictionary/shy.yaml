@@ -1,0 +1,13 @@
+lemma: shy
+ipa_us: /ʃaɪ/
+cefr: B1
+oxford3000: true
+forms: [shyer, shyest]
+senses:
+  - key: shy
+    pos: adjective
+    vi: nhút nhát, ngại ngùng
+    en: nervous about talking to other people
+    collocations: [a shy child, too shy to speak]
+    example: He was shy at school.
+status: draft

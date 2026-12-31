@@ -1,0 +1,13 @@
+lemma: position
+ipa_us: /pəˈzɪʃn/
+cefr: B1
+oxford3000: true
+forms: [positions]
+senses:
+  - key: job
+    pos: noun
+    vi: vị trí (công việc), chức vụ
+    en: a job in a company
+    collocations: [the same position, a new position]
+    example: She has a good position at a bank.
+status: draft

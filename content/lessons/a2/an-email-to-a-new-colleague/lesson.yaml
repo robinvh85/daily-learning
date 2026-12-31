@@ -107,6 +107,7 @@ senses:
   by#2: near # "by the window"
   about: topic
   work: work
+  that: that
 
 ignore: [Sarah, Huong, Minh]
 

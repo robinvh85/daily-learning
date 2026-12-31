@@ -10,4 +10,10 @@ senses:
     en: to have a particular flavor
     collocations: [taste good, taste better, taste sweet]
     example: This soup tastes a little salty.
+  - key: flavor
+    pos: noun
+    vi: vị
+    en: what food or drink is like in your mouth
+    collocations: [a sweet taste, the taste of coffee]
+    example: I don’t like the taste of milk.
 status: reviewed

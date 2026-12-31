@@ -1,0 +1,13 @@
+lemma: radio
+ipa_us: /ˈreɪdioʊ/
+cefr: A1
+oxford3000: true
+forms: [radios]
+senses:
+  - key: radio
+    pos: noun
+    vi: máy radio, đài
+    en: a machine that you use to listen to programs and music
+    collocations: [listen to the radio, an old radio]
+    example: My grandfather listens to the radio every morning.
+status: draft

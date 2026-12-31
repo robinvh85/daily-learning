@@ -1,0 +1,13 @@
+lemma: boat
+ipa_us: /boʊt/
+cefr: A1
+oxford3000: true
+forms: [boats]
+senses:
+  - key: boat
+    pos: noun
+    vi: thuyền, tàu nhỏ
+    en: a small vehicle that travels on water
+    collocations: [by boat, a fishing boat]
+    example: We went to the island by boat.
+status: draft

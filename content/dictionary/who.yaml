@@ -1,0 +1,18 @@
+lemma: who
+ipa_us: /huː/
+cefr: A1
+oxford3000: true
+senses:
+  - key: question
+    pos: pronoun
+    vi: ai
+    en: used to ask which person
+    collocations: [who is it?, who else]
+    example: Who is that man?
+  - key: relative
+    pos: pronoun
+    vi: người mà (nối thêm thông tin về người vừa nhắc đến)
+    en: used to give more information about a person
+    collocations: [a woman who works here, the man who called]
+    example: I have a friend who lives in Japan.
+status: draft

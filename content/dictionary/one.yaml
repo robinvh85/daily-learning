@@ -2,6 +2,7 @@ lemma: one
 ipa_us: /wʌn/
 cefr: A1
 oxford3000: true
+forms: [ones]
 senses:
   - key: number
     pos: number

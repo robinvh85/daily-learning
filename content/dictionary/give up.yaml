@@ -1,0 +1,14 @@
+lemma: give up
+ipa_us: /ˌɡɪv ˈʌp/
+cefr: B1
+oxford3000: false
+is_phrase: true
+forms: [gives up, gave up, given up, giving up]
+senses:
+  - key: give_up
+    pos: phrasal verb
+    vi: bỏ cuộc, từ bỏ
+    en: to stop trying to do something
+    collocations: [don’t give up, give up easily]
+    example: Learning a language is hard, but don’t give up.
+status: draft

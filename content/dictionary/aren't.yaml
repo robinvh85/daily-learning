@@ -1,0 +1,11 @@
+lemma: aren't
+ipa_us: /ɑːrnt/
+cefr: A1
+oxford3000: false
+senses:
+  - key: are_not
+    pos: contraction
+    vi: không (viết tắt của are not)
+    en: short form of “are not”
+    example: They aren’t at home today.
+status: draft

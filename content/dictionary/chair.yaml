@@ -1,0 +1,13 @@
+lemma: chair
+ipa_us: /tʃer/
+cefr: A1
+oxford3000: true
+forms: [chairs]
+senses:
+  - key: chair
+    pos: noun
+    vi: cái ghế
+    en: a seat for one person, with a back and legs
+    collocations: [sit on a chair, an office chair]
+    example: There are four chairs in the kitchen.
+status: draft

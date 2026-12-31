@@ -1,0 +1,12 @@
+lemma: pity
+ipa_us: /ˈpɪti/
+cefr: B1
+oxford3000: false
+senses:
+  - key: shame
+    pos: noun
+    vi: điều đáng tiếc (That’s a pity. = Tiếc quá.)
+    en: used to say that you are sad or disappointed about something
+    collocations: [that’s a pity, what a pity]
+    example: It’s a pity you can’t come.
+status: draft

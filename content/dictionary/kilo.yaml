@@ -1,0 +1,13 @@
+lemma: kilo
+ipa_us: /ˈkiːloʊ/
+cefr: A2
+oxford3000: false
+forms: [kilos]
+senses:
+  - key: kilo
+    pos: noun
+    vi: ký, ki-lô-gam
+    en: a kilogram; 1,000 grams
+    collocations: [a kilo of rice, two kilos]
+    example: I bought a kilo of tomatoes.
+status: draft

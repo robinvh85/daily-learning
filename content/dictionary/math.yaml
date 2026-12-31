@@ -1,0 +1,12 @@
+lemma: math
+ipa_us: /mæθ/
+cefr: A2
+oxford3000: false
+senses:
+  - key: math
+    pos: noun
+    vi: môn toán
+    en: the study of numbers
+    collocations: [good at math, a math teacher]
+    example: Math was my favorite class.
+status: draft

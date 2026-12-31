@@ -1,0 +1,11 @@
+lemma: shouldn't
+ipa_us: /ˈʃʊdnt/
+cefr: A2
+oxford3000: false
+senses:
+  - key: should_not
+    pos: contraction
+    vi: không nên (viết tắt của should not)
+    en: short form of “should not”
+    example: You shouldn’t drink coffee at night.
+status: draft

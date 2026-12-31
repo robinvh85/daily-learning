@@ -1,0 +1,13 @@
+lemma: spicy
+ipa_us: /ˈspaɪsi/
+cefr: A2
+oxford3000: false
+forms: [spicier, spiciest]
+senses:
+  - key: spicy
+    pos: adjective
+    vi: cay
+    en: having a strong, hot taste
+    collocations: [spicy food, too spicy]
+    example: This soup is too spicy for me.
+status: draft

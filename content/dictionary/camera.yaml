@@ -1,0 +1,13 @@
+lemma: camera
+ipa_us: /ˈkæmərə/
+cefr: A1
+oxford3000: true
+forms: [cameras]
+senses:
+  - key: camera
+    pos: noun
+    vi: máy ảnh
+    en: a thing that you use to take photos
+    collocations: [a digital camera, a phone camera]
+    example: I bought a new camera for the trip.
+status: draft

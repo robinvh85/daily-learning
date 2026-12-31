@@ -1,0 +1,167 @@
+# Listening lesson (day 18). Original dialogue, en-US voices A/B.
+# A = Kate. B = Nam, her coworker.
+kind: listening
+level: A2+
+topic: daily-life
+title: A Small Accident
+order: 18
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: Nam! What happened to your arm?
+    text_vi: Nam! Tay anh bị sao vậy?
+  - id: l2
+    speaker: B
+    text_en: I fell off my bike on the way to work yesterday.
+    text_vi: Hôm qua trên đường đi làm tôi bị ngã xe đạp.
+  - id: l3
+    speaker: A
+    text_en: Oh no! Were you riding fast?
+    text_vi: Ôi không! Anh chạy nhanh lắm à?
+  - id: l4
+    speaker: B
+    text_en: Not really. I was turning left when a dog ran into the street.
+    text_vi: Không hẳn. Tôi đang rẽ trái thì có con chó chạy ra đường.
+  - id: l5
+    speaker: A
+    text_en: Did you hit it?
+    text_vi: Anh có đụng trúng nó không?
+  - id: l6
+    speaker: B
+    text_en: No, I stopped too quickly, and I fell. The dog was fine.
+    text_vi: Không, tôi thắng gấp quá nên bị ngã. Con chó không sao.
+  - id: l7
+    speaker: A
+    text_en: Was anyone there to help you?
+    text_vi: Lúc đó có ai giúp anh không?
+  - id: l8
+    speaker: B
+    text_en: Yes. A woman was waiting for the bus. She helped me stand up.
+    text_vi: Có. Một cô đang chờ xe buýt. Cô ấy đỡ tôi đứng dậy.
+  - id: l9
+    speaker: A
+    text_en: That’s lucky. Were you wearing a helmet?
+    text_vi: May quá. Lúc đó anh có đội mũ bảo hiểm không?
+  - id: l10
+    speaker: B
+    text_en: Of course. I always wear one. But it was raining, so the road was wet.
+    text_vi: Tất nhiên. Lúc nào tôi cũng đội. Nhưng trời đang mưa nên đường trơn.
+  - id: l11
+    speaker: A
+    text_en: Did you go to the hospital?
+    text_vi: Anh có đi bệnh viện không?
+  - id: l12
+    speaker: B
+    text_en: Yes. While I was waiting for the doctor, my boss called me.
+    text_vi: Có. Trong lúc tôi đang chờ bác sĩ thì sếp gọi.
+  - id: l13
+    speaker: A
+    text_en: Was he angry?
+    text_vi: Sếp có giận không?
+  - id: l14
+    speaker: B
+    text_en: No, he was very kind. He told me to stay home, but I was bored!
+    text_vi: Không, sếp tốt lắm. Sếp bảo tôi ở nhà, mà tôi thấy chán!
+  - id: l15
+    speaker: A
+    text_en: Well, let me carry your bag today.
+    text_vi: Thôi, hôm nay để tôi xách túi cho anh.
+
+focus_words: [arm, fall off, helmet, wear, hospital, lucky, angry, bored]
+
+senses:
+  to: direction
+  'to#1': recipient # "happened to your arm?"
+  'to#3': infinitive # "there to help you?"
+  'to#5': infinitive # "me to stay home,"
+  on: place
+  way: route
+  work: workplace
+  be: auxiliary
+  'be#3': linking # "dog was fine."
+  'be#4': location # "Was anyone there"
+  'be#8': linking # "road was wet."
+  'be#10': linking # "Was he angry?"
+  'be#11': linking # "he was very kind."
+  'be#12': linking # "I was bored!"
+  fast: quickly
+  run: move
+  into: inside
+  do: auxiliary
+  stop: stop
+  too: too
+  one: pronoun
+  so: so
+  go: go
+  call: phone
+  kind: kind
+  stay: remain
+  well: interjection
+
+ignore: [Nam]
+
+dictation:
+  - segment: l4
+    before: Not really. I was turning
+    answer: left
+    after: when a dog ran into the street.
+  - segment: l9
+    before: That’s lucky. Were you wearing a
+    answer: helmet
+    after: '?'
+  - segment: l12
+    before: Yes. While I was waiting for the
+    answer: doctor
+    after: ', my boss called me.'
+
+questions:
+  - prompt: Why did Nam fall?
+    options:
+      - He was riding too fast
+      - A dog ran into the street
+      - A car hit him
+    correct: 1
+    feedback_ok: 'Đúng: “I was turning left when a dog ran into the street.”'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn Nam kể lúc rẽ trái.
+    evidence: l4
+  - prompt: Who helped Nam stand up?
+    options:
+      - Kate
+      - His boss
+      - A woman at the bus stop
+    correct: 2
+    feedback_ok: 'Đúng: “A woman was waiting for the bus. She helped me stand up.”'
+    feedback_wrong: Chưa đúng. Nghe lại câu trả lời cho “Was anyone there to help you?”.
+    evidence: l8
+  - prompt: Why did Nam come back to work?
+    options:
+      - He was bored at home
+      - His boss was angry
+      - He had an important meeting
+    correct: 0
+    feedback_ok: 'Đúng: sếp bảo nghỉ ở nhà, nhưng Nam thấy chán.'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn Nam nói về sếp.
+    evidence: l14
+
+grammar:
+  - point: past-continuous
+    segment: l3
+    match: Were you riding
+    note: 'Câu hỏi: Was / Were + chủ ngữ + V-ing.'
+  - point: past-continuous
+    segment: l4
+    match: was turning … when … ran
+    note: Đang rẽ trái (việc dài) thì con chó chạy ra (việc xen vào).
+  - point: past-continuous
+    segment: l8
+    match: was waiting
+    note: Việc đang diễn ra lúc Nam bị ngã.
+  - point: past-continuous
+    segment: l9
+    match: Were you wearing
+    note: Hỏi về lúc xảy ra tai nạn.
+  - point: past-continuous
+    segment: l12
+    match: While I was waiting … called
+    note: While + quá khứ tiếp diễn, quá khứ đơn.

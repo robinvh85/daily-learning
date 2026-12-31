@@ -52,6 +52,9 @@ senses:
   take: time
   stop: stop
   leave: leave
+  which: which
+  that: that
+  where: where
 
 ignore: [Oxford]
 

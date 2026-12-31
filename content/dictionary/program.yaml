@@ -1,0 +1,13 @@
+lemma: program
+ipa_us: /ˈproʊɡræm/
+cefr: A2
+oxford3000: true
+forms: [programs]
+senses:
+  - key: computer
+    pos: noun
+    vi: chương trình (máy tính)
+    en: instructions that make a computer do something
+    collocations: [a computer program, write a program]
+    example: This program helps you learn new words.
+status: draft

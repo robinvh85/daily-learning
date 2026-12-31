@@ -9,4 +9,9 @@ senses:
     en: in a good or satisfactory way
     collocations: [fit well, sleep well, speak English well]
     example: She speaks English very well.
+  - key: interjection
+    pos: exclamation
+    vi: ừm, thôi, vậy thì (mở đầu câu nói)
+    en: used before you say something
+    example: Well, I think we should go now.
 status: reviewed

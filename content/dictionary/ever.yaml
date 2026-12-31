@@ -1,0 +1,12 @@
+lemma: ever
+ipa_us: /ˈevər/
+cefr: A1
+oxford3000: true
+senses:
+  - key: ever
+    pos: adverb
+    vi: đã bao giờ, từng (trong câu hỏi)
+    en: at any time
+    collocations: [have you ever…?]
+    example: Have you ever been to Japan?
+status: draft

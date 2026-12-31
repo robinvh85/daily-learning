@@ -1,0 +1,13 @@
+lemma: star
+ipa_us: /stɑːr/
+cefr: A1
+oxford3000: true
+forms: [stars]
+senses:
+  - key: sky
+    pos: noun
+    vi: ngôi sao
+    en: a small point of light in the sky at night
+    collocations: [look at the stars, a bright star]
+    example: You can’t see many stars in the city.
+status: draft

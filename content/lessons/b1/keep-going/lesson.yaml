@@ -1,0 +1,176 @@
+# Listening lesson (day 30). Original dialogue, en-US voices A/B.
+# A = Ms. Reed, an English teacher. B = Phong, a student.
+kind: listening
+level: B1
+topic: education
+title: Keep Going
+order: 30
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: Phong, you’ve finished the first course! How do you feel?
+    text_vi: Phong, em đã học xong khóa đầu tiên rồi! Em thấy thế nào?
+  - id: l2
+    speaker: B
+    text_en: Great! When I started, I couldn’t say a whole sentence.
+    text_vi: Tuyệt lắm ạ! Lúc mới học, em không nói nổi một câu hoàn chỉnh.
+  - id: l3
+    speaker: A
+    text_en: I remember. You used to sit in the back and look at the floor.
+    text_vi: Cô nhớ. Hồi đó em hay ngồi cuối lớp và nhìn xuống sàn.
+  - id: l4
+    speaker: B
+    text_en: I know! I was too shy to speak.
+    text_vi: Đúng ạ! Em nhút nhát quá không dám nói.
+  - id: l5
+    speaker: A
+    text_en: And now?
+    text_vi: Còn bây giờ?
+  - id: l6
+    speaker: B
+    text_en: Last week, I was waiting for a bus when a tourist asked me a question.
+    text_vi: Tuần trước, em đang chờ xe buýt thì một du khách hỏi em.
+  - id: l7
+    speaker: A
+    text_en: Did you understand her?
+    text_vi: Em có hiểu cô ấy không?
+  - id: l8
+    speaker: B
+    text_en: Yes! She said that she was lost, and I showed her the way.
+    text_vi: Có ạ! Cô ấy nói cô ấy bị lạc, và em đã chỉ đường.
+  - id: l9
+    speaker: A
+    text_en: That’s wonderful. So, what’s next for you?
+    text_vi: Tuyệt vời. Vậy tiếp theo em định làm gì?
+  - id: l10
+    speaker: B
+    text_en: I’m not sure. I might take the next course, or I might study alone.
+    text_vi: Em chưa chắc. Có thể em học khóa tiếp theo, hoặc có thể em tự học.
+  - id: l11
+    speaker: A
+    text_en: If you study alone, you’ll need a good plan.
+    text_vi: Nếu tự học, em sẽ cần một kế hoạch tốt.
+  - id: l12
+    speaker: B
+    text_en: What would you do if you were me?
+    text_vi: Nếu là em thì cô sẽ làm gì ạ?
+  - id: l13
+    speaker: A
+    text_en: I would find a partner who has the same goal.
+    text_vi: Cô sẽ tìm một người học cùng có chung mục tiêu.
+  - id: l14
+    speaker: B
+    text_en: That’s good advice. Should we practice every day?
+    text_vi: Lời khuyên hay quá. Tụi em có nên luyện tập mỗi ngày không ạ?
+  - id: l15
+    speaker: A
+    text_en: Yes, but a little is enough. The most important thing is to keep going.
+    text_vi: Có, nhưng mỗi ngày một ít là đủ. Quan trọng nhất là cứ tiếp tục.
+
+focus_words: [course, sentence, shy, tourist, lost, partner, goal, keep going]
+
+senses:
+  first: first
+  do: auxiliary
+  'do#3': action # "you do if you"
+  in: in
+  back: rear
+  floor: ground
+  be: linking
+  'be#2': auxiliary # "I was waiting for"
+  too: too
+  to: infinitive
+  speak: speak
+  last: previous
+  her: object
+  that: conjunction
+  lose: lost
+  way: route
+  so: so
+  next: following
+  for: opinion
+  take: test
+  plan: noun
+  who: relative
+  have: own
+  'a little': amount
+
+ignore: [Phong]
+
+dictation:
+  - segment: l4
+    before: I know! I was too
+    answer: shy
+    after: to speak.
+  - segment: l6
+    before: Last week, I was waiting for a bus when a
+    answer: tourist
+    after: asked me a question.
+  - segment: l13
+    before: I would find a partner who has the same
+    answer: goal
+    after: .
+
+questions:
+  - prompt: What was Phong like at the start of the course?
+    options:
+      - He talked too much
+      - He was very shy
+      - He was often late
+    correct: 1
+    feedback_ok: 'Đúng: “I was too shy to speak.”'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn cô Reed nhắc chuyện cũ.
+    evidence: l4
+  - prompt: How did Phong help the tourist?
+    options:
+      - He took her to the bus station
+      - He taught her Vietnamese
+      - He showed her the way
+    correct: 2
+    feedback_ok: 'Đúng: “She was lost, and I showed her the way.”'
+    feedback_wrong: Chưa đúng. Nghe lại câu chuyện ở chỗ chờ xe buýt.
+    evidence: l8
+  - prompt: What does the teacher think Phong should do?
+    options:
+      - Find a partner with the same goal
+      - Study for many hours every day
+      - Take a break from English
+    correct: 0
+    feedback_ok: 'Đúng: “I would find a partner who has the same goal.”'
+    feedback_wrong: Chưa đúng. Nghe lại câu trả lời cho “What would you do if you were me?”.
+    evidence: l13
+
+grammar:
+  - point: review-days-16-29
+    segment: l1
+    match: you've finished
+    note: Hiện tại hoàn thành (ngày 22).
+  - point: review-days-16-29
+    segment: l3
+    match: used to sit
+    note: used to (ngày 23).
+  - point: review-days-16-29
+    segment: l6
+    match: was waiting … when … asked
+    note: Quá khứ tiếp diễn + quá khứ đơn (ngày 18).
+  - point: review-days-16-29
+    segment: l8
+    match: said that she was
+    note: Câu tường thuật (ngày 29).
+  - point: review-days-16-29
+    segment: l10
+    match: might take … might study
+    note: 'might: chưa chắc (ngày 27).'
+  - point: review-days-16-29
+    segment: l11
+    match: If you study … you'll need
+    note: Câu điều kiện loại 1 (ngày 17).
+  - point: review-days-16-29
+    segment: l12
+    match: would you do if you were
+    note: Câu điều kiện loại 2 (ngày 28).
+  - point: review-days-16-29
+    segment: l13
+    match: who has
+    note: Mệnh đề quan hệ (ngày 24).

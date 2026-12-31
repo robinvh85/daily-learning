@@ -1,0 +1,13 @@
+lemma: rest
+ipa_us: /rest/
+cefr: A2
+oxford3000: true
+forms: [rests, rested, resting]
+senses:
+  - key: relax
+    pos: verb
+    vi: nghỉ ngơi
+    en: to relax and not do anything active
+    collocations: [rest at home, rest for a week]
+    example: You look tired. You should rest.
+status: draft

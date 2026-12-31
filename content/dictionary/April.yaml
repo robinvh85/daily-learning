@@ -1,0 +1,12 @@
+lemma: April
+ipa_us: /ˈeɪprəl/
+cefr: A1
+oxford3000: true
+senses:
+  - key: month
+    pos: noun
+    vi: tháng Tư
+    en: the fourth month of the year
+    collocations: [in April, last April]
+    example: My birthday is in April.
+status: draft

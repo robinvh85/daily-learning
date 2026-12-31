@@ -1,0 +1,112 @@
+slug: conditionals-zero-first
+title: Câu điều kiện loại 0 và loại 1
+title_en: Zero and first conditionals
+level: A2+
+group: sentence
+summary: Loại 0 nói về điều luôn đúng hoặc thói quen (nếu A thì luôn B). Loại 1 nói về điều có thể
+  xảy ra trong tương lai (nếu A thì sẽ B).
+discover:
+  question: So sánh "If I go to the market, I put..." với "If it rains, we'll go...". Câu nào nói về
+    thói quen, câu nào nói về tương lai? Động từ trong vế If ở thì nào?
+  answer: Câu đầu là thói quen (loại 0, hai vế đều hiện tại đơn). Câu sau là tương lai (loại 1, vế
+    chính dùng will). Trong cả hai loại, vế If đều dùng hiện tại đơn, không dùng will.
+  pinned:
+    - the-rainy-season#p4s2
+    - at-the-bank#l9
+    - weekend-plans#p4s3
+form:
+  - label: Loại 0 (luôn đúng, thói quen)
+    pattern: If + S + V (hiện tại đơn), S + V (hiện tại đơn)
+    example: If I buy coffee, I bring my own cup.
+  - label: Loại 1 (có thể xảy ra)
+    pattern: If + S + V (hiện tại đơn), S + will + V
+    example: If it rains, we'll stay home.
+  - label: Phủ định
+    pattern: If + S + don't / doesn't + V, S + won't + V
+    example: If we leave late, we won't find a good spot.
+  - label: Đổi thứ tự hai vế
+    pattern: S + will + V + if + S + V (không có dấu phẩy)
+    example: I'll call you if I'm late.
+  - label: Nghi vấn
+    pattern: What will + S + do if + S + V?
+    example: What will you do if it rains?
+usage:
+  - Loại 0 - thói quen, quy định, sự thật. Có thể thay if bằng when mà nghĩa gần như không đổi.
+  - Loại 1 - một việc cụ thể có thể xảy ra trong tương lai và kết quả của nó.
+  - Vế If đứng trước thì có dấu phẩy ở giữa; vế if đứng sau thì không cần.
+  - Vế chính còn có thể là lời khuyên hoặc yêu cầu - If you're tired, you should rest. / If I'm
+    late, call me.
+signals:
+  - if
+  - will / won't
+  - tomorrow
+  - next week
+common_mistakes:
+  - wrong: If it will rain, we'll stay home.
+    right: If it rains, we'll stay home.
+    why: Vế If dùng hiện tại đơn, dù nói về tương lai.
+  - wrong: If she call me, I'll tell her.
+    right: If she calls me, I'll tell her.
+    why: Vế If là hiện tại đơn → she / he / it thêm -s.
+  - wrong: If I have time, I help you tomorrow.
+    right: If I have time, I'll help you tomorrow.
+    why: Một việc cụ thể trong tương lai (tomorrow) → vế chính dùng will.
+exercises:
+  - type: choice
+    prompt: If it ___ tomorrow, we won't go to the beach.
+    options:
+      - will rain
+      - rains
+      - rained
+    correct: 1
+    explain: 'Vế If dùng hiện tại đơn: rains.'
+  - type: choice
+    prompt: If you use your own cup, the shop always ___ you a discount.
+    options:
+      - gives
+      - gave
+      - giving
+    correct: 0
+    explain: 'always → quy định, luôn như vậy: loại 0, hiện tại đơn.'
+  - type: choice
+    prompt: If we take the bus, we ___ late.
+    options:
+      - are being
+      - were
+      - will be
+    correct: 2
+    explain: Kết quả trong tương lai → will + V.
+  - type: gap
+    prompt: If she ___ (finish) work early, she'll join us.
+    answer: finishes
+    explain: 'Vế If: hiện tại đơn, chủ ngữ she → finishes.'
+  - type: gap
+    prompt: If we don't hurry, we ___ (miss) the train.
+    answer: will miss
+    accept:
+      - "'ll miss"
+      - are going to miss
+    explain: Kết quả có thể xảy ra → will miss.
+  - type: order
+    words:
+      - will
+      - do
+      - you
+      - rains
+      - it
+      - what
+      - if
+    answer: What will you do if it rains?
+    explain: Vế chính dùng will, vế if dùng hiện tại đơn (rains). Vế if đứng sau nên không cần dấu phẩy.
+  - type: find_error
+    sentence: If you will see Anna, tell her to call me.
+    wrong: will see
+    right: see
+    explain: Không dùng will trong vế If.
+  - type: find_error
+    sentence: If he don't come, I'll be sad.
+    wrong: don't
+    right: doesn't
+    explain: he → doesn't (hiện tại đơn).
+detect: \bif\b
+status: draft

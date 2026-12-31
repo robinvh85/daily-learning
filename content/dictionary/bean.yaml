@@ -1,0 +1,13 @@
+lemma: bean
+ipa_us: /biːn/
+cefr: A2
+oxford3000: true
+forms: [beans]
+senses:
+  - key: bean
+    pos: noun
+    vi: hạt (cà phê, đậu…)
+    en: a seed of some plants that is used to make food or drinks
+    collocations: [coffee beans, green beans]
+    example: These coffee beans smell great.
+status: draft

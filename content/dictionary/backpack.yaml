@@ -1,0 +1,13 @@
+lemma: backpack
+ipa_us: /ˈbækpæk/
+cefr: B1
+oxford3000: false
+forms: [backpacks]
+senses:
+  - key: backpack
+    pos: noun
+    vi: ba lô
+    en: a bag that you carry on your back
+    collocations: [a school backpack, carry a backpack]
+    example: He put his laptop in his backpack.
+status: draft

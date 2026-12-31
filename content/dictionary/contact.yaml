@@ -1,0 +1,13 @@
+lemma: contact
+ipa_us: /ˈkɑːntækt/
+cefr: B1
+oxford3000: true
+forms: [contacts]
+senses:
+  - key: person
+    pos: noun
+    vi: số liên lạc, người liên hệ (trong danh bạ)
+    en: a person whose number is saved in your phone
+    collocations: [my contacts, a new contact]
+    example: I can’t find your name in my contacts.
+status: draft

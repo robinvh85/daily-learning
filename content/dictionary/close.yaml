@@ -10,4 +10,10 @@ senses:
     en: to stop being open for people to use
     collocations: [close at…, close early]
     example: The bank closes at five today.
+  - key: near
+    pos: adjective
+    vi: gần
+    en: near; not far away
+    collocations: [close to work, very close]
+    example: My office is close to the station.
 status: reviewed

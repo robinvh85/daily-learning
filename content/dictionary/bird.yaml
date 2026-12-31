@@ -1,0 +1,13 @@
+lemma: bird
+ipa_us: /bɝːd/
+cefr: A1
+oxford3000: true
+forms: [birds]
+senses:
+  - key: bird
+    pos: noun
+    vi: con chim
+    en: an animal with wings that can usually fly
+    collocations: [a small bird, watch the birds]
+    example: A bird is sitting in the tree.
+status: draft

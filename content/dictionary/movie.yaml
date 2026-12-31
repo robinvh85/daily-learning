@@ -1,0 +1,13 @@
+lemma: movie
+ipa_us: /ˈmuːvi/
+cefr: A1
+oxford3000: true
+forms: [movies]
+senses:
+  - key: movie
+    pos: noun
+    vi: phim
+    en: a story that you watch on a screen
+    collocations: [watch a movie, a funny movie]
+    example: Let’s watch a movie tonight.
+status: draft

@@ -1,0 +1,13 @@
+lemma: clap
+ipa_us: /klæp/
+cefr: B1
+oxford3000: false
+forms: [claps, clapped, clapping]
+senses:
+  - key: clap
+    pos: verb
+    vi: vỗ tay
+    en: to hit your hands together to show that you like something
+    collocations: [clap your hands, clap loudly]
+    example: Everyone clapped at the end of the song.
+status: draft

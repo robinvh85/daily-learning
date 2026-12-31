@@ -1,0 +1,13 @@
+lemma: follow
+ipa_us: /ˈfɑːloʊ/
+cefr: A1
+oxford3000: true
+forms: [follows, followed, following]
+senses:
+  - key: do_as_told
+    pos: verb
+    vi: làm theo (lời khuyên, chỉ dẫn)
+    en: to do what someone says you should do
+    collocations: [follow advice, follow a recipe]
+    example: I followed the recipe, and the cake was great.
+status: draft

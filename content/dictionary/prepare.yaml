@@ -1,0 +1,13 @@
+lemma: prepare
+ipa_us: /prɪˈper/
+cefr: A1
+oxford3000: true
+forms: [prepares, prepared, preparing]
+senses:
+  - key: prepare
+    pos: verb
+    vi: chuẩn bị
+    en: to get ready, or make something ready
+    collocations: [prepare for a test, prepare dinner]
+    example: I need to prepare for the meeting.
+status: draft

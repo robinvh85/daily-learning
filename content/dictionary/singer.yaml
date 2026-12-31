@@ -1,0 +1,13 @@
+lemma: singer
+ipa_us: /ˈsɪŋər/
+cefr: A1
+oxford3000: true
+forms: [singers]
+senses:
+  - key: singer
+    pos: noun
+    vi: ca sĩ
+    en: a person who sings
+    collocations: [a famous singer, a pop singer]
+    example: The singer has a beautiful voice.
+status: draft

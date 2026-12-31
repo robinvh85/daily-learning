@@ -1,0 +1,13 @@
+lemma: knee
+ipa_us: /niː/
+cefr: A2
+oxford3000: false
+forms: [knees]
+senses:
+  - key: knee
+    pos: noun
+    vi: đầu gối
+    en: the part in the middle of your leg where it bends
+    collocations: [hurt my knee, a bad knee]
+    example: My knee hurts when I run.
+status: draft

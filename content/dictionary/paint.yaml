@@ -1,0 +1,13 @@
+lemma: paint
+ipa_us: /peɪnt/
+cefr: A1
+oxford3000: true
+forms: [paints, painted, painting]
+senses:
+  - key: cover
+    pos: verb
+    vi: sơn (tường, phòng)
+    en: to cover something with color
+    collocations: [paint the wall, paint a room]
+    example: We painted the kitchen yellow.
+status: draft

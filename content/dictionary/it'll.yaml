@@ -1,0 +1,11 @@
+lemma: it'll
+ipa_us: /ˈɪtl/
+cefr: A1
+oxford3000: false
+senses:
+  - key: it_will
+    pos: contraction
+    vi: nó sẽ, việc đó sẽ (viết tắt của it will)
+    en: short form of “it will”
+    example: It’ll be sunny tomorrow.
+status: draft

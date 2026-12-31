@@ -1,0 +1,13 @@
+lemma: joke
+ipa_us: /dʒoʊk/
+cefr: A2
+oxford3000: true
+forms: [jokes]
+senses:
+  - key: joke
+    pos: noun
+    vi: chuyện cười, câu đùa
+    en: a short story that makes people laugh
+    collocations: [tell a joke, a funny joke]
+    example: My uncle always tells funny jokes.
+status: draft

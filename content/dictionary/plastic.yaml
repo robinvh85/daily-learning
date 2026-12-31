@@ -1,0 +1,12 @@
+lemma: plastic
+ipa_us: /ˈplæstɪk/
+cefr: A2
+oxford3000: true
+senses:
+  - key: plastic
+    pos: noun
+    vi: nhựa
+    en: a light, strong material that is used to make many things
+    collocations: [a plastic bag, made of plastic]
+    example: These boxes are made of plastic.
+status: draft

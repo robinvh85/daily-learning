@@ -1,0 +1,13 @@
+lemma: cat
+ipa_us: /kæt/
+cefr: A1
+oxford3000: true
+forms: [cats]
+senses:
+  - key: cat
+    pos: noun
+    vi: con mèo
+    en: a small animal with soft fur that people keep at home
+    collocations: [a black cat, have a cat]
+    example: The cat is sleeping on my bed.
+status: draft

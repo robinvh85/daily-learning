@@ -1,0 +1,13 @@
+lemma: cry
+ipa_us: /kraɪ/
+cefr: A2
+oxford3000: true
+forms: [cries, cried, crying]
+senses:
+  - key: cry
+    pos: verb
+    vi: khóc
+    en: to have tears in your eyes because you are sad or hurt
+    collocations: [start to cry, cry a lot]
+    example: The baby cried all night.
+status: draft

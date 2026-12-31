@@ -9,4 +9,10 @@ senses:
     en: the time of day when there is no light
     collocations: [before dark, after dark, in the dark]
     example: Please come home before dark.
+  - key: no_light
+    pos: adjective
+    vi: tối; (màu) đậm
+    en: with little or no light; (of a color) not light
+    collocations: [a dark room, dark blue]
+    example: The room was dark and cold.
 status: reviewed

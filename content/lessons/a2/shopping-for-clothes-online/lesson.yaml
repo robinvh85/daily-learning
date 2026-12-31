@@ -89,6 +89,8 @@ senses:
   like: similar
   make: cause # "made them shorter"
   first: adverb
+  free: no_cost
+  well: well
 
 ignore: []
 
@@ -135,3 +137,7 @@ grammar:
     segment: p1s1
     match: enjoy shopping
     note: 'enjoy + V-ing.'
+  - point: reported-speech
+    segment: p2s3
+    match: said the jacket was
+    note: Kể lại lời người mua; bỏ that sau said.

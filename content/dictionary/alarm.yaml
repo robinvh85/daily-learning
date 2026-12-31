@@ -1,0 +1,13 @@
+lemma: alarm
+ipa_us: /əˈlɑːrm/
+cefr: A2
+oxford3000: true
+forms: [alarms]
+senses:
+  - key: alarm
+    pos: noun
+    vi: báo thức, chuông báo
+    en: a sound that wakes you up or warns you
+    collocations: [set an alarm, the alarm goes off]
+    example: I set an alarm for six o’clock.
+status: draft

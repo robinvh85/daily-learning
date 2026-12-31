@@ -1,0 +1,101 @@
+slug: used-to
+title: used to – thói quen và trạng thái ngày trước
+title_en: used to for past habits and states
+level: B1
+group: verb-patterns
+summary: Dùng used to + V cho việc ngày trước hay làm hoặc điều ngày trước đúng, còn bây giờ thì
+  không còn nữa.
+discover:
+  question: Cánh đồng lúa sau nhà bây giờ còn không? Người viết dùng cụm từ nào để nói về những điều
+    đã thay đổi?
+  answer: Không còn. Người viết dùng used to + động từ nguyên mẫu. Cụm này luôn ngầm so sánh ngày
+    trước với bây giờ.
+form:
+  - label: Khẳng định
+    pattern: S + used to + V
+    example: I used to live near the sea.
+  - label: Phủ định
+    pattern: S + didn't use to + V
+    example: We didn't use to have phones.
+  - label: Nghi vấn
+    pattern: Did + S + use to + V?
+    example: Did you use to live here?
+  - label: Ngày trước có ...
+    pattern: There used to be + danh từ
+    example: There used to be a rice field here.
+usage:
+  - Thói quen trong quá khứ, bây giờ không còn - He used to drink five coffees a day.
+  - Trạng thái trong quá khứ, bây giờ đã khác - This street used to be quiet.
+  - Việc chỉ xảy ra một lần thì dùng quá khứ đơn - I went to Hue last year, không nói I used to go
+    to Hue last year.
+  - Đừng nhầm với get used to + V-ing / danh từ (dần quen với) - I'm getting used to my new job.
+signals:
+  - when I was a child
+  - ... years ago
+  - but now
+  - not ... anymore
+common_mistakes:
+  - wrong: I use to play here when I was a child.
+    right: I used to play here when I was a child.
+    why: Câu khẳng định luôn viết used to, có d.
+  - wrong: I didn't used to like coffee.
+    right: I didn't use to like coffee.
+    why: "Sau didn't / did, bỏ d: use to."
+  - wrong: I used to living in the city.
+    right: I used to live in the city.
+    why: used to + động từ nguyên mẫu (ngày trước từng).
+exercises:
+  - type: choice
+    prompt: My father ___ smoke, but he quit five years ago.
+    options:
+      - use to
+      - used to
+      - is used to
+    correct: 1
+    explain: Thói quen ngày trước, nay đã bỏ → used to + V.
+  - type: choice
+    prompt: We didn't ___ have a car.
+    options:
+      - used to
+      - use to
+      - using to
+    correct: 1
+    explain: Sau didn't → use to (không có d).
+  - type: choice
+    prompt: There used to ___ a school on this corner.
+    options:
+      - be
+      - is
+      - was
+    correct: 0
+    explain: 'used to + nguyên mẫu: be.'
+  - type: gap
+    prompt: She ___ (live) in the city, but now she lives on a farm.
+    answer: used to live
+    explain: Trạng thái ngày trước → used to live.
+  - type: gap
+    prompt: ___ you use to play football at school?
+    answer: Did
+    explain: 'Câu hỏi: Did + S + use to + V.'
+  - type: order
+    words:
+      - didn't
+      - use
+      - like
+      - I
+      - to
+      - vegetables
+    answer: I didn't use to like vegetables.
+    explain: S + didn't use to + V.
+  - type: find_error
+    sentence: He used to works at night.
+    wrong: works
+    right: work
+    explain: 'Sau used to là động từ nguyên mẫu: work.'
+  - type: find_error
+    sentence: Did you used to have a dog?
+    wrong: used
+    right: use
+    explain: Sau Did → use to.
+detect: \buse[d]? to\b
+status: draft

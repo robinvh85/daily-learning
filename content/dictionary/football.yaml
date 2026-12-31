@@ -1,0 +1,12 @@
+lemma: football
+ipa_us: /ˈfʊtbɔːl/
+cefr: A1
+oxford3000: true
+senses:
+  - key: football
+    pos: noun
+    vi: bóng đá (tiếng Anh Mỹ thường gọi là soccer)
+    en: a game in which two teams try to kick a ball into a goal; “soccer” in the US
+    collocations: [play football, a football team]
+    example: My brother plays football on Saturdays.
+status: draft

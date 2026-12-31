@@ -1,0 +1,171 @@
+# Listening lesson (day 24). Original dialogue, en-US voices A/B.
+# A = a customer. B = a store clerk.
+kind: listening
+level: B1
+topic: shopping
+title: Finding the Right Gift
+order: 24
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: Hello. I’m looking for a gift for someone who has everything!
+    text_vi: Chào cô. Tôi đang tìm quà cho một người đã có đủ mọi thứ!
+  - id: l2
+    speaker: B
+    text_en: That’s always difficult. Who is it for?
+    text_vi: Như vậy lúc nào cũng khó. Quà cho ai ạ?
+  - id: l3
+    speaker: A
+    text_en: It’s for my uncle. He’s a man who loves traveling and hates shopping.
+    text_vi: Cho chú tôi. Chú thích đi du lịch và ghét mua sắm.
+  - id: l4
+    speaker: B
+    text_en: How about this bag? It’s a bag that folds up very small.
+    text_vi: Cái túi này thì sao? Loại túi gấp lại rất nhỏ.
+  - id: l5
+    speaker: A
+    text_en: It’s nice, but he has a bag which he has used for years.
+    text_vi: Đẹp đấy, nhưng chú có một cái túi dùng nhiều năm rồi.
+  - id: l6
+    speaker: B
+    text_en: I see. Does he read when he travels?
+    text_vi: Tôi hiểu. Chú ấy có đọc sách khi đi chơi không?
+  - id: l7
+    speaker: A
+    text_en: Yes, he does. He always takes a big book that weighs a kilo.
+    text_vi: Có. Lúc nào chú cũng mang theo một cuốn sách to nặng cả ký.
+  - id: l8
+    speaker: B
+    text_en: Then look at this. It’s a small light that you can put on a book.
+    text_vi: Vậy anh xem cái này. Đây là đèn nhỏ có thể kẹp vào sách.
+  - id: l9
+    speaker: A
+    text_en: Oh, that’s clever. Is it strong enough?
+    text_vi: Ồ, hay thật. Nó có đủ sáng không?
+  - id: l10
+    speaker: B
+    text_en: Yes, and the battery lasts for thirty hours.
+    text_vi: Có, và pin dùng được ba mươi tiếng.
+  - id: l11
+    speaker: A
+    text_en: He’s going to like that. Do you have one that isn’t pink?
+    text_vi: Chú sẽ thích đấy. Cô có cái nào không phải màu hồng không?
+  - id: l12
+    speaker: B
+    text_en: Sure, we have black and silver.
+    text_vi: Có chứ, chúng tôi có màu đen và màu bạc.
+  - id: l13
+    speaker: A
+    text_en: Black, please. Can you wrap it?
+    text_vi: Cho tôi màu đen. Cô gói quà giúp tôi được không?
+  - id: l14
+    speaker: B
+    text_en: Of course. The woman who wraps gifts is right over there.
+    text_vi: Tất nhiên. Cô phụ trách gói quà ở ngay đằng kia.
+  - id: l15
+    speaker: A
+    text_en: Wonderful. Thanks for your help!
+    text_vi: Tuyệt vời. Cảm ơn cô đã giúp!
+
+focus_words: [hate, fold, weigh, clever, battery, wrap, silver, pink]
+
+senses:
+  for: purpose
+  'for#4': duration # "used for years."
+  'for#5': duration # "lasts for thirty hours."
+  'for#6': reason # "Thanks for your help!"
+  who: relative
+  'who#2': question # "difficult. Who is it"
+  have: own
+  'have#3': auxiliary # "he has used for"
+  be: linking
+  'be#3': location # "gifts is right over"
+  travel: noun
+  'travel#2': verb # "he travels ?"
+  that: relative
+  'that#4': that # "like that . Do"
+  which: relative
+  see: understand
+  do: auxiliary
+  take: hold
+  book: book
+  then: in_that_case
+  on: place
+  last: continue
+  go: future
+  to: infinitive
+  like: enjoy
+  one: pronoun
+  right: exactly
+
+ignore: []
+
+dictation:
+  - segment: l4
+    before: How about this bag? It’s a bag that folds up very
+    answer: small
+    after: .
+  - segment: l10
+    before: Yes, and the
+    answer: battery
+    after: lasts for thirty hours.
+  - segment: l13
+    before: Black, please. Can you
+    answer: wrap
+    after: it?
+
+questions:
+  - prompt: Who is the gift for?
+    options:
+      - The customer’s uncle
+      - The customer’s father
+      - The clerk
+    correct: 0
+    feedback_ok: 'Đúng: “It’s for my uncle.”'
+    feedback_wrong: Chưa đúng. Nghe lại câu trả lời cho “Who is it for?”.
+    evidence: l3
+  - prompt: Why doesn’t the customer buy the bag?
+    options:
+      - It is too expensive
+      - His uncle already has one
+      - It is too small
+    correct: 1
+    feedback_ok: 'Đúng: chú đã có một cái túi dùng nhiều năm.'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn hai người nói về cái túi.
+    evidence: l5
+  - prompt: What does the customer buy?
+    options:
+      - A big book
+      - A pink light
+      - A black light for books
+    correct: 2
+    feedback_ok: 'Đúng: đèn đọc sách màu đen.'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn chọn màu gần cuối.
+    evidence: l13
+
+grammar:
+  - point: relative-clauses
+    segment: l1
+    match: someone who has
+    note: who thay cho người (someone).
+  - point: relative-clauses
+    segment: l3
+    match: who loves … hates
+    note: Một who dùng cho cả hai động từ.
+  - point: relative-clauses
+    segment: l4
+    match: that folds up
+    note: that thay cho vật (a bag).
+  - point: relative-clauses
+    segment: l5
+    match: which he has used
+    note: which làm tân ngữ (he has used the bag).
+  - point: relative-clauses
+    segment: l8
+    match: that you can put
+    note: that làm tân ngữ, có thể bỏ.
+  - point: relative-clauses
+    segment: l14
+    match: who wraps
+    note: Nói rõ là người phụ nữ nào.

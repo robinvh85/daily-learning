@@ -9,4 +9,16 @@ senses:
     en: 'used for a person or thing that is not near, or that was already mentioned'
     collocations: [that one, that day]
     example: How long does that one take?
+  - key: conjunction
+    pos: conjunction
+    vi: rằng, là
+    en: used to join two parts of a sentence
+    collocations: [say that, think that]
+    example: She said that she was tired.
+  - key: relative
+    pos: pronoun
+    vi: mà (nối thêm thông tin về người, vật vừa nhắc đến)
+    en: used to give more information about a person or thing
+    collocations: [a bag that folds, the songs that I like]
+    example: This is the book that I bought yesterday.
 status: reviewed

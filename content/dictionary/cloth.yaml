@@ -1,0 +1,12 @@
+lemma: cloth
+ipa_us: /klɔːθ/
+cefr: B1
+oxford3000: true
+senses:
+  - key: cloth
+    pos: noun
+    vi: vải
+    en: material that is used to make clothes
+    collocations: [a cloth bag, a piece of cloth]
+    example: She made a bag from old cloth.
+status: draft

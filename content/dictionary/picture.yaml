@@ -1,0 +1,13 @@
+lemma: picture
+ipa_us: /ˈpɪktʃər/
+cefr: A1
+oxford3000: true
+forms: [pictures]
+senses:
+  - key: picture
+    pos: noun
+    vi: bức tranh, hình vẽ
+    en: something that is drawn or painted
+    collocations: [draw a picture, a simple picture]
+    example: There is a picture of a boat on the wall.
+status: draft

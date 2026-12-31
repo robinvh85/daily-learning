@@ -77,3 +77,78 @@ days:
     reading: how-i-learn-english
     listening: signing-up-for-an-english-class
     grammar: review-days-1-14
+  - day: 16
+    title: Sức khỏe khi làm văn phòng
+    reading: staying-healthy-at-a-desk-job
+    listening: at-the-pharmacy
+    grammar: should-advice
+  - day: 17
+    title: Sống xanh và dã ngoại
+    reading: using-less-plastic
+    listening: planning-a-picnic
+    grammar: conditionals-zero-first
+  - day: 18
+    title: Chuyện bất ngờ
+    reading: the-night-the-power-went-out
+    listening: a-small-accident
+    grammar: past-continuous
+  - day: 19
+    title: Học điều mới
+    reading: my-mothers-first-smartphone
+    listening: when-we-were-kids
+    grammar: could-past-ability
+  - day: 20
+    title: Trải nghiệm
+    reading: my-list-of-first-times
+    listening: have-you-ever-been-to-hue
+    grammar: present-perfect-experience
+  - day: 21
+    title: Gắn bó lâu dài
+    reading: the-noodle-shop-downstairs
+    listening: a-job-interview
+    grammar: present-perfect-for-since
+  - day: 22
+    title: Sách và hành lý
+    reading: a-year-of-books
+    listening: at-the-lost-and-found
+    grammar: present-perfect-vs-past-simple
+  - day: 23
+    title: Ngày ấy và bây giờ
+    reading: my-street-twenty-years-ago
+    listening: moving-to-the-countryside
+    grammar: used-to
+  - day: 24
+    title: Những người quanh ta
+    reading: the-people-in-my-building
+    listening: finding-the-right-gift
+    grammar: relative-clauses
+  - day: 25
+    title: Đủ hay chưa đủ
+    reading: our-first-camping-trip
+    listening: looking-at-an-apartment
+    grammar: enough-too
+  - day: 26
+    title: Hành trình của một món đồ
+    reading: from-tree-to-cup
+    listening: wheres-my-package
+    grammar: passive-present-past
+  - day: 27
+    title: Tương lai chưa chắc chắn
+    reading: will-a-robot-take-my-job
+    listening: plans-for-the-long-weekend
+    grammar: may-might-possibility
+  - day: 28
+    title: Nếu như…
+    reading: if-i-had-one-free-year
+    listening: what-would-you-do
+    grammar: second-conditional
+  - day: 29
+    title: Kể lại lời người khác
+    reading: what-my-first-boss-told-me
+    listening: what-did-the-doctor-say
+    grammar: reported-speech
+  - day: 30
+    title: Nhìn lại 30 ngày
+    reading: thirty-days-later
+    listening: keep-going
+    grammar: review-days-16-29

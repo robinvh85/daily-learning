@@ -1,0 +1,129 @@
+slug: review-days-16-29
+title: Ôn tập tổng hợp ngày 16–29
+title_en: Review (days 16-29)
+level: B1
+group: review
+summary: Không có quy tắc mới. Hôm nay bạn nhìn lại các điểm ngữ pháp của ngày 16 đến 29 trong bài
+  đọc và bài nghe, rồi làm bài luyện tập trộn nhiều điểm.
+discover:
+  question: Mỗi phần tô đậm dùng một điểm ngữ pháp bạn đã học từ ngày 16. Bạn nhận ra đó là điểm nào
+    trước khi xem ghi chú không?
+  answer: Ví dụ - "was sitting" là quá khứ tiếp diễn; "used to study" là thói quen ngày trước;
+    "haven't missed ... since" là hiện tại hoàn thành; "people who speak" là mệnh đề quan hệ; "may
+    never be" là khả năng; "If I had ... would go" là câu điều kiện loại 2.
+form:
+  - label: should / shouldn't (ngày 16)
+    pattern: S + should / shouldn't + V
+    example: You shouldn't worry about mistakes.
+  - label: Điều kiện loại 0, 1 (ngày 17)
+    pattern: If + hiện tại đơn, hiện tại đơn / will + V
+    example: If you study alone, you'll need a plan.
+  - label: Quá khứ tiếp diễn (ngày 18)
+    pattern: was / were + V-ing
+    example: I was waiting for a bus when she called.
+  - label: could / couldn't (ngày 19)
+    pattern: S + could / couldn't + V
+    example: I couldn't understand the video.
+  - label: 'Hiện tại hoàn thành: trải nghiệm (ngày 20)'
+    pattern: have / has (never) + V3 · Have you ever + V3?
+    example: Have you ever been to Hue?
+  - label: for / since (ngày 21)
+    pattern: have / has + V3 + for / since
+    example: I've studied English for a month.
+  - label: Hoàn thành hay quá khứ đơn (ngày 22)
+    pattern: have + V3 (không nói lúc nào) · V-ed / V2 (có thời điểm đã qua)
+    example: I've finished the book. I finished it yesterday.
+  - label: used to (ngày 23)
+    pattern: S + used to + V
+    example: I used to give up after a week.
+  - label: Mệnh đề quan hệ (ngày 24)
+    pattern: người + who · vật + which / that
+    example: I need a partner who has the same goal.
+  - label: enough / too (ngày 25)
+    pattern: adj + enough · enough + danh từ · too + adj
+    example: I was too tired to study.
+  - label: Bị động (ngày 26)
+    pattern: am / is / are / was / were + V3
+    example: The package was sent on Monday.
+  - label: may / might (ngày 27)
+    pattern: S + may / might + V
+    example: I might take the next course.
+  - label: Điều kiện loại 2 (ngày 28)
+    pattern: If + quá khứ đơn, would + V
+    example: If I had more time, I would read more.
+  - label: Tường thuật (ngày 29)
+    pattern: said (that) ... · told + người ...
+    example: She said that she was lost.
+usage:
+  - Việc bắt đầu trong quá khứ và còn đến bây giờ → hiện tại hoàn thành; có thời điểm đã qua → quá
+    khứ đơn.
+  - Có thể xảy ra thật → điều kiện loại 1 (will); chỉ tưởng tượng → loại 2 (would).
+  - Sau should, could, may, might, would luôn là động từ nguyên mẫu, không có to.
+  - Trước khi chọn thì, hãy tìm từ tín hiệu trong câu - since, for, ago, while, yesterday, if.
+common_mistakes:
+  - wrong: I study English since January.
+    right: I have studied English since January.
+    why: since + mốc thời gian, việc còn tiếp tục → have + V3.
+  - wrong: If I will have time, I'll call you.
+    right: If I have time, I'll call you.
+    why: Vế If không dùng will.
+  - wrong: She said me that she was lost.
+    right: She told me that she was lost.
+    why: Có người nghe đi ngay sau → told.
+exercises:
+  - type: choice
+    prompt: I ___ in this city since 2015.
+    options:
+      - live
+      - have lived
+      - lived
+    correct: 1
+    explain: since 2015, còn đến bây giờ → have lived (ngày 21).
+  - type: choice
+    prompt: While I ___ dinner, the phone rang.
+    options:
+      - cook
+      - cooked
+      - was cooking
+    correct: 2
+    explain: Việc đang diễn ra khi việc khác xen vào → was cooking (ngày 18).
+  - type: choice
+    prompt: I have a friend ___ speaks three languages.
+    options:
+      - who
+      - which
+      - she
+    correct: 0
+    explain: Người, làm chủ ngữ → who (ngày 24).
+  - type: gap
+    prompt: If I ___ (be) you, I would talk to her.
+    answer: were
+    accept:
+      - was
+    explain: 'Lời khuyên với điều kiện loại 2: If I were you (ngày 28).'
+  - type: gap
+    prompt: This coffee ___ (grow) in the Central Highlands.
+    answer: is grown
+    explain: 'Bị động hiện tại: is + V3 (ngày 26).'
+  - type: order
+    words:
+      - used
+      - to
+      - live
+      - I
+      - sea
+      - near
+      - the
+    answer: I used to live near the sea.
+    explain: S + used to + V (ngày 23).
+  - type: find_error
+    sentence: The box isn't enough big for these books.
+    wrong: enough big
+    right: big enough
+    explain: Tính từ + enough (ngày 25).
+  - type: find_error
+    sentence: He told me that he can't come yesterday.
+    wrong: can't
+    right: couldn't
+    explain: "Tường thuật: can't → couldn't (ngày 29)."
+status: draft

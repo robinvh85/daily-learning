@@ -1,0 +1,13 @@
+lemma: roast
+ipa_us: /roʊst/
+cefr: B1
+oxford3000: false
+forms: [roasts, roasted, roasting]
+senses:
+  - key: roast
+    pos: verb
+    vi: rang (cà phê, hạt); quay, nướng
+    en: to cook something with dry heat
+    collocations: [roast coffee, roast a chicken]
+    example: They roast the coffee beans for fifteen minutes.
+status: draft

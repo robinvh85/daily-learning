@@ -1,0 +1,13 @@
+lemma: sad
+ipa_us: /sæd/
+cefr: A1
+oxford3000: true
+forms: [sadder, saddest]
+senses:
+  - key: sad
+    pos: adjective
+    vi: buồn
+    en: not happy
+    collocations: [feel sad, a sad story]
+    example: She was sad when her friend moved away.
+status: draft

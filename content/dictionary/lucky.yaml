@@ -1,0 +1,13 @@
+lemma: lucky
+ipa_us: /ˈlʌki/
+cefr: A2
+oxford3000: true
+forms: [luckier, luckiest]
+senses:
+  - key: lucky
+    pos: adjective
+    vi: may mắn
+    en: having good things happen to you by chance
+    collocations: [feel lucky, a lucky day]
+    example: You’re lucky to live near the beach.
+status: draft

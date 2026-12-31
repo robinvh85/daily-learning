@@ -15,4 +15,10 @@ senses:
     en: used to show that something follows from what was just said
     collocations: [then I’ll…, OK then]
     example: “The bus is late.” “Then let’s take a taxi.”
+  - key: at_that_time
+    pos: adverb
+    vi: lúc đó, khi đó
+    en: at that time in the past
+    collocations: [since then, back then]
+    example: I was only ten then.
 status: reviewed

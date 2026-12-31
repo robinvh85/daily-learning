@@ -1,0 +1,13 @@
+lemma: sing
+ipa_us: /sɪŋ/
+cefr: A1
+oxford3000: true
+forms: [sings, sang, sung, singing]
+senses:
+  - key: sing
+    pos: verb
+    vi: hát
+    en: to make music with your voice
+    collocations: [sing a song, sing well]
+    example: My mother sings when she cooks.
+status: draft

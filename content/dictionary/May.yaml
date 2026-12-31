@@ -9,4 +9,10 @@ senses:
     en: the fifth month of the year
     collocations: [in May, early May, on May 1st]
     example: My birthday is in May.
+  - key: possibility
+    pos: modal verb
+    vi: (may) có thể, có lẽ
+    en: (may) used to say that something is possible
+    collocations: [may be, may not come]
+    example: It may rain this evening.
 status: reviewed

@@ -1,0 +1,13 @@
+lemma: tent
+ipa_us: /tent/
+cefr: A2
+oxford3000: false
+forms: [tents]
+senses:
+  - key: tent
+    pos: noun
+    vi: cái lều
+    en: a small house made of cloth that you sleep in when you camp
+    collocations: [sleep in a tent, a big tent]
+    example: We put up the tent before dark.
+status: draft

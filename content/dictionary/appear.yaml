@@ -1,0 +1,13 @@
+lemma: appear
+ipa_us: /əˈpɪr/
+cefr: A2
+oxford3000: true
+forms: [appears, appeared, appearing]
+senses:
+  - key: appear
+    pos: verb
+    vi: xuất hiện, hiện ra
+    en: to start to be seen
+    collocations: [appear on the screen, suddenly appear]
+    example: A message appeared on my phone.
+status: draft

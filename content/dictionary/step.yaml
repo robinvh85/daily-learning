@@ -1,0 +1,13 @@
+lemma: step
+ipa_us: /step/
+cefr: A2
+oxford3000: true
+forms: [steps]
+senses:
+  - key: stage
+    pos: noun
+    vi: bước (trong một quá trình)
+    en: one thing in a list of things that you do
+    collocations: [the first step, step by step]
+    example: The next step is to add the eggs.
+status: draft

@@ -1,0 +1,11 @@
+lemma: they'll
+ipa_us: /ðeɪl/
+cefr: A1
+oxford3000: false
+senses:
+  - key: they_will
+    pos: contraction
+    vi: họ sẽ, chúng sẽ (viết tắt của they will)
+    en: short form of “they will”
+    example: They’ll be here in ten minutes.
+status: draft

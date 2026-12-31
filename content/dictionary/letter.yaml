@@ -1,0 +1,13 @@
+lemma: letter
+ipa_us: /ˈletər/
+cefr: A1
+oxford3000: true
+forms: [letters]
+senses:
+  - key: alphabet
+    pos: noun
+    vi: chữ cái
+    en: a sign such as A, B, or C that we write words with
+    collocations: [large letters, the first letter]
+    example: English has twenty-six letters.
+status: draft

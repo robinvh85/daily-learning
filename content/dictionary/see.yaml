@@ -22,4 +22,10 @@ senses:
     en: (of a doctor) to meet and examine someone; to visit a doctor
     collocations: [the doctor can see you, see a doctor]
     example: The doctor can see you at three o’clock.
+  - key: understand
+    pos: verb
+    vi: hiểu (I see. = Tôi hiểu rồi.)
+    en: to understand
+    collocations: [oh, I see]
+    example: Oh, I see. Thanks for your help.
 status: reviewed

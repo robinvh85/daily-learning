@@ -1,0 +1,13 @@
+lemma: wall
+ipa_us: /wɔːl/
+cefr: A1
+oxford3000: true
+forms: [walls]
+senses:
+  - key: wall
+    pos: noun
+    vi: bức tường
+    en: one of the sides of a room or building
+    collocations: [on the wall, a white wall]
+    example: There is a clock on the wall.
+status: draft

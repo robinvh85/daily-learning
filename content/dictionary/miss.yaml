@@ -10,4 +10,10 @@ senses:
     en: to not go to or not take part in something
     collocations: [miss a class, miss a meeting, miss the bus]
     example: I was sick, so I missed my English class.
+  - key: long_for
+    pos: verb
+    vi: nhớ (ai, điều gì)
+    en: to feel sad because someone or something is not with you
+    collocations: [miss home, miss my family]
+    example: I miss my old friends.
 status: reviewed

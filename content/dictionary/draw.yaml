@@ -1,0 +1,13 @@
+lemma: draw
+ipa_us: /drɔː/
+cefr: A1
+oxford3000: true
+forms: [draws, drew, drawn, drawing]
+senses:
+  - key: picture
+    pos: verb
+    vi: vẽ
+    en: to make a picture with a pen or pencil
+    collocations: [draw a picture, draw animals]
+    example: My cousin can draw very well.
+status: draft

@@ -1,0 +1,13 @@
+lemma: cookie
+ipa_us: /ˈkʊki/
+cefr: A2
+oxford3000: false
+forms: [cookies]
+senses:
+  - key: cookie
+    pos: noun
+    vi: bánh quy
+    en: a small, flat, sweet cake
+    collocations: [bake cookies, a chocolate cookie]
+    example: These cookies taste great with milk.
+status: draft

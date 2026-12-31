@@ -1,0 +1,12 @@
+lemma: surprisingly
+ipa_us: /sərˈpraɪzɪŋli/
+cefr: B1
+oxford3000: false
+senses:
+  - key: surprisingly
+    pos: adverb
+    vi: một cách bất ngờ, đáng ngạc nhiên
+    en: in a way that you did not expect
+    collocations: [surprisingly good, surprisingly easy]
+    example: The test was surprisingly easy.
+status: draft

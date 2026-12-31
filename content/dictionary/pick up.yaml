@@ -1,0 +1,14 @@
+lemma: pick up
+ipa_us: /ˌpɪk ˈʌp/
+cefr: A2
+oxford3000: false
+is_phrase: true
+forms: [picks up, picked up, picking up]
+senses:
+  - key: collect
+    pos: phrasal verb
+    vi: đến lấy, đến đón
+    en: to go and get someone or something
+    collocations: [pick up a package, pick up the children]
+    example: I have to pick up my son from school.
+status: draft

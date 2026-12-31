@@ -1,0 +1,13 @@
+lemma: how about
+ipa_us: /ˈhaʊ əˌbaʊt/
+cefr: A1
+oxford3000: false
+is_phrase: true
+senses:
+  - key: how_about
+    pos: phrase
+    vi: còn… thì sao?; … thì sao? (gợi ý)
+    en: used to suggest something or to ask about someone
+    collocations: [how about you?, how about this one?]
+    example: I’m hungry. How about pizza?
+status: draft

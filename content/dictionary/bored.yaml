@@ -1,0 +1,12 @@
+lemma: bored
+ipa_us: /bɔːrd/
+cefr: A1
+oxford3000: true
+senses:
+  - key: bored
+    pos: adjective
+    vi: chán, buồn chán
+    en: unhappy because you have nothing interesting to do
+    collocations: [get bored, bored at home]
+    example: The children were bored because of the rain.
+status: draft

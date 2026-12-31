@@ -1,0 +1,13 @@
+lemma: shoe
+ipa_us: /ʃuː/
+cefr: A1
+oxford3000: true
+forms: [shoes]
+senses:
+  - key: shoe
+    pos: noun
+    vi: chiếc giày
+    en: something that you wear on your foot
+    collocations: [a pair of shoes, new shoes]
+    example: Take off your shoes at the door, please.
+status: draft

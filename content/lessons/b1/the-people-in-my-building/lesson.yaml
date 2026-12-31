@@ -1,0 +1,177 @@
+# Reading lesson (day 24). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: B1
+topic: daily-life
+title: The People in My Building
+order: 24
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: I live in a building that has twelve floors and more than two hundred people.
+    text_vi: Tôi sống trong một tòa nhà có mười hai tầng và hơn hai trăm người.
+  - id: p1s2
+    paragraph: 1
+    text_en: For a long time, I only knew the guard who opens the gate every morning.
+    text_vi: Trong một thời gian dài, tôi chỉ biết anh bảo vệ mở cổng mỗi sáng.
+  - id: p1s3
+    paragraph: 1
+    text_en: Then the elevator broke down for a week, and everything changed.
+    text_vi: Rồi thang máy hỏng một tuần, và mọi thứ thay đổi.
+  - id: p2s1
+    paragraph: 2
+    text_en: On the stairs, I met a woman who was carrying two heavy bags of rice.
+    text_vi: Trên cầu thang, tôi gặp một chị đang xách hai bao gạo nặng.
+  - id: p2s2
+    paragraph: 2
+    text_en: I helped her, and she invited me in for tea.
+    text_vi: Tôi giúp chị, và chị mời tôi vào nhà uống trà.
+  - id: p2s3
+    paragraph: 2
+    text_en: Her name is Lien, and she is a nurse who works at night.
+    text_vi: Chị tên Liên, là y tá làm ca đêm.
+  - id: p3s1
+    paragraph: 3
+    text_en: The next day, I met the boy that plays the piano above my bedroom.
+    text_vi: Hôm sau, tôi gặp cậu bé chơi piano ở ngay trên phòng ngủ của tôi.
+  - id: p3s2
+    paragraph: 3
+    text_en: I used to be angry about the noise, but he is a shy child who practices two hours a day.
+    text_vi: Trước đây tôi bực vì tiếng ồn, nhưng đó là một cậu bé nhút nhát, mỗi ngày tập hai tiếng.
+  - id: p3s3
+    paragraph: 3
+    text_en: Now I know the songs that he plays, and I even have a favorite one.
+    text_vi: Giờ tôi biết những bài cậu chơi, và còn có một bài yêu thích nữa.
+  - id: p4s1
+    paragraph: 4
+    text_en: I also met an old couple who have lived there since the building opened.
+    text_vi: Tôi còn gặp một đôi vợ chồng già sống ở đó từ ngày tòa nhà mở cửa.
+  - id: p4s2
+    paragraph: 4
+    text_en: They have a small box which is full of photos of the area.
+    text_vi: Họ có một chiếc hộp nhỏ đựng đầy ảnh của khu này.
+  - id: p4s3
+    paragraph: 4
+    text_en: They told me stories that I will never forget.
+    text_vi: Họ kể cho tôi những câu chuyện tôi sẽ không bao giờ quên.
+  - id: p5s1
+    paragraph: 5
+    text_en: The elevator works again now.
+    text_vi: Giờ thang máy đã chạy lại.
+  - id: p5s2
+    paragraph: 5
+    text_en: But twice a week, I still take the stairs, because that is the place where I met my neighbors.
+    text_vi: Nhưng mỗi tuần hai lần, tôi vẫn đi thang bộ, vì đó là nơi tôi đã gặp những người hàng xóm của mình.
+
+focus_words: [guard, gate, break down, stairs, nurse, shy, couple, area, piano]
+
+senses:
+  in: in
+  that: relative
+  'that#5': that # "because that is the"
+  have: own
+  'have#3': auxiliary # "who have lived there"
+  floor: level
+  for: duration
+  'for#3': purpose # "in for tea."
+  time: time
+  who: relative
+  open: thing
+  'open#2': business # "building opened ."
+  then: then
+  change: verb
+  on: place
+  be: linking
+  'be#1': auxiliary # "who was carrying two"
+  her: object
+  'her#2': her # "Her name is"
+  work: work
+  'work#2': function # "elevator works again now."
+  at: time
+  next: following
+  about: topic
+  one: pronoun
+  which: relative
+  still: continuing
+  take: transport
+  where: relative
+
+ignore: [Lien]
+
+questions:
+  - prompt: Why did the writer start to meet the neighbors?
+    options:
+      - There was a party
+      - The elevator broke down
+      - The writer changed jobs
+    correct: 1
+    feedback_ok: 'Đúng: thang máy hỏng một tuần nên mọi người đi thang bộ.'
+    feedback_wrong: Chưa đúng. Đọc câu cuối của đoạn 1.
+    evidence: p1s3
+  - prompt: What is Lien’s job?
+    options:
+      - A guard
+      - A piano teacher
+      - A nurse
+    correct: 2
+    feedback_ok: 'Đúng: “She is a nurse who works at night.”'
+    feedback_wrong: Chưa đúng. Đọc câu cuối của đoạn 2.
+    evidence: p2s3
+  - prompt: How does the writer feel about the piano now?
+    options:
+      - The writer enjoys it
+      - The writer is angry about it
+      - The writer wants to learn it
+    correct: 0
+    feedback_ok: 'Đúng: người viết biết các bài đó và còn có bài yêu thích.'
+    feedback_wrong: Chưa đúng. “I used to be angry” là chuyện trước đây. Đọc câu cuối của đoạn 3.
+    evidence: p3s3
+  - prompt: What do the old couple keep in a box?
+    options:
+      - Old letters
+      - Photos of the area
+      - Keys
+    correct: 1
+    feedback_ok: 'Đúng: “a small box which is full of photos of the area”.'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 4.
+    evidence: p4s2
+  - prompt: Why does the writer still take the stairs?
+    options:
+      - For exercise
+      - The elevator is too slow
+      - It is where the writer met the neighbors
+    correct: 2
+    feedback_ok: 'Đúng: “That is the place where I met my neighbors.”'
+    feedback_wrong: Chưa đúng. Đọc câu cuối của bài.
+    evidence: p5s2
+
+grammar:
+  - point: relative-clauses
+    segment: p1s1
+    match: that has
+    note: that thay cho a building, làm chủ ngữ của has.
+  - point: relative-clauses
+    segment: p1s2
+    match: who opens
+    note: who thay cho người (the guard).
+  - point: relative-clauses
+    segment: p2s1
+    match: who was carrying
+    note: Mệnh đề who … cho biết đó là người phụ nữ nào.
+  - point: relative-clauses
+    segment: p2s3
+    match: who works
+    note: who + động từ chia theo danh từ đứng trước (a nurse → works).
+  - point: relative-clauses
+    segment: p3s3
+    match: that he plays
+    note: that làm tân ngữ (he plays the songs), có thể bỏ that.
+  - point: relative-clauses
+    segment: p4s2
+    match: which is
+    note: which thay cho vật (a small box).
+  - point: relative-clauses
+    segment: p4s3
+    match: that I will never forget
+    note: that thay cho vật (stories).

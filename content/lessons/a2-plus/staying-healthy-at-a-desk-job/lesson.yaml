@@ -1,0 +1,165 @@
+# Reading lesson (day 16). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: A2+
+topic: health
+title: Staying Healthy at a Desk Job
+order: 16
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: I work in an office, and I sit at my desk for eight hours a day.
+    text_vi: Tôi làm việc ở văn phòng, và mỗi ngày tôi ngồi ở bàn tám tiếng.
+  - id: p1s2
+    paragraph: 1
+    text_en: Last month, my back and my neck started to hurt.
+    text_vi: Tháng trước, lưng và cổ tôi bắt đầu đau.
+  - id: p1s3
+    paragraph: 1
+    text_en: I went to see a doctor, and she gave me some simple advice.
+    text_vi: Tôi đi khám bác sĩ, và chị ấy cho tôi vài lời khuyên đơn giản.
+  - id: p2s1
+    paragraph: 2
+    text_en: “You shouldn’t sit for more than an hour without a break,” she said.
+    text_vi: “Anh không nên ngồi quá một tiếng mà không nghỉ,” chị ấy nói.
+  - id: p2s2
+    paragraph: 2
+    text_en: Now I stand up every hour and walk around for a few minutes.
+    text_vi: Giờ thì cứ mỗi tiếng tôi đứng dậy và đi lại vài phút.
+  - id: p2s3
+    paragraph: 2
+    text_en: My screen was also too low.
+    text_vi: Màn hình của tôi cũng quá thấp.
+  - id: p2s4
+    paragraph: 2
+    text_en: “The top of the screen should be as high as your eyes,” the doctor explained.
+    text_vi: “Mép trên của màn hình nên cao ngang tầm mắt,” bác sĩ giải thích.
+  - id: p3s1
+    paragraph: 3
+    text_en: Food and drinks are important, too.
+    text_vi: Đồ ăn thức uống cũng quan trọng.
+  - id: p3s2
+    paragraph: 3
+    text_en: I often had lunch at my desk, and I drank three cups of coffee a day.
+    text_vi: Tôi thường ăn trưa ngay tại bàn, và uống ba ly cà phê mỗi ngày.
+  - id: p3s3
+    paragraph: 3
+    text_en: The doctor said that I should drink more water and less coffee.
+    text_vi: Bác sĩ nói tôi nên uống nhiều nước hơn và bớt cà phê.
+  - id: p3s4
+    paragraph: 3
+    text_en: She also said that I should eat away from my computer.
+    text_vi: Chị ấy còn nói tôi nên ăn ở chỗ khác, đừng ngồi trước máy tính.
+  - id: p4s1
+    paragraph: 4
+    text_en: I started to follow her advice four weeks ago, and my back feels much better.
+    text_vi: Tôi bắt đầu làm theo lời khuyên của chị ấy bốn tuần trước, và lưng tôi đỡ hơn nhiều.
+  - id: p4s2
+    paragraph: 4
+    text_en: On busy days, I sometimes forget to take breaks, so I set an alarm on my phone.
+    text_vi: Những ngày bận, đôi khi tôi quên nghỉ, nên tôi đặt báo thức trên điện thoại.
+  - id: p4s3
+    paragraph: 4
+    text_en: If your back hurts too, you shouldn’t wait as long as I did.
+    text_vi: Nếu lưng bạn cũng đau, bạn đừng nên chờ lâu như tôi.
+
+focus_words: [neck, hurt, advice, stand up, explain, low, follow, alarm]
+
+senses:
+  work: work
+  in: in
+  at: place
+  for: duration
+  last: previous
+  back: body
+  to: infinitive
+  go: go
+  see: examine
+  break: rest
+  be: linking
+  too: also
+  'too#1': too # "also too low."
+  as: comparison
+  drink: drink
+  'drink#1': noun # "and drinks are important,"
+  have: eat_drink
+  that: conjunction
+  her: her
+  much: far
+  on: day
+  'on#2': place # "alarm on my phone."
+  take: rest
+  so: so
+  do: auxiliary
+
+ignore: []
+
+questions:
+  - prompt: Why did the writer go to the doctor?
+    options:
+      - The writer had a bad cough
+      - The writer’s back and neck hurt
+      - The writer couldn’t sleep
+    correct: 1
+    feedback_ok: 'Đúng: “My back and my neck started to hurt.”'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 1.
+    evidence: p1s2
+  - prompt: What does the writer do every hour now?
+    options:
+      - Drinks a cup of coffee
+      - Calls the doctor
+      - Stands up and walks around
+    correct: 2
+    feedback_ok: 'Đúng: “Now I stand up every hour and walk around for a few minutes.”'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 2.
+    evidence: p2s2
+  - prompt: What was wrong with the writer’s screen?
+    options:
+      - It was too low
+      - It was too bright
+      - It was too small
+    correct: 0
+    feedback_ok: 'Đúng: “My screen was also too low.”'
+    feedback_wrong: Chưa đúng. Đọc câu thứ ba của đoạn 2.
+    evidence: p2s3
+  - prompt: What should the writer drink less of?
+    options:
+      - Water
+      - Coffee
+      - Tea
+    correct: 1
+    feedback_ok: 'Đúng: bác sĩ khuyên uống nhiều nước hơn và bớt cà phê.'
+    feedback_wrong: 'Chưa đúng. Đọc lại đoạn 3: “more water and less…”.'
+    evidence: p3s3
+  - prompt: Why does the writer use an alarm?
+    options:
+      - To wake up early
+      - To get to work on time
+      - To remember to take breaks
+    correct: 2
+    feedback_ok: 'Đúng: những ngày bận, người viết hay quên nghỉ nên đặt báo thức.'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 4.
+    evidence: p4s2
+
+grammar:
+  - point: should-advice
+    segment: p2s1
+    match: shouldn't sit
+    note: "shouldn't + động từ nguyên mẫu: khuyên không nên làm."
+  - point: should-advice
+    segment: p2s4
+    match: should be
+    note: 'should + be: màn hình nên ở vị trí nào.'
+  - point: should-advice
+    segment: p3s3
+    match: should drink
+    note: Sau should là động từ nguyên mẫu, không có to.
+  - point: should-advice
+    segment: p3s4
+    match: should eat
+    note: 'Lời khuyên của bác sĩ: nên làm gì.'
+  - point: should-advice
+    segment: p4s3
+    match: shouldn't wait
+    note: 'Người viết khuyên người đọc: không nên chờ lâu.'

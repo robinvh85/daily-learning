@@ -1,0 +1,169 @@
+# Listening lesson (day 26). Original dialogue, en-US voices A/B.
+# A = Nina, a customer. B = a worker at a delivery company.
+kind: listening
+level: B1
+topic: shopping
+title: Where’s My Package?
+order: 26
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: Hi, I’m calling about a package. It was sent on Monday, but it isn’t here yet.
+    text_vi: Chào anh, tôi gọi về một gói hàng. Hàng được gửi hôm thứ Hai mà đến giờ vẫn chưa tới.
+  - id: l2
+    speaker: B
+    text_en: I’m sorry about that. Can I have the order number?
+    text_vi: Tôi rất xin lỗi. Chị cho tôi xin mã đơn hàng được không?
+  - id: l3
+    speaker: A
+    text_en: Sure. It’s 4482.
+    text_vi: Vâng. Mã là 4482.
+  - id: l4
+    speaker: B
+    text_en: Thank you. Let me see. It was delivered yesterday at three.
+    text_vi: Cảm ơn chị. Để tôi xem. Hàng đã được giao lúc ba giờ hôm qua.
+  - id: l5
+    speaker: A
+    text_en: Delivered? I was home all day, and nobody came.
+    text_vi: Giao rồi à? Hôm qua tôi ở nhà cả ngày mà có ai đến đâu.
+  - id: l6
+    speaker: B
+    text_en: It was signed for by a Mr. Brown. Do you know him?
+    text_vi: Người ký nhận là một ông Brown. Chị có biết ông ấy không?
+  - id: l7
+    speaker: A
+    text_en: No, I don’t. What address was it sent to?
+    text_vi: Không. Hàng được gửi đến địa chỉ nào?
+  - id: l8
+    speaker: B
+    text_en: 15 Lake Street.
+    text_vi: Số 15 đường Lake.
+  - id: l9
+    speaker: A
+    text_en: That’s the problem. I live at 50 Lake Street!
+    text_vi: Vấn đề là ở đó. Tôi ở số 50 đường Lake!
+  - id: l10
+    speaker: B
+    text_en: Oh, I see. The number was written badly. I’m so sorry.
+    text_vi: À, tôi hiểu rồi. Con số bị viết khó đọc. Tôi thành thật xin lỗi.
+  - id: l11
+    speaker: A
+    text_en: So what happens now?
+    text_vi: Vậy bây giờ thì sao?
+  - id: l12
+    speaker: B
+    text_en: A driver will pick up the box today. Packages are usually delivered before six.
+    text_vi: Hôm nay tài xế sẽ đến lấy lại hộp hàng. Hàng thường được giao trước sáu giờ.
+  - id: l13
+    speaker: A
+    text_en: And if the box is damaged?
+    text_vi: Còn nếu hộp hàng bị hỏng?
+  - id: l14
+    speaker: B
+    text_en: Don’t worry. If anything is broken, all your money is returned.
+    text_vi: Chị yên tâm. Nếu có gì bị vỡ, chị được hoàn lại toàn bộ tiền.
+  - id: l15
+    speaker: A
+    text_en: OK. I hope Mr. Brown hasn’t opened it!
+    text_vi: Vâng. Mong là ông Brown chưa mở ra!
+
+focus_words: [package, deliver, sign for, address, pick up, damaged, broken, return]
+
+senses:
+  call: phone
+  about: topic
+  be: auxiliary
+  'be#3': location # "I was home all"
+  'be#8': linking # "box is damaged?"
+  'be#9': linking # "anything is broken, all"
+  on: day
+  that: that
+  have: own
+  order: noun
+  see: see
+  'see#2': understand # "I see . The"
+  at: time
+  'at#2': place # "live at 50 Lake"
+  by: agent
+  do: auxiliary
+  to: direction
+  so: very
+  'so#2': so # "So what happens"
+  break: damage
+  open: thing
+
+ignore: [Brown, Lake Street]
+
+dictation:
+  - segment: l1
+    before: Hi, I’m calling about a package. It was
+    answer: sent
+    after: on Monday, but it isn’t here yet.
+  - segment: l4
+    before: Thank you. Let me see. It was
+    answer: delivered
+    after: yesterday at three.
+  - segment: l14
+    before: Don’t worry. If anything is
+    answer: broken
+    after: ', all your money is returned.'
+
+questions:
+  - prompt: What was the problem with the package?
+    options:
+      - It was never sent
+      - It was delivered to the wrong address
+      - It was too big
+    correct: 1
+    feedback_ok: 'Đúng: hàng giao đến số 15, còn Nina ở số 50.'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn hai người nói về địa chỉ.
+    evidence: l9
+  - prompt: Why did this happen?
+    options:
+      - The number was not easy to read
+      - Nina wasn’t home
+      - The driver was late
+    correct: 0
+    feedback_ok: 'Đúng: “The number was written badly.”'
+    feedback_wrong: Chưa đúng. Nghe lại lời giải thích của nhân viên.
+    evidence: l10
+  - prompt: When will Nina probably get her package?
+    options:
+      - Tomorrow at three
+      - On Monday
+      - Today before six
+    correct: 2
+    feedback_ok: 'Đúng: tài xế lấy hàng hôm nay, và hàng thường được giao trước sáu giờ.'
+    feedback_wrong: Chưa đúng. Nghe lại câu trả lời cho “So what happens now?”.
+    evidence: l12
+
+grammar:
+  - point: passive-present-past
+    segment: l1
+    match: was sent
+    note: 'Không cần nói ai gửi: was + V3.'
+  - point: passive-present-past
+    segment: l4
+    match: was delivered
+    note: 'Bị động quá khứ, có thời điểm: yesterday at three.'
+  - point: passive-present-past
+    segment: l6
+    match: was signed for by
+    note: by + người thực hiện (Mr. Brown).
+  - point: passive-present-past
+    segment: l7
+    match: was it sent
+    note: 'Câu hỏi: đưa was lên trước chủ ngữ.'
+  - point: passive-present-past
+    segment: l10
+    match: was written
+    note: write → written.
+  - point: passive-present-past
+    segment: l12
+    match: are … delivered
+    note: 'Bị động hiện tại: việc thường xuyên.'
+  - point: passive-present-past
+    segment: l14
+    match: is returned
+    note: Quy định chung của công ty → bị động hiện tại.

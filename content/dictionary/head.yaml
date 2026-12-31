@@ -1,0 +1,13 @@
+lemma: head
+ipa_us: /hed/
+cefr: A1
+oxford3000: true
+forms: [heads]
+senses:
+  - key: head
+    pos: noun
+    vi: đầu; in my head = trong đầu
+    en: the top part of your body, with your face and brain
+    collocations: [in my head, on your head]
+    example: He has a hat on his head.
+status: draft

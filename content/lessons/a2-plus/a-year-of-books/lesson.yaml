@@ -1,0 +1,168 @@
+# Reading lesson (day 22). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: A2+
+topic: education
+title: A Year of Books
+order: 22
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: I have always wanted to read more, but I never had enough time.
+    text_vi: Tôi luôn muốn đọc nhiều hơn, nhưng chẳng bao giờ có đủ thời gian.
+  - id: p1s2
+    paragraph: 1
+    text_en: Last January, my friend Thu gave me a book and said, “Read ten pages a day. That’s all.”
+    text_vi: 'Tháng Một năm ngoái, bạn tôi là Thu tặng tôi một cuốn sách và nói: “Mỗi ngày đọc mười trang. Vậy thôi.”'
+  - id: p2s1
+    paragraph: 2
+    text_en: I started that night.
+    text_vi: Tôi bắt đầu ngay tối đó.
+  - id: p2s2
+    paragraph: 2
+    text_en: In the first month, I finished only one book.
+    text_vi: Trong tháng đầu, tôi chỉ đọc xong một cuốn.
+  - id: p2s3
+    paragraph: 2
+    text_en: In February, I was sick for a week, and I didn’t read at all.
+    text_vi: Tháng Hai, tôi ốm một tuần và không đọc gì cả.
+  - id: p2s4
+    paragraph: 2
+    text_en: But in March, I found a small library near my office, and I went there every lunch break.
+    text_vi: Nhưng tháng Ba, tôi tìm thấy một thư viện nhỏ gần văn phòng, và giờ nghỉ trưa nào tôi cũng đến đó.
+  - id: p3s1
+    paragraph: 3
+    text_en: Since then, I have read more than twenty books.
+    text_vi: Từ đó đến giờ, tôi đã đọc hơn hai mươi cuốn.
+  - id: p3s2
+    paragraph: 3
+    text_en: Most of them are novels, but I have also learned about history and cooking.
+    text_vi: Phần lớn là tiểu thuyết, nhưng tôi cũng học được thêm về lịch sử và nấu ăn.
+  - id: p3s3
+    paragraph: 3
+    text_en: I have even read three short books in English.
+    text_vi: Tôi còn đọc được ba cuốn sách mỏng bằng tiếng Anh.
+  - id: p3s4
+    paragraph: 3
+    text_en: The first one took me two months, but the third one took only ten days.
+    text_vi: Cuốn đầu tiên tôi đọc mất hai tháng, còn cuốn thứ ba chỉ mất mười ngày.
+  - id: p4s1
+    paragraph: 4
+    text_en: Reading has changed my evenings.
+    text_vi: Việc đọc sách đã thay đổi các buổi tối của tôi.
+  - id: p4s2
+    paragraph: 4
+    text_en: I haven’t watched TV this week, and I sleep better.
+    text_vi: Tuần này tôi chưa xem TV, và tôi ngủ ngon hơn.
+  - id: p4s3
+    paragraph: 4
+    text_en: 'Yesterday I gave my brother a book, and I told him the same thing: ten pages a day.'
+    text_vi: 'Hôm qua tôi tặng em trai một cuốn sách, và nói với em đúng câu đó: mỗi ngày mười trang.'
+  - id: p4s4
+    paragraph: 4
+    text_en: He has already read thirty!
+    text_vi: Em ấy đã đọc được ba mươi trang rồi!
+
+focus_words: [page, library, novel, history, sick, already, enough]
+
+senses:
+  have: auxiliary
+  'have#2': own # "never had enough time."
+  to: infinitive
+  time: time
+  last: previous
+  book: book
+  that: that
+  in: time
+  'in#4': in # "books in English."
+  first: first
+  one: pronoun
+  'one#1': number # "only one book."
+  be: linking
+  for: duration
+  go: go
+  then: at_that_time
+  about: topic
+  take: time
+  change: verb
+  watch: look
+
+ignore: [Thu]
+
+questions:
+  - prompt: What was Thu’s advice?
+    options:
+      - Read one book a week
+      - Read ten pages a day
+      - Go to the library every day
+    correct: 1
+    feedback_ok: 'Đúng: “Read ten pages a day. That’s all.”'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 1.
+    evidence: p1s2
+  - prompt: Why didn’t the writer read in February?
+    options:
+      - The writer was sick
+      - The library was closed
+      - The writer was too busy at work
+    correct: 0
+    feedback_ok: 'Đúng: “In February, I was sick for a week, and I didn’t read at all.”'
+    feedback_wrong: Chưa đúng. Đọc câu thứ ba của đoạn 2.
+    evidence: p2s3
+  - prompt: What kind of books has the writer read most?
+    options:
+      - History books
+      - Cookbooks
+      - Novels
+    correct: 2
+    feedback_ok: 'Đúng: “Most of them are novels.”'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 3.
+    evidence: p3s2
+  - prompt: What does paragraph 3 show about the writer’s English reading?
+    options:
+      - It is too difficult
+      - It has become faster
+      - It has stopped
+    correct: 1
+    feedback_ok: 'Đúng: cuốn đầu mất hai tháng, cuốn thứ ba chỉ mất mười ngày.'
+    feedback_wrong: Chưa đúng. So sánh thời gian đọc cuốn đầu và cuốn thứ ba ở câu cuối đoạn 3.
+    evidence: p3s4
+  - prompt: How has reading helped the writer?
+    options:
+      - The writer sleeps better
+      - The writer has a new job
+      - The writer has more money
+    correct: 0
+    feedback_ok: 'Đúng: “I haven’t watched TV this week, and I sleep better.”'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 4.
+    evidence: p4s2
+
+grammar:
+  - point: present-perfect-vs-past-simple
+    segment: p2s4
+    match: found … went
+    note: Việc xảy ra ở thời điểm đã qua (in March) → quá khứ đơn.
+  - point: present-perfect-vs-past-simple
+    segment: p3s1
+    match: have read
+    note: Tính từ lúc đó đến bây giờ → hiện tại hoàn thành.
+  - point: present-perfect-vs-past-simple
+    segment: p3s4
+    match: took
+    note: Kể chi tiết một việc đã xong → quá khứ đơn.
+  - point: present-perfect-vs-past-simple
+    segment: p4s1
+    match: has changed
+    note: Kết quả thấy được ở hiện tại.
+  - point: present-perfect-vs-past-simple
+    segment: p4s2
+    match: haven't watched … this week
+    note: Tuần này chưa hết → hiện tại hoàn thành.
+  - point: present-perfect-vs-past-simple
+    segment: p4s3
+    match: Yesterday … gave
+    note: Yesterday → quá khứ đơn, không dùng have given.
+  - point: present-perfect-vs-past-simple
+    segment: p4s4
+    match: has already read
+    note: 'already + V3: đã … rồi, không nói lúc nào.'

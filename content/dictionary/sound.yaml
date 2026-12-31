@@ -10,4 +10,10 @@ senses:
     en: to seem good, bad, interesting, etc. from what you hear or read
     collocations: [sounds good, sounds great, sounds like fun]
     example: '“Let’s eat out tonight.” “Sounds good!”'
+  - key: noise
+    pos: noun
+    vi: âm thanh, tiếng
+    en: something that you hear
+    collocations: [the sound of rain, a loud sound]
+    example: I love the sound of the sea.
 status: reviewed

@@ -1,0 +1,13 @@
+lemma: lamp
+ipa_us: /læmp/
+cefr: A2
+oxford3000: false
+forms: [lamps]
+senses:
+  - key: lamp
+    pos: noun
+    vi: cái đèn (đèn bàn, đèn đứng)
+    en: a thing that gives light in a room
+    collocations: [a desk lamp, turn on the lamp]
+    example: I read by the light of a small lamp.
+status: draft

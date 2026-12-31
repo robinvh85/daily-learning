@@ -1,0 +1,13 @@
+lemma: deliver
+ipa_us: /dɪˈlɪvər/
+cefr: B1
+oxford3000: true
+forms: [delivers, delivered, delivering]
+senses:
+  - key: deliver
+    pos: verb
+    vi: giao (hàng, thư)
+    en: to take goods or letters to a person or place
+    collocations: [deliver a package, deliver food]
+    example: They deliver food until midnight.
+status: draft

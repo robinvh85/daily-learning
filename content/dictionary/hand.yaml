@@ -1,0 +1,13 @@
+lemma: hand
+ipa_us: /hænd/
+cefr: A1
+oxford3000: true
+forms: [hands]
+senses:
+  - key: hand
+    pos: noun
+    vi: bàn tay; by hand = bằng tay
+    en: the part of your body at the end of your arm
+    collocations: [in my hand, by hand]
+    example: What do you have in your hand?
+status: draft

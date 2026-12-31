@@ -1,0 +1,13 @@
+lemma: partner
+ipa_us: /ˈpɑːrtnər/
+cefr: A1
+oxford3000: true
+forms: [partners]
+senses:
+  - key: partner
+    pos: noun
+    vi: bạn cùng học, người cùng làm
+    en: a person that you do something with
+    collocations: [a study partner, work with a partner]
+    example: Practice this conversation with a partner.
+status: draft

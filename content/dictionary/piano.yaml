@@ -1,0 +1,13 @@
+lemma: piano
+ipa_us: /piˈænoʊ/
+cefr: A1
+oxford3000: true
+forms: [pianos]
+senses:
+  - key: piano
+    pos: noun
+    vi: đàn piano, dương cầm
+    en: a large musical instrument with black and white keys
+    collocations: [play the piano, a piano lesson]
+    example: He learned to play the piano when he was five.
+status: draft

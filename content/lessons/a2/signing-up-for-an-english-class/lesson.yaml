@@ -94,6 +94,7 @@ senses:
   book: book
   by: means
   get: obtain
+  that: that
 
 ignore: []
 
@@ -156,3 +157,7 @@ grammar:
     segment: l13
     match: Can I pay
     note: 'can – xin phép (ngày 7).'
+  - point: should-advice
+    segment: l4
+    match: should take
+    note: Lời khuyên cho học viên mới.

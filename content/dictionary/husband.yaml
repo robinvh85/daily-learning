@@ -1,0 +1,13 @@
+lemma: husband
+ipa_us: /ˈhʌzbənd/
+cefr: A1
+oxford3000: true
+forms: [husbands]
+senses:
+  - key: husband
+    pos: noun
+    vi: chồng
+    en: the man that a woman is married to
+    collocations: [her husband, husband and wife]
+    example: Her husband is a teacher.
+status: draft

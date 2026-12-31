@@ -1,0 +1,13 @@
+lemma: gate
+ipa_us: /ɡeɪt/
+cefr: A2
+oxford3000: true
+forms: [gates]
+senses:
+  - key: gate
+    pos: noun
+    vi: cổng
+    en: a door in a fence or an outside wall
+    collocations: [open the gate, the front gate]
+    example: Please close the gate behind you.
+status: draft

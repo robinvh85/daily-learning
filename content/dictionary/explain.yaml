@@ -1,0 +1,13 @@
+lemma: explain
+ipa_us: /ɪkˈspleɪn/
+cefr: A1
+oxford3000: true
+forms: [explains, explained, explaining]
+senses:
+  - key: explain
+    pos: verb
+    vi: giải thích
+    en: to tell someone about something so that they understand it
+    collocations: [explain a word, explain why]
+    example: Can you explain this word to me?
+status: draft

@@ -1,0 +1,13 @@
+lemma: roof
+ipa_us: /ruːf/
+cefr: A2
+oxford3000: true
+forms: [roofs]
+senses:
+  - key: roof
+    pos: noun
+    vi: mái nhà, sân thượng
+    en: the top part of a building
+    collocations: [on the roof, a red roof]
+    example: There is a small garden on the roof.
+status: draft

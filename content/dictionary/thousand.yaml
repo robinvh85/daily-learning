@@ -1,0 +1,13 @@
+lemma: thousand
+ipa_us: /ˈθaʊznd/
+cefr: A1
+oxford3000: true
+forms: [thousands]
+senses:
+  - key: thousand
+    pos: number
+    vi: nghìn; thousands of = hàng nghìn
+    en: the number 1,000
+    collocations: [two thousand people, thousands of stars]
+    example: The ticket costs two thousand dollars.
+status: draft

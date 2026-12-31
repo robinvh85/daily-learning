@@ -1,0 +1,12 @@
+lemma: December
+ipa_us: /dɪˈsembər/
+cefr: A1
+oxford3000: true
+senses:
+  - key: month
+    pos: noun
+    vi: tháng Mười Hai
+    en: the twelfth month of the year
+    collocations: [in December, last December]
+    example: It gets cold here in December.
+status: draft

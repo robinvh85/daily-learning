@@ -1,0 +1,105 @@
+slug: should-advice
+title: should / shouldn't – lời khuyên
+title_en: should / shouldn't for advice
+level: A2+
+group: modals
+summary: Dùng should để khuyên ai đó nên làm gì, shouldn't để khuyên không nên làm gì. Đây là lời
+  khuyên, nhẹ hơn have to.
+discover:
+  question: Bác sĩ và dược sĩ trong bài nói gì để khuyên? Động từ đứng sau từ đó ở dạng nào?
+  answer: "Họ dùng should (nên) và shouldn't (không nên). Động từ theo sau luôn là nguyên mẫu, không
+    có to: should drink, shouldn't sit, should be."
+  pinned:
+    - will-it-rain-this-weekend#l8
+    - signing-up-for-an-english-class#l4
+form:
+  - label: Khẳng định
+    pattern: S + should + V (nguyên mẫu)
+    example: You should drink more water.
+  - label: Phủ định
+    pattern: S + shouldn't + V
+    example: You shouldn't drink coffee at night.
+  - label: Nghi vấn
+    pattern: Should + S + V?
+    example: Should I stay home tomorrow?
+  - label: Hỏi xin lời khuyên
+    pattern: What / When / Where + should + S + V?
+    example: What should I do?
+usage:
+  - Khuyên ai đó hoặc xin lời khuyên về sức khỏe, công việc, việc học.
+  - should giống nhau với mọi chủ ngữ - he should, không phải he shoulds.
+  - Muốn nói nhẹ hơn thì thêm I think ở đầu câu - I think you should rest.
+  - should = nên (lời khuyên, có thể không nghe theo); have to = phải (bắt buộc).
+signals:
+  - I think
+  - maybe
+  - If you feel sick
+  - What should I do?
+common_mistakes:
+  - wrong: You should to see a doctor.
+    right: You should see a doctor.
+    why: Sau should là động từ nguyên mẫu, không có to.
+  - wrong: She should rests today.
+    right: She should rest today.
+    why: Sau should không thêm -s vào động từ.
+  - wrong: You don't should work so late.
+    right: You shouldn't work so late.
+    why: Phủ định của should là shouldn't, không dùng don't.
+exercises:
+  - type: choice
+    prompt: You look tired. You ___ go to bed early tonight.
+    options:
+      - should
+      - shouldn't
+      - should to
+    correct: 0
+    explain: Mệt thì nên đi ngủ sớm → should + V.
+  - type: choice
+    prompt: You ___ use your phone in bed. It's bad for your sleep.
+    options:
+      - should
+      - shouldn't
+      - don't should
+    correct: 1
+    explain: "Việc không tốt → khuyên không nên: shouldn't."
+  - type: gap
+    prompt: My back hurts. What ___ I do?
+    answer: should
+    explain: 'Xin lời khuyên: What should I do?'
+  - type: gap
+    prompt: Tom has a fever. He ___ (not / go) to work today.
+    answer: shouldn't go
+    accept:
+      - should not go
+    explain: "shouldn't + động từ nguyên mẫu: shouldn't go."
+  - type: order
+    words:
+      - take
+      - a
+      - should
+      - break
+      - short
+      - you
+    answer: You should take a short break.
+    explain: S + should + động từ nguyên mẫu.
+  - type: order
+    words:
+      - we
+      - doctor
+      - call
+      - should
+      - the
+    answer: Should we call the doctor?
+    explain: 'Câu hỏi: đưa Should lên trước chủ ngữ.'
+  - type: find_error
+    sentence: He should drinks more water.
+    wrong: drinks
+    right: drink
+    explain: 'Sau should, động từ giữ nguyên mẫu: drink.'
+  - type: find_error
+    sentence: You should to wear a helmet.
+    wrong: should to wear
+    right: should wear
+    explain: Không dùng to sau should.
+detect: \b(should|shouldn['’]t)\b
+status: draft

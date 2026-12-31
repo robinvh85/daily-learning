@@ -1,0 +1,13 @@
+lemma: helmet
+ipa_us: /ˈhelmɪt/
+cefr: B1
+oxford3000: false
+forms: [helmets]
+senses:
+  - key: helmet
+    pos: noun
+    vi: mũ bảo hiểm
+    en: a hard hat that keeps your head safe
+    collocations: [wear a helmet, a bike helmet]
+    example: Always wear a helmet on your motorbike.
+status: draft

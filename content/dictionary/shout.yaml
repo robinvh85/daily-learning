@@ -1,0 +1,13 @@
+lemma: shout
+ipa_us: /ʃaʊt/
+cefr: A2
+oxford3000: true
+forms: [shouts, shouted, shouting]
+senses:
+  - key: shout
+    pos: verb
+    vi: hét, la to; shout at = quát
+    en: to say something in a very loud voice
+    collocations: [shout at someone, shout for help]
+    example: You don’t have to shout. I can hear you.
+status: draft

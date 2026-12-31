@@ -1,0 +1,101 @@
+slug: enough-too
+title: enough và too
+title_en: enough and too
+level: B1
+group: comparison
+summary: enough = đủ, too = quá mức cần thiết. Vị trí của enough khác nhau khi đi với tính từ và danh từ.
+discover:
+  question: So sánh "big enough" với "enough water". enough đứng ở đâu so với tính từ và so với danh từ?
+  answer: enough đứng SAU tính từ (big enough, clean enough) nhưng đứng TRƯỚC danh từ (enough water,
+    enough blankets).
+  pinned:
+    - saving-money-each-month#p4s1
+    - a-short-team-meeting#l11
+form:
+  - label: Tính từ + enough
+    pattern: S + be + tính từ + enough (+ for / to V)
+    example: The tent is big enough for two people.
+  - label: enough + danh từ
+    pattern: S + have + enough + danh từ
+    example: We don't have enough water.
+  - label: too + tính từ
+    pattern: S + be + too + tính từ (+ for / to V)
+    example: It was too cold to sleep.
+  - label: too much / too many
+    pattern: too much + danh từ không đếm được · too many + danh từ số nhiều
+    example: We had too many snacks.
+usage:
+  - enough to V = đủ để làm gì; too ... to V = quá ... nên không làm được.
+  - not + tính từ + enough gần nghĩa với too + tính từ trái nghĩa - The room isn't big enough = The
+    room is too small.
+  - too khác very - very hot (rất nóng, vẫn ổn), too hot (nóng quá, có vấn đề).
+signals:
+  - enough
+  - too
+  - too much
+  - too many
+  - for / to V theo sau
+common_mistakes:
+  - wrong: The room isn't enough big.
+    right: The room isn't big enough.
+    why: enough đứng sau tính từ.
+  - wrong: We don't have water enough.
+    right: We don't have enough water.
+    why: enough đứng trước danh từ.
+  - wrong: I'm too tired for drive home.
+    right: I'm too tired to drive home.
+    why: too + tính từ + to + động từ nguyên mẫu.
+exercises:
+  - type: choice
+    prompt: This apartment isn't ___ for four people.
+    options:
+      - enough big
+      - big enough
+      - too big
+    correct: 1
+    explain: 'Tính từ + enough: big enough.'
+  - type: choice
+    prompt: I can't buy it. I don't have ___.
+    options:
+      - money enough
+      - too money
+      - enough money
+    correct: 2
+    explain: 'enough + danh từ: enough money.'
+  - type: choice
+    prompt: There are too ___ people on this bus.
+    options:
+      - much
+      - many
+      - enough
+    correct: 1
+    explain: people là danh từ đếm được số nhiều → too many.
+  - type: gap
+    prompt: It's ___ dark to read here. Can you turn on the lamp?
+    answer: too
+    explain: Tối quá nên không đọc được → too dark to read.
+  - type: gap
+    prompt: She isn't old ___ to drive.
+    answer: enough
+    explain: Tính từ + enough + to V.
+  - type: order
+    words:
+      - blankets
+      - have
+      - enough
+      - we
+      - don't
+    answer: We don't have enough blankets.
+    explain: enough đứng trước danh từ (blankets).
+  - type: find_error
+    sentence: Is your coffee enough hot?
+    wrong: enough hot
+    right: hot enough
+    explain: 'enough đứng sau tính từ: hot enough.'
+  - type: find_error
+    sentence: There is too many traffic in the city.
+    wrong: many
+    right: much
+    explain: traffic không đếm được → too much.
+detect: \b(enough|too)\b
+status: draft

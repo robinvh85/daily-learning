@@ -1,0 +1,12 @@
+lemma: beef
+ipa_us: /biːf/
+cefr: A2
+oxford3000: true
+senses:
+  - key: beef
+    pos: noun
+    vi: thịt bò
+    en: meat from a cow
+    collocations: [beef noodle soup, roast beef]
+    example: I’d like the beef, please.
+status: draft

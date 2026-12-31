@@ -97,6 +97,7 @@ senses:
   on: day
   be: linking
   keep: continue
+  drink: drink
 
 ignore: []
 
@@ -145,3 +146,7 @@ grammar:
     segment: p4s2
     match: started to fall
     note: 'start + to V (cũng nói được: started falling).'
+  - point: could-past-ability
+    segment: p1s3
+    match: couldn't focus
+    note: couldn't = đã không thể.

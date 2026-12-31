@@ -1,0 +1,13 @@
+lemma: broom
+ipa_us: /bruːm/
+cefr: B2
+oxford3000: false
+forms: [brooms]
+senses:
+  - key: broom
+    pos: noun
+    vi: cây chổi
+    en: a brush with a long handle for cleaning floors
+    collocations: [a new broom, use a broom]
+    example: The broom is behind the kitchen door.
+status: draft

@@ -1,0 +1,104 @@
+slug: present-perfect-experience
+title: 'Hiện tại hoàn thành: trải nghiệm (ever / never)'
+title_en: Present perfect for experience (ever / never)
+level: A2+
+group: tenses
+summary: Dùng have / has + V3 để nói về những việc đã từng (hoặc chưa từng) làm trong đời, không nói
+  rõ lúc nào.
+discover:
+  question: Các câu tô đậm có nói rõ việc xảy ra lúc nào không? Động từ gồm mấy phần?
+  answer:
+    'Không nói lúc nào, chỉ nói đã từng hay chưa từng làm. Động từ gồm have / has + quá khứ phân
+    từ (V3): have visited, have never seen, Have you ever been.'
+form:
+  - label: Khẳng định
+    pattern: S + have / has + V3
+    example: I have visited twelve cities.
+  - label: Phủ định với never
+    pattern: S + have / has + never + V3
+    example: I have never seen snow.
+  - label: Nghi vấn với ever
+    pattern: Have / Has + S + ever + V3?
+    example: Have you ever taken a night train?
+  - label: Trả lời ngắn
+    pattern: Yes, S + have / has. · No, S + haven't / hasn't.
+    example: Yes, I have. No, I haven't.
+usage:
+  - Kể trải nghiệm - quan trọng là đã làm hay chưa, không quan trọng lúc nào.
+  - Nói số lần - I've been there three times.
+  - been to = đã đến và đã về; gone to = đã đi và chưa về.
+  - V3 của động từ có quy tắc giống quá khứ đơn (visited). Động từ bất quy tắc phải học thuộc - be →
+    been, do → done, eat → eaten, see → seen, take → taken, meet → met.
+signals:
+  - ever
+  - never
+  - once / twice / three times
+  - in my life
+common_mistakes:
+  - wrong: I have ever been to Hue.
+    right: I have been to Hue.
+    why: ever dùng trong câu hỏi; câu khẳng định chỉ cần have been.
+  - wrong: Have you ever went to Japan?
+    right: Have you ever been to Japan?
+    why: Sau have là V3. Hỏi đã từng đến đâu → been to.
+  - wrong: I haven't never seen snow.
+    right: I have never seen snow.
+    why: never đã mang nghĩa phủ định, không dùng thêm haven't.
+exercises:
+  - type: choice
+    prompt: Have you ever ___ on a farm?
+    options:
+      - work
+      - worked
+      - working
+    correct: 1
+    explain: 'Have + S + ever + V3: worked.'
+  - type: choice
+    prompt: She has never ___ alone in a restaurant.
+    options:
+      - ate
+      - eat
+      - eaten
+    correct: 2
+    explain: eat → ate → eaten; sau has dùng V3.
+  - type: choice
+    prompt: I ___ been to Hue three times.
+    options:
+      - have
+      - has
+      - was
+    correct: 0
+    explain: I + have + V3.
+  - type: gap
+    prompt: Have you ever ___ (see) snow?
+    answer: seen
+    explain: see → saw → seen.
+  - type: gap
+    prompt: My brother ___ never taken a night train.
+    answer: has
+    accept:
+      - "'s"
+    explain: he → has.
+  - type: order
+    words:
+      - singer
+      - met
+      - ever
+      - famous
+      - a
+      - have
+      - you
+    answer: Have you ever met a famous singer?
+    explain: Have + S + ever + V3.
+  - type: find_error
+    sentence: I have never saw this movie.
+    wrong: saw
+    right: seen
+    explain: 'Sau have never là V3: seen.'
+  - type: find_error
+    sentence: Did you ever been to Hue?
+    wrong: Did
+    right: Have
+    explain: been là V3 nên đi với Have.
+detect: \b(have|has|['’]ve)\b.*\b(ever|never|been|\w+ed|done|seen|met|eaten|taken)\b
+status: draft

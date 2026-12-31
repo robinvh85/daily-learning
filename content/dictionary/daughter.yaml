@@ -1,0 +1,13 @@
+lemma: daughter
+ipa_us: /ˈdɔːtər/
+cefr: A1
+oxford3000: true
+forms: [daughters]
+senses:
+  - key: daughter
+    pos: noun
+    vi: con gái (của ai)
+    en: someone’s female child
+    collocations: [a young daughter, my daughter]
+    example: Their daughter is five years old.
+status: draft

@@ -1,0 +1,106 @@
+slug: reported-speech
+title: Câu tường thuật với said, told, asked
+title_en: Reported speech with said, told, asked
+level: B1
+group: sentence
+summary: Dùng để kể lại lời người khác nói. Động từ thường lùi về quá khứ một bước, và đại từ đổi
+  theo người kể.
+discover:
+  question: Bác sĩ nói "It isn't serious", còn Tom kể lại là "She said that it wasn't serious". Điều
+    gì thay đổi? said và told khác nhau thế nào?
+  answer:
+    isn't đổi thành wasn't (lùi một bước về quá khứ). told luôn có người nghe đi ngay sau (told
+    me), said thì không (said that ...).
+  pinned:
+    - shopping-for-clothes-online#p2s3
+form:
+  - label: said
+    pattern: S + said (that) + S + V (lùi thì)
+    example: He said that he was hungry.
+  - label: told + người
+    pattern: S + told + người + (that) + S + V (lùi thì)
+    example: She told me that she was tired.
+  - label: Lời yêu cầu, lời dặn
+    pattern: S + told / asked + người + to V
+    example: The doctor told him to rest.
+  - label: Dặn đừng làm
+    pattern: S + told / asked + người + not to V
+    example: She told me not to worry.
+  - label: Các thay đổi hay gặp
+    pattern: am / is → was · are → were · do → did · can → could · will → would
+    example: '"I can help" → He said he could help.'
+usage:
+  - Kể lại lời nói - "I want to go home" → She said that she wanted to go home.
+  - Đại từ đổi theo người kể - "I like my job" → He said that he liked his job.
+  - Có thể bỏ that sau said / told, nhất là khi nói.
+  - Điều vẫn còn đúng thì có thể giữ nguyên thì - She said that she lives in Hue.
+signals:
+  - said (that)
+  - told me (that)
+  - asked me to
+  - told me not to
+common_mistakes:
+  - wrong: She said me that she was tired.
+    right: She told me that she was tired.
+    why: Có người nghe đi ngay sau → told me, không dùng said me.
+  - wrong: He told that he was hungry.
+    right: He said that he was hungry.
+    why: told phải có người nghe; không có thì dùng said.
+  - wrong: The doctor told him don't drink coffee.
+    right: The doctor told him not to drink coffee.
+    why: Dặn đừng làm → told + người + not to V.
+exercises:
+  - type: choice
+    prompt: Anna ___ me that she was sick.
+    options:
+      - said
+      - told
+      - spoke
+    correct: 1
+    explain: Có me ngay sau → told.
+  - type: choice
+    prompt: '"I can''t come." → He said that he ___ come.'
+    options:
+      - can't
+      - couldn't
+      - won't
+    correct: 1
+    explain: "Tường thuật: can't → couldn't."
+  - type: choice
+    prompt: My boss asked me ___ the report on Friday.
+    options:
+      - finish
+      - finishing
+      - to finish
+    correct: 2
+    explain: ask + người + to V.
+  - type: gap
+    prompt: '"I am tired." → She said that she ___ tired.'
+    answer: was
+    explain: am → was.
+  - type: gap
+    prompt: '"I will call you." → He said that he ___ call me.'
+    answer: would
+    explain: will → would.
+  - type: order
+    words:
+      - told
+      - me
+      - not
+      - she
+      - worry
+      - to
+    answer: She told me not to worry.
+    explain: told + người + not to V.
+  - type: find_error
+    sentence: Tom said me that he was busy.
+    wrong: said
+    right: told
+    explain: Có me ngay sau → told me.
+  - type: find_error
+    sentence: The doctor told him don't walk too much.
+    wrong: don't walk
+    right: not to walk
+    explain: 'Dặn đừng làm: told + người + not to V.'
+detect: \b(said|told|asked)\b
+status: draft

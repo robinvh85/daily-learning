@@ -1,0 +1,12 @@
+lemma: stairs
+ipa_us: /sterz/
+cefr: A2
+oxford3000: false
+senses:
+  - key: stairs
+    pos: noun
+    vi: cầu thang
+    en: steps that go from one floor to another
+    collocations: [take the stairs, on the stairs]
+    example: The elevator is broken, so we have to take the stairs.
+status: draft

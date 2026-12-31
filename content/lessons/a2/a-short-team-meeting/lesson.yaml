@@ -92,6 +92,8 @@ senses:
   one: number
   next: following
   at: time
+  that: that
+  could: request
 
 ignore: [Ben]
 
@@ -158,3 +160,7 @@ grammar:
     segment: l11
     match: Could you write
     note: 'Nhờ đồng nghiệp: Could you + V…? (lịch sự hơn Can you).'
+  - point: enough-too
+    segment: l11
+    match: is enough
+    note: enough đứng một mình = đủ rồi.

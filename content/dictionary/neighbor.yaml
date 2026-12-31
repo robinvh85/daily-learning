@@ -1,0 +1,13 @@
+lemma: neighbor
+ipa_us: /ˈneɪbər/
+cefr: A1
+oxford3000: true
+forms: [neighbors]
+senses:
+  - key: neighbor
+    pos: noun
+    vi: hàng xóm
+    en: a person who lives near you
+    collocations: [a friendly neighbor, my neighbors]
+    example: Our neighbors are very kind.
+status: draft

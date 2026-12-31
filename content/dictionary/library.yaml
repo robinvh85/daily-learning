@@ -1,0 +1,13 @@
+lemma: library
+ipa_us: /ˈlaɪbreri/
+cefr: A1
+oxford3000: true
+forms: [libraries]
+senses:
+  - key: library
+    pos: noun
+    vi: thư viện
+    en: a place where you can read and borrow books
+    collocations: [a school library, go to the library]
+    example: I borrowed this book from the library.
+status: draft

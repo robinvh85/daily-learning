@@ -97,6 +97,7 @@ senses:
   like: similar
   her#2: object # "a gift for her"
   her#3: object # "buy her a nice bag"
+  clean: verb
 
 ignore: [Vy]
 
@@ -153,3 +154,7 @@ grammar:
   - point: have-to-need-to
     segment: p3s4
     match: need to buy
+  - point: conditionals-zero-first
+    segment: p4s3
+    match: If … is … I'll ride
+    note: 'Việc có thể xảy ra: If + hiện tại đơn, will + V (loại 1).'

@@ -4,6 +4,8 @@
 > `status: draft` chờ duyệt. Phương án C (anh chọn), các quyết định còn lại ở mục 9.
 > Chưa chạy được test emulator / E2E trên máy dev (thiếu Java): cần chạy `npm run test:emulator`
 > và `npm run test:e2e` trước khi deploy.
+> **Ngày 16–30 (2026-12-31):** đã soạn 30 bài (`content/lessons/a2-plus/` ngày 16–22, `content/lessons/b1/`
+> ngày 23–30) và 15 điểm ngữ pháp theo bảng 6.2. Điểm ngữ pháp và từ mới ở `status: draft`, chờ duyệt.
 > Liên quan: [`dailylearning-v1-plan.md`](dailylearning-v1-plan.md) (format bài học, từ điển, daily plan)
 
 ## 1. Mục tiêu

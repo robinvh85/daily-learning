@@ -1,0 +1,13 @@
+lemma: voice
+ipa_us: /vɔɪs/
+cefr: A2
+oxford3000: true
+forms: [voices]
+senses:
+  - key: voice
+    pos: noun
+    vi: giọng nói, giọng hát
+    en: the sound that you make when you speak or sing
+    collocations: [a beautiful voice, a loud voice]
+    example: I knew your voice right away.
+status: draft

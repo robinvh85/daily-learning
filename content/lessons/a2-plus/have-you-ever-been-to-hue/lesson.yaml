@@ -1,0 +1,167 @@
+# Listening lesson (day 20). Original dialogue, en-US voices A/B.
+# A = Sara, a visitor. B = Long, her Vietnamese friend.
+kind: listening
+level: A2+
+topic: travel
+title: Have You Ever Been to Hue?
+order: 20
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: Long, have you ever been to Hue?
+    text_vi: Long ơi, anh đã đến Huế bao giờ chưa?
+  - id: l2
+    speaker: B
+    text_en: Yes, I’ve been there three times. Why?
+    text_vi: Rồi, tôi đến đó ba lần rồi. Sao vậy?
+  - id: l3
+    speaker: A
+    text_en: I have five free days next month, and I’ve never been to central Vietnam.
+    text_vi: Tháng sau tôi được nghỉ năm ngày, mà tôi chưa bao giờ đến miền Trung Việt Nam.
+  - id: l4
+    speaker: B
+    text_en: You’ll love it. The food is amazing. Have you ever tried Hue beef noodle soup?
+    text_vi: Cô sẽ thích lắm. Đồ ăn ngon tuyệt. Cô đã ăn bún bò Huế bao giờ chưa?
+  - id: l5
+    speaker: A
+    text_en: No, I haven’t. Is it spicy?
+    text_vi: Chưa. Món đó có cay không?
+  - id: l6
+    speaker: B
+    text_en: A little. But you can ask for no chili.
+    text_vi: Hơi hơi. Nhưng cô có thể xin không bỏ ớt.
+  - id: l7
+    speaker: A
+    text_en: Good idea. What else should I do there?
+    text_vi: Hay đấy. Tôi nên làm gì khác ở đó nữa?
+  - id: l8
+    speaker: B
+    text_en: Visit the old palace, and take a boat on the river in the evening.
+    text_vi: Tham quan hoàng cung, và đi thuyền trên sông vào buổi tối.
+  - id: l9
+    speaker: A
+    text_en: Have you done that?
+    text_vi: Anh đã đi thuyền chưa?
+  - id: l10
+    speaker: B
+    text_en: Yes, I have. I went with my parents last summer. It was beautiful.
+    text_vi: Rồi. Hè năm ngoái tôi đi với bố mẹ. Đẹp lắm.
+  - id: l11
+    speaker: A
+    text_en: How did you get there? By plane?
+    text_vi: Anh đi bằng gì? Máy bay à?
+  - id: l12
+    speaker: B
+    text_en: No, by train. Have you ever taken a night train?
+    text_vi: Không, tôi đi tàu. Cô đã đi tàu đêm bao giờ chưa?
+  - id: l13
+    speaker: A
+    text_en: Never! Is it comfortable?
+    text_vi: Chưa bao giờ! Có thoải mái không?
+  - id: l14
+    speaker: B
+    text_en: The beds are small, but the view in the morning is great.
+    text_vi: Giường hơi nhỏ, nhưng cảnh buổi sáng thì tuyệt.
+  - id: l15
+    speaker: A
+    text_en: OK, I’ve decided. I’ll book a train ticket tonight.
+    text_vi: Được, tôi quyết định rồi. Tối nay tôi sẽ đặt vé tàu.
+
+focus_words: [amazing, spicy, beef, palace, boat, plane, view, central]
+
+senses:
+  have: auxiliary
+  'have#2': own # "I have five free"
+  be: linking
+  'be#1': location # "ever been to Hue?"
+  'be#2': location # "I’ve been there three"
+  'be#3': location # "never been to central"
+  to: direction
+  time: occasion
+  free: available
+  next: following
+  'a little': amount
+  do: action
+  'do#3': auxiliary # "How did you get"
+  visit: verb
+  take: transport
+  on: place
+  in: time
+  that: that
+  go: go
+  last: previous
+  get: arrive
+  by: means
+  book: reserve
+
+ignore: [Hue, Long, Vietnam]
+
+dictation:
+  - segment: l5
+    before: No, I haven’t. Is it
+    answer: spicy
+    after: '?'
+  - segment: l8
+    before: Visit the old palace, and take a
+    answer: boat
+    after: on the river in the evening.
+  - segment: l14
+    before: The beds are small, but the
+    answer: view
+    after: in the morning is great.
+
+questions:
+  - prompt: How many times has Long been to Hue?
+    options:
+      - Once
+      - Three times
+      - Never
+    correct: 1
+    feedback_ok: 'Đúng: “I’ve been there three times.”'
+    feedback_wrong: Chưa đúng. Nghe lại câu trả lời đầu tiên của Long.
+    evidence: l2
+  - prompt: What does Long say about the noodle soup?
+    options:
+      - It isn’t good without chili
+      - It is very expensive
+      - It is a little spicy
+    correct: 2
+    feedback_ok: 'Đúng: Sara hỏi “Is it spicy?” và Long trả lời “A little.”'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn hai người nói về món bún bò Huế.
+    evidence: l6
+  - prompt: How will Sara probably travel to Hue?
+    options:
+      - By train
+      - By plane
+      - By boat
+    correct: 0
+    feedback_ok: 'Đúng: “I’ll book a train ticket tonight.”'
+    feedback_wrong: Chưa đúng. Nghe lại câu cuối.
+    evidence: l15
+
+grammar:
+  - point: present-perfect-experience
+    segment: l1
+    match: have you ever been
+    note: been to = đã từng đến (và đã về).
+  - point: present-perfect-experience
+    segment: l2
+    match: I've been
+    note: I've = I have. Nói số lần, không nói lúc nào.
+  - point: present-perfect-experience
+    segment: l3
+    match: I've never been
+    note: never = chưa bao giờ.
+  - point: present-perfect-experience
+    segment: l4
+    match: Have you ever tried
+    note: Hỏi trải nghiệm ăn uống.
+  - point: present-perfect-experience
+    segment: l9
+    match: Have you done
+    note: Câu hỏi về trải nghiệm.
+  - point: present-perfect-experience
+    segment: l12
+    match: Have you ever taken
+    note: take → taken (V3).

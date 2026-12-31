@@ -1,0 +1,13 @@
+lemma: win
+ipa_us: /wɪn/
+cefr: A1
+oxford3000: true
+forms: [wins, won, winning]
+senses:
+  - key: win
+    pos: verb
+    vi: thắng, trúng (giải)
+    en: to get a prize, or be the best in a game
+    collocations: [win a game, win money]
+    example: Our team won the game.
+status: draft

@@ -1,0 +1,14 @@
+lemma: video call
+ipa_us: /ˈvɪdioʊ kɔːl/
+cefr: A2
+oxford3000: false
+is_phrase: true
+forms: [video calls]
+senses:
+  - key: video_call
+    pos: noun
+    vi: cuộc gọi video
+    en: a call in which you can see the other person
+    collocations: [make a video call, answer a video call]
+    example: We have a video call every Friday.
+status: draft

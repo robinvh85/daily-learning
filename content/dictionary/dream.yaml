@@ -1,0 +1,19 @@
+lemma: dream
+ipa_us: /driːm/
+cefr: A1
+oxford3000: true
+forms: [dreams, dreamed, dreaming]
+senses:
+  - key: noun
+    pos: noun
+    vi: ước mơ, giấc mơ
+    en: something that you want very much; pictures in your head while you sleep
+    collocations: [a big dream, my dream job]
+    example: Her dream is to open a bakery.
+  - key: verb
+    pos: verb
+    vi: mơ, mơ mộng
+    en: to think about something that you would like to have or do
+    collocations: [dream about something, dream of travel]
+    example: He dreams about living by the sea.
+status: draft

@@ -1,0 +1,12 @@
+lemma: March
+ipa_us: /mɑːrtʃ/
+cefr: A1
+oxford3000: true
+senses:
+  - key: month
+    pos: noun
+    vi: tháng Ba
+    en: the third month of the year
+    collocations: [in March, last March]
+    example: The course starts in March.
+status: draft

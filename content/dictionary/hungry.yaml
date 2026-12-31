@@ -1,0 +1,13 @@
+lemma: hungry
+ipa_us: /ˈhʌŋɡri/
+cefr: A1
+oxford3000: true
+forms: [hungrier, hungriest]
+senses:
+  - key: hungry
+    pos: adjective
+    vi: đói bụng
+    en: wanting to eat
+    collocations: [feel hungry, very hungry]
+    example: I’m hungry. Let’s eat.
+status: draft

@@ -88,6 +88,7 @@ senses:
   end: noun
   go: go
   too: too
+  could: ability
 
 ignore: []
 
@@ -155,3 +156,7 @@ grammar:
     segment: p4s1
     match: Now
     note: 'Now = bây giờ: kết thúc câu chuyện, quay về hiện tại.'
+  - point: could-past-ability
+    segment: p3s4
+    match: could swim
+    note: Khả năng có được sau hai tháng.

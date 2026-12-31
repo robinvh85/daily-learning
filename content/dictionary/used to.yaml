@@ -1,0 +1,14 @@
+lemma: used to
+ipa_us: /ˈjuːst tə/
+cefr: A2
+oxford3000: true
+is_phrase: true
+forms: [use to]
+senses:
+  - key: used_to
+    pos: modal verb
+    vi: đã từng, trước đây hay (nay không còn)
+    en: used to talk about things that were true or happened often in the past, but not now
+    collocations: [used to live, used to be]
+    example: I used to live near the sea.
+status: draft

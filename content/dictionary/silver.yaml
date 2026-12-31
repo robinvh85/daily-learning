@@ -1,0 +1,12 @@
+lemma: silver
+ipa_us: /ˈsɪlvər/
+cefr: A2
+oxford3000: true
+senses:
+  - key: color
+    pos: adjective
+    vi: (màu) bạc
+    en: having a shiny gray color
+    collocations: [a silver car, black and silver]
+    example: She drives a silver car.
+status: draft

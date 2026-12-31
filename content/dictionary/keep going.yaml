@@ -1,0 +1,14 @@
+lemma: keep going
+ipa_us: /ˌkiːp ˈɡoʊɪŋ/
+cefr: B1
+oxford3000: false
+is_phrase: true
+forms: [keeps going, kept going, keeping going]
+senses:
+  - key: keep_going
+    pos: phrase
+    vi: tiếp tục, không dừng lại
+    en: to continue doing something and not stop
+    collocations: [just keep going]
+    example: You’re doing well. Keep going!
+status: draft

@@ -1,0 +1,165 @@
+# Listening lesson (day 22). Original dialogue, en-US voices A/B.
+# A = Emma, a passenger. B = a worker at the airport lost and found.
+kind: listening
+level: A2+
+topic: travel
+title: At the Lost and Found
+order: 22
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: Excuse me, I’ve lost my backpack.
+    text_vi: Xin lỗi anh, tôi bị mất ba lô.
+  - id: l2
+    speaker: B
+    text_en: I’m sorry to hear that. When did you last see it?
+    text_vi: Rất tiếc. Lần cuối chị nhìn thấy nó là khi nào?
+  - id: l3
+    speaker: A
+    text_en: About an hour ago. I had it when I bought a coffee.
+    text_vi: Khoảng một tiếng trước. Lúc mua cà phê tôi vẫn còn cầm nó.
+  - id: l4
+    speaker: B
+    text_en: Did you go back to the coffee shop?
+    text_vi: Chị đã quay lại quán cà phê chưa?
+  - id: l5
+    speaker: A
+    text_en: Yes, I did, but it wasn’t there.
+    text_vi: Rồi, nhưng nó không có ở đó.
+  - id: l6
+    speaker: B
+    text_en: OK. What does it look like?
+    text_vi: Vâng. Nó trông như thế nào?
+  - id: l7
+    speaker: A
+    text_en: It’s dark blue, and it has a small yellow bear on the front.
+    text_vi: Màu xanh đậm, phía trước có một con gấu nhỏ màu vàng.
+  - id: l8
+    speaker: B
+    text_en: What did you have inside?
+    text_vi: Bên trong chị có gì?
+  - id: l9
+    speaker: A
+    text_en: A camera, a jacket, and two books. My passport is in my pocket.
+    text_vi: Một máy ảnh, một áo khoác và hai cuốn sách. Hộ chiếu thì ở trong túi áo tôi.
+  - id: l10
+    speaker: B
+    text_en: That’s good. Let me check. We’ve received five bags this morning.
+    text_vi: Vậy thì tốt. Để tôi kiểm tra. Sáng nay chúng tôi đã nhận năm cái túi.
+  - id: l11
+    speaker: A
+    text_en: Have you found a blue one?
+    text_vi: Các anh có thấy cái nào màu xanh không?
+  - id: l12
+    speaker: B
+    text_en: Yes! Someone brought this one in twenty minutes ago. Is it yours?
+    text_vi: Có! Có người mang cái này đến hai mươi phút trước. Có phải của chị không?
+  - id: l13
+    speaker: A
+    text_en: Yes, that’s mine! Has anyone opened it?
+    text_vi: Đúng rồi, của tôi! Có ai mở nó ra chưa?
+  - id: l14
+    speaker: B
+    text_en: No, we haven’t touched it. Please check your things.
+    text_vi: Chưa, chúng tôi chưa động vào. Chị kiểm tra đồ giúp nhé.
+  - id: l15
+    speaker: A
+    text_en: Everything is here. You’ve saved my vacation!
+    text_vi: Đủ cả. Anh đã cứu kỳ nghỉ của tôi!
+
+focus_words: [lose, backpack, pocket, receive, vacation, yellow, bear, camera]
+
+senses:
+  lose: not_have
+  to: infinitive
+  'to#2': direction # "back to the coffee"
+  that: that
+  do: auxiliary
+  last: previous
+  see: see
+  about: approximately
+  have: own
+  'have#4': auxiliary # "Have you found"
+  'have#5': auxiliary # "mine! Has anyone opened"
+  dark: no_light
+  on: place
+  book: book
+  be: location
+  'be#2': linking # "ago. Is it yours?"
+  in: in
+  'in#2': time # "one in twenty minutes"
+  one: pronoun
+  open: thing
+  save: rescue
+
+ignore: []
+
+dictation:
+  - segment: l7
+    before: It’s dark blue, and it has a small
+    answer: yellow
+    after: bear on the front.
+  - segment: l9
+    before: A camera, a jacket, and two books. My passport is in my
+    answer: pocket
+    after: .
+  - segment: l10
+    before: That’s good. Let me check. We’ve
+    answer: received
+    after: five bags this morning.
+
+questions:
+  - prompt: When did Emma last have her backpack?
+    options:
+      - When she bought a coffee
+      - When she was on the plane
+      - When she got on the bus
+    correct: 0
+    feedback_ok: 'Đúng: “I had it when I bought a coffee.”'
+    feedback_wrong: Chưa đúng. Nghe lại câu trả lời cho “When did you last see it?”.
+    evidence: l3
+  - prompt: What is on the front of the backpack?
+    options:
+      - Her name
+      - A small yellow bear
+      - A blue pocket
+    correct: 1
+    feedback_ok: 'Đúng: “It has a small yellow bear on the front.”'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn Emma tả ba lô.
+    evidence: l7
+  - prompt: How did the backpack get to the lost and found?
+    options:
+      - Emma left it there
+      - The coffee shop called
+      - Someone brought it in
+    correct: 2
+    feedback_ok: 'Đúng: “Someone brought this one in twenty minutes ago.”'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn nhân viên tìm thấy ba lô.
+    evidence: l12
+
+grammar:
+  - point: present-perfect-vs-past-simple
+    segment: l1
+    match: I've lost
+    note: 'Kết quả ở hiện tại: bây giờ không có ba lô.'
+  - point: present-perfect-vs-past-simple
+    segment: l2
+    match: did … see
+    note: Hỏi về thời điểm trong quá khứ → quá khứ đơn.
+  - point: present-perfect-vs-past-simple
+    segment: l3
+    match: ago … bought
+    note: an hour ago → quá khứ đơn.
+  - point: present-perfect-vs-past-simple
+    segment: l10
+    match: We've received
+    note: Sáng nay chưa hết → hiện tại hoàn thành.
+  - point: present-perfect-vs-past-simple
+    segment: l12
+    match: brought … ago
+    note: twenty minutes ago → quá khứ đơn.
+  - point: present-perfect-vs-past-simple
+    segment: l14
+    match: haven't touched
+    note: Tính đến bây giờ chưa làm.

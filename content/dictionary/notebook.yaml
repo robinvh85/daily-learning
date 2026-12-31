@@ -1,0 +1,13 @@
+lemma: notebook
+ipa_us: /ˈnoʊtbʊk/
+cefr: A2
+oxford3000: false
+forms: [notebooks]
+senses:
+  - key: notebook
+    pos: noun
+    vi: cuốn sổ, quyển vở
+    en: a small book with empty pages for writing
+    collocations: [a small notebook, write in a notebook]
+    example: I write new words in my notebook.
+status: draft

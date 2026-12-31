@@ -1,0 +1,13 @@
+lemma: dad
+ipa_us: /dæd/
+cefr: A1
+oxford3000: true
+forms: [dads]
+senses:
+  - key: dad
+    pos: noun
+    vi: bố, ba
+    en: an informal word for “father”
+    collocations: [my dad, mom and dad]
+    example: My dad cooks on Sundays.
+status: draft

@@ -1,0 +1,13 @@
+lemma: metal
+ipa_us: /ˈmetl/
+cefr: A2
+oxford3000: true
+forms: [metals]
+senses:
+  - key: metal
+    pos: noun
+    vi: kim loại
+    en: a hard material such as iron or gold
+    collocations: [a metal box, made of metal]
+    example: The door is made of metal.
+status: draft

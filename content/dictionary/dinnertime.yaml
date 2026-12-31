@@ -1,0 +1,12 @@
+lemma: dinnertime
+ipa_us: /ˈdɪnərtaɪm/
+cefr: B1
+oxford3000: false
+senses:
+  - key: dinnertime
+    pos: noun
+    vi: giờ ăn tối, giờ cơm tối
+    en: the time in the evening when you have dinner
+    collocations: [at dinnertime, before dinnertime]
+    example: Come home before dinnertime.
+status: draft

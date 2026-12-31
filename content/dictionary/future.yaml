@@ -1,0 +1,12 @@
+lemma: future
+ipa_us: /ˈfjuːtʃər/
+cefr: A1
+oxford3000: true
+senses:
+  - key: future
+    pos: noun
+    vi: tương lai
+    en: the time that comes after now
+    collocations: [in the future, plans for the future]
+    example: What do you want to do in the future?
+status: draft

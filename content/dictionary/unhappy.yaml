@@ -1,0 +1,12 @@
+lemma: unhappy
+ipa_us: /ʌnˈhæpi/
+cefr: A2
+oxford3000: true
+senses:
+  - key: unhappy
+    pos: adjective
+    vi: không vui, buồn
+    en: not happy
+    collocations: [feel unhappy, an unhappy customer]
+    example: He was unhappy in his old job.
+status: draft

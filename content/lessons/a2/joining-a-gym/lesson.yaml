@@ -89,6 +89,8 @@ senses:
   at: time # "at night"
   work: job # "after work"
   first: adverb
+  that: that
+  sound: seem
 
 ignore: [Green Park]
 

@@ -1,0 +1,13 @@
+lemma: century
+ipa_us: /ˈsentʃəri/
+cefr: A2
+oxford3000: true
+forms: [centuries]
+senses:
+  - key: century
+    pos: noun
+    vi: thế kỷ
+    en: a period of one hundred years
+    collocations: [the last century, in the nineteenth century]
+    example: This house is more than a century old.
+status: draft

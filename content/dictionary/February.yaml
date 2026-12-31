@@ -1,0 +1,12 @@
+lemma: February
+ipa_us: /ˈfebrueri/
+cefr: A1
+oxford3000: true
+senses:
+  - key: month
+    pos: noun
+    vi: tháng Hai
+    en: the second month of the year
+    collocations: [in February, last February]
+    example: February is the shortest month.
+status: draft

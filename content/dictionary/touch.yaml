@@ -1,0 +1,13 @@
+lemma: touch
+ipa_us: /tʌtʃ/
+cefr: A2
+oxford3000: true
+forms: [touches, touched, touching]
+senses:
+  - key: touch
+    pos: verb
+    vi: chạm vào, động vào
+    en: to put your hand on something
+    collocations: [touch the screen, don’t touch]
+    example: Don’t touch that. It’s hot.
+status: draft

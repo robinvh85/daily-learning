@@ -1,0 +1,14 @@
+lemma: belong to
+ipa_us: /bɪˈlɔːŋ tə/
+cefr: A2
+oxford3000: false
+is_phrase: true
+forms: [belongs to, belonged to, belonging to]
+senses:
+  - key: belong_to
+    pos: phrase
+    vi: thuộc về, là của (ai)
+    en: to be owned by someone
+    collocations: [belong to my family, belong to the company]
+    example: This bike belongs to my brother.
+status: draft

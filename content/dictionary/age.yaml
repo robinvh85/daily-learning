@@ -1,0 +1,13 @@
+lemma: age
+ipa_us: /eɪdʒ/
+cefr: A1
+oxford3000: true
+forms: [ages]
+senses:
+  - key: age
+    pos: noun
+    vi: tuổi, độ tuổi
+    en: how old a person is
+    collocations: [at that age, at the age of ten]
+    example: She started school at the age of six.
+status: draft

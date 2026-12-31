@@ -1,0 +1,13 @@
+lemma: line
+ipa_us: /laɪn/
+cefr: A2
+oxford3000: true
+forms: [lines]
+senses:
+  - key: queue
+    pos: noun
+    vi: hàng người (xếp hàng)
+    en: people who are waiting one behind another
+    collocations: [wait in line, a long line]
+    example: There was a long line at the bank.
+status: draft

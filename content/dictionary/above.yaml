@@ -1,0 +1,12 @@
+lemma: above
+ipa_us: /əˈbʌv/
+cefr: A1
+oxford3000: true
+senses:
+  - key: above
+    pos: preposition
+    vi: ở trên, phía trên
+    en: at a higher place than something
+    collocations: [above the door, above my head]
+    example: There is a picture above the sofa.
+status: draft

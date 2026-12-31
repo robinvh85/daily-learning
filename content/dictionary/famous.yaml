@@ -1,0 +1,12 @@
+lemma: famous
+ipa_us: /ˈfeɪməs/
+cefr: A1
+oxford3000: true
+senses:
+  - key: famous
+    pos: adjective
+    vi: nổi tiếng
+    en: known by many people
+    collocations: [a famous singer, famous for its food]
+    example: This town is famous for its beaches.
+status: draft

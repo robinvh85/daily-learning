@@ -10,4 +10,10 @@ senses:
     en: to keep money so that you can use it later
     collocations: [save money, save for a trip, save up]
     example: She is saving for a new laptop.
+  - key: rescue
+    pos: verb
+    vi: cứu
+    en: to stop something bad from happening to someone or something
+    collocations: [save a life, save the day]
+    example: The doctor saved his life.
 status: reviewed

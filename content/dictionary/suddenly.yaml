@@ -1,0 +1,12 @@
+lemma: suddenly
+ipa_us: /ˈsʌdənli/
+cefr: A2
+oxford3000: true
+senses:
+  - key: suddenly
+    pos: adverb
+    vi: bỗng nhiên, đột nhiên
+    en: quickly and without warning
+    collocations: [suddenly stop, suddenly remember]
+    example: Suddenly, it started to rain.
+status: draft

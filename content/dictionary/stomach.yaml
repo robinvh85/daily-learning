@@ -1,0 +1,13 @@
+lemma: stomach
+ipa_us: /ˈstʌmək/
+cefr: A2
+oxford3000: true
+forms: [stomachs]
+senses:
+  - key: stomach
+    pos: noun
+    vi: bụng, dạ dày
+    en: the part of your body where food goes after you eat
+    collocations: [an empty stomach, my stomach hurts]
+    example: My stomach hurts because I ate too much.
+status: draft

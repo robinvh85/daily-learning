@@ -1,0 +1,12 @@
+lemma: traditional
+ipa_us: /trəˈdɪʃənl/
+cefr: A2
+oxford3000: true
+senses:
+  - key: traditional
+    pos: adjective
+    vi: truyền thống
+    en: following ways that have been the same for a long time
+    collocations: [traditional food, a traditional house]
+    example: She wore a traditional dress at the party.
+status: draft

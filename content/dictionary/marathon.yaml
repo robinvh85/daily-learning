@@ -1,0 +1,13 @@
+lemma: marathon
+ipa_us: /ˈmærəθɑːn/
+cefr: B1
+oxford3000: false
+forms: [marathons]
+senses:
+  - key: marathon
+    pos: noun
+    vi: cuộc chạy marathon (khoảng 42 km)
+    en: a race in which people run about 42 kilometers
+    collocations: [run a marathon, a half marathon]
+    example: She ran her first marathon last year.
+status: draft

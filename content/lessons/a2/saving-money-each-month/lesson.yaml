@@ -96,6 +96,9 @@ senses:
   one: number
   have: own
   next: following
+  out of: none_left
+  where: where
+  save: money
 
 ignore: [Japan]
 
@@ -143,3 +146,7 @@ grammar:
     segment: p4s2
     match: I'm going to save
     note: 'Dự định cho năm sau → be going to.'
+  - point: enough-too
+    segment: p4s1
+    match: enough savings
+    note: enough đứng trước danh từ.

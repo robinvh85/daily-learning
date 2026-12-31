@@ -1,0 +1,13 @@
+lemma: bear
+ipa_us: /ber/
+cefr: A2
+oxford3000: true
+forms: [bears]
+senses:
+  - key: animal
+    pos: noun
+    vi: con gấu
+    en: a large, heavy wild animal with thick fur
+    collocations: [a brown bear, a teddy bear]
+    example: The child has a small toy bear.
+status: draft

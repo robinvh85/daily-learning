@@ -1,0 +1,13 @@
+lemma: kite
+ipa_us: /kaɪt/
+cefr: B1
+oxford3000: false
+forms: [kites]
+senses:
+  - key: kite
+    pos: noun
+    vi: con diều
+    en: a light toy that flies in the wind on a long string
+    collocations: [fly a kite, a red kite]
+    example: There is a kite in the sky.
+status: draft

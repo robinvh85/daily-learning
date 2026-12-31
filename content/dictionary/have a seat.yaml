@@ -1,0 +1,13 @@
+lemma: have a seat
+ipa_us: /ˌhæv ə ˈsiːt/
+cefr: A2
+oxford3000: false
+is_phrase: true
+senses:
+  - key: have_a_seat
+    pos: phrase
+    vi: mời ngồi
+    en: a polite way to ask someone to sit down
+    collocations: [please have a seat]
+    example: Please have a seat. The doctor will see you soon.
+status: draft

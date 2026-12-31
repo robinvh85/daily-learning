@@ -1,0 +1,12 @@
+lemma: else
+ipa_us: /els/
+cefr: A1
+oxford3000: true
+senses:
+  - key: else
+    pos: adverb
+    vi: khác, nữa (who else = còn ai nữa)
+    en: in addition to, or different from, the thing or person already mentioned
+    collocations: [something else, what else, who else]
+    example: Do you want anything else?
+status: draft

@@ -1,0 +1,12 @@
+lemma: everybody
+ipa_us: /ˈevribɑːdi/
+cefr: A1
+oxford3000: true
+senses:
+  - key: everybody
+    pos: pronoun
+    vi: mọi người
+    en: every person
+    collocations: [everybody knows, everybody else]
+    example: Everybody was happy with the result.
+status: draft

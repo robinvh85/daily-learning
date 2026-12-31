@@ -1,0 +1,184 @@
+# Reading lesson (day 25). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: B1
+topic: travel
+title: Our First Camping Trip
+order: 25
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: Last month, three friends and I went camping for the first time.
+    text_vi: Tháng trước, tôi và ba người bạn đi cắm trại lần đầu tiên.
+  - id: p1s2
+    paragraph: 1
+    text_en: We thought that we were ready, but we weren’t.
+    text_vi: Chúng tôi tưởng mình đã chuẩn bị đủ, nhưng không phải.
+  - id: p2s1
+    paragraph: 2
+    text_en: The first problem was the tent.
+    text_vi: Vấn đề đầu tiên là cái lều.
+  - id: p2s2
+    paragraph: 2
+    text_en: It was big enough for two people, but not for four.
+    text_vi: Nó đủ rộng cho hai người, nhưng không đủ cho bốn.
+  - id: p2s3
+    paragraph: 2
+    text_en: We were too tired to drive back, so we decided to sleep like books on a shelf.
+    text_vi: Chúng tôi mệt quá không lái xe về nổi, nên quyết định nằm sát nhau như sách trên kệ.
+  - id: p3s1
+    paragraph: 3
+    text_en: The second problem was the food.
+    text_vi: Vấn đề thứ hai là đồ ăn.
+  - id: p3s2
+    paragraph: 3
+    text_en: We had too many snacks, but we didn’t have enough water.
+    text_vi: Chúng tôi có quá nhiều đồ ăn vặt, nhưng không có đủ nước.
+  - id: p3s3
+    paragraph: 3
+    text_en: The river was close, but the water wasn’t clean enough to drink.
+    text_vi: Con sông ở gần, nhưng nước không đủ sạch để uống.
+  - id: p3s4
+    paragraph: 3
+    text_en: A family who was camping near us gave us six bottles and some hot soup.
+    text_vi: Một gia đình cắm trại gần đó cho chúng tôi sáu chai nước và ít súp nóng.
+  - id: p4s1
+    paragraph: 4
+    text_en: At night, it was too cold to sleep.
+    text_vi: Ban đêm lạnh quá không ngủ được.
+  - id: p4s2
+    paragraph: 4
+    text_en: We didn’t have enough blankets, so we sat around the fire and talked.
+    text_vi: Chúng tôi không có đủ chăn, nên ngồi quanh đống lửa nói chuyện.
+  - id: p4s3
+    paragraph: 4
+    text_en: Then somebody looked up.
+    text_vi: Rồi có người nhìn lên.
+  - id: p4s4
+    paragraph: 4
+    text_en: The sky was dark enough to see thousands of stars.
+    text_vi: Trời đủ tối để nhìn thấy hàng nghìn ngôi sao.
+  - id: p4s5
+    paragraph: 4
+    text_en: Nobody spoke for a few minutes.
+    text_vi: Suốt mấy phút không ai nói gì.
+  - id: p5s1
+    paragraph: 5
+    text_en: We made many mistakes, but nobody was unhappy.
+    text_vi: Chúng tôi mắc nhiều lỗi, nhưng không ai buồn.
+  - id: p5s2
+    paragraph: 5
+    text_en: We are going again in December, and this time we are bringing two tents.
+    text_vi: Tháng Mười Hai chúng tôi sẽ đi lần nữa, và lần này sẽ mang hai cái lều.
+
+focus_words: [camping, tent, snack, blanket, fire, star, thousand, mistake, close]
+
+senses:
+  last: previous
+  go: go
+  that: conjunction
+  be: linking
+  'be#7': auxiliary # "who was camping near"
+  'be#11': auxiliary # "We are going again"
+  'be#12': auxiliary # "we are bringing two"
+  first: first
+  for: purpose
+  'for#3': duration # "spoke for a few"
+  too: too
+  to: infinitive
+  back: back
+  so: so
+  like: similar
+  book: book
+  on: place
+  second: second
+  have: own
+  close: near
+  clean: adjective
+  drink: drink
+  who: relative
+  at: time
+  around: surround
+  then: then
+  dark: no_light
+  see: see
+  speak: speak
+  make: create
+  in: time
+  time: occasion
+
+ignore: []
+
+questions:
+  - prompt: What was wrong with the tent?
+    options:
+      - It was old
+      - It was too small for four people
+      - It was too heavy
+    correct: 1
+    feedback_ok: 'Đúng: chỉ đủ rộng cho hai người.'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 2.
+    evidence: p2s2
+  - prompt: Why couldn’t they drink water from the river?
+    options:
+      - It wasn’t clean enough
+      - It was too cold
+      - It was too far away
+    correct: 0
+    feedback_ok: 'Đúng: “The water wasn’t clean enough to drink.”'
+    feedback_wrong: Chưa đúng. Đọc câu thứ ba của đoạn 3.
+    evidence: p3s3
+  - prompt: Who gave them water?
+    options:
+      - A shop owner
+      - A friend from the city
+      - A family near them
+    correct: 2
+    feedback_ok: 'Đúng: một gia đình cắm trại gần đó.'
+    feedback_wrong: Chưa đúng. Đọc câu cuối của đoạn 3.
+    evidence: p3s4
+  - prompt: Why did nobody speak for a few minutes?
+    options:
+      - They were angry
+      - They were looking at the stars
+      - They were asleep
+    correct: 1
+    feedback_ok: 'Đúng: trời đủ tối để thấy hàng nghìn ngôi sao.'
+    feedback_wrong: Chưa đúng. Đọc hai câu trước đó trong đoạn 4.
+    evidence: p4s4
+  - prompt: What will be different next time?
+    options:
+      - They will go in summer
+      - They will bring more snacks
+      - They will have two tents
+    correct: 2
+    feedback_ok: 'Đúng: “This time we are bringing two tents.”'
+    feedback_wrong: Chưa đúng. Đọc câu cuối của bài.
+    evidence: p5s2
+
+grammar:
+  - point: enough-too
+    segment: p2s2
+    match: big enough for
+    note: 'Tính từ + enough: big enough, không phải enough big.'
+  - point: enough-too
+    segment: p2s3
+    match: too tired to drive
+    note: 'too + tính từ + to V: quá … nên không thể.'
+  - point: enough-too
+    segment: p3s2
+    match: too many … enough water
+    note: too many + danh từ đếm được; enough + danh từ.
+  - point: enough-too
+    segment: p3s3
+    match: wasn't clean enough to drink
+    note: not + tính từ + enough + to V.
+  - point: enough-too
+    segment: p4s1
+    match: too cold to sleep
+    note: Lạnh quá nên không ngủ được.
+  - point: enough-too
+    segment: p4s4
+    match: dark enough to see
+    note: Đủ tối để nhìn thấy sao.

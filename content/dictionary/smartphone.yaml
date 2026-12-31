@@ -1,0 +1,13 @@
+lemma: smartphone
+ipa_us: /ˈsmɑːrtfoʊn/
+cefr: A2
+oxford3000: false
+forms: [smartphones]
+senses:
+  - key: smartphone
+    pos: noun
+    vi: điện thoại thông minh
+    en: a phone that can also use the internet and apps
+    collocations: [a new smartphone, use a smartphone]
+    example: Most people have a smartphone now.
+status: draft

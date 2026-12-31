@@ -1,0 +1,12 @@
+lemma: soil
+ipa_us: /sɔɪl/
+cefr: B1
+oxford3000: true
+senses:
+  - key: soil
+    pos: noun
+    vi: đất (trồng trọt)
+    en: the top part of the earth, where plants grow
+    collocations: [rich soil, dry soil]
+    example: The soil here is good for coffee.
+status: draft

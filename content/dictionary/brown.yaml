@@ -1,0 +1,12 @@
+lemma: brown
+ipa_us: /braʊn/
+cefr: A1
+oxford3000: true
+senses:
+  - key: brown
+    pos: adjective
+    vi: (màu) nâu
+    en: having the color of coffee or wood
+    collocations: [brown eyes, dark brown]
+    example: He has brown eyes.
+status: draft

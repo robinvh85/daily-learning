@@ -1,0 +1,19 @@
+lemma: fast
+ipa_us: /fæst/
+cefr: A1
+oxford3000: true
+forms: [faster, fastest]
+senses:
+  - key: quick
+    pos: adjective
+    vi: nhanh
+    en: moving or doing something quickly
+    collocations: [a fast car, a fast computer]
+    example: My new laptop is very fast.
+  - key: quickly
+    pos: adverb
+    vi: nhanh, một cách nhanh chóng
+    en: at a high speed
+    collocations: [drive fast, speak fast]
+    example: Please don’t drive so fast.
+status: draft

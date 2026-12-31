@@ -1,0 +1,13 @@
+lemma: medicine
+ipa_us: /ˈmedəsn/
+cefr: A2
+oxford3000: true
+forms: [medicines]
+senses:
+  - key: medicine
+    pos: noun
+    vi: thuốc (chữa bệnh)
+    en: something that you take when you are sick, to get better
+    collocations: [take medicine, cough medicine]
+    example: Take this medicine twice a day.
+status: draft

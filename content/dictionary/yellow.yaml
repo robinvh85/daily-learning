@@ -1,0 +1,12 @@
+lemma: yellow
+ipa_us: /ˈjeloʊ/
+cefr: A1
+oxford3000: true
+senses:
+  - key: yellow
+    pos: adjective
+    vi: (màu) vàng
+    en: having the color of a lemon or the sun
+    collocations: [a yellow flower, bright yellow]
+    example: She has a yellow raincoat.
+status: draft

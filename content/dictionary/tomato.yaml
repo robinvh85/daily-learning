@@ -1,0 +1,13 @@
+lemma: tomato
+ipa_us: /təˈmeɪtoʊ/
+cefr: A1
+oxford3000: true
+forms: [tomatoes]
+senses:
+  - key: tomato
+    pos: noun
+    vi: cà chua
+    en: a soft red fruit that is eaten as a vegetable
+    collocations: [fresh tomatoes, tomato soup]
+    example: Add two tomatoes to the soup.
+status: draft

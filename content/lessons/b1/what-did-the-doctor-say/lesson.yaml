@@ -1,0 +1,167 @@
+# Listening lesson (day 29). Original dialogue, en-US voices A/B.
+# A = Anna. B = Tom, her brother. Their father saw a doctor today.
+kind: listening
+level: B1
+topic: health
+title: What Did the Doctor Say?
+order: 29
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: Tom, how is Dad? What did the doctor say?
+    text_vi: Tom, bố sao rồi? Bác sĩ nói gì?
+  - id: l2
+    speaker: B
+    text_en: She said that it wasn’t serious.
+    text_vi: Bác sĩ nói là không nghiêm trọng.
+  - id: l3
+    speaker: A
+    text_en: Oh, thank goodness. So why does his knee hurt?
+    text_vi: Ôi, may quá. Vậy sao đầu gối bố lại đau?
+  - id: l4
+    speaker: B
+    text_en: She said he was walking too much without good shoes.
+    text_vi: Bác sĩ nói bố đi bộ nhiều quá mà giày không tốt.
+  - id: l5
+    speaker: A
+    text_en: I told him that last month!
+    text_vi: Tháng trước em đã nói với bố vậy rồi mà!
+  - id: l6
+    speaker: B
+    text_en: I know. She told him to rest for two weeks.
+    text_vi: Anh biết. Bác sĩ dặn bố nghỉ ngơi hai tuần.
+  - id: l7
+    speaker: A
+    text_en: Two weeks? What did Dad say?
+    text_vi: Hai tuần á? Bố nói sao?
+  - id: l8
+    speaker: B
+    text_en: He said that he couldn’t sit at home for so long.
+    text_vi: Bố nói bố không thể ngồi ở nhà lâu vậy được.
+  - id: l9
+    speaker: A
+    text_en: Of course he did. Does he need any medicine?
+    text_vi: Biết ngay mà. Bố có cần uống thuốc gì không?
+  - id: l10
+    speaker: B
+    text_en: Yes, one pill a day. She told him not to take it before breakfast.
+    text_vi: Có, mỗi ngày một viên. Bác sĩ dặn bố đừng uống trước bữa sáng.
+  - id: l11
+    speaker: A
+    text_en: OK. Does he have to go back?
+    text_vi: Vâng. Bố có phải quay lại khám không?
+  - id: l12
+    speaker: B
+    text_en: Yes, she said she wanted to see him again on the 20th.
+    text_vi: Có, bác sĩ nói muốn khám lại cho bố vào ngày 20.
+  - id: l13
+    speaker: A
+    text_en: I can drive him. Did he say anything else?
+    text_vi: Em chở bố đi được. Bố còn nói gì nữa không?
+  - id: l14
+    speaker: B
+    text_en: He said he was hungry, and he asked me to buy noodles!
+    text_vi: Bố nói bố đói, và nhờ anh mua mì!
+  - id: l15
+    speaker: A
+    text_en: Then he’s fine!
+    text_vi: Vậy là bố khỏe rồi!
+
+focus_words: [serious, knee, shoe, rest, medicine, pill, hungry, hurt]
+
+senses:
+  be: linking
+  'be#2': auxiliary # "he was walking too"
+  do: auxiliary
+  that: conjunction
+  'that#2': that # "him that last month!"
+  serious: bad
+  so: so
+  'so#2': very # "for so long."
+  walk: verb
+  too: too
+  much: amount
+  last: previous
+  to: infinitive
+  for: duration
+  one: number
+  take: medicine
+  see: examine
+  on: day
+  then: in_that_case
+
+ignore: [Tom]
+
+dictation:
+  - segment: l2
+    before: She said that it wasn’t
+    answer: serious
+    after: .
+  - segment: l6
+    before: I know. She told him to
+    answer: rest
+    after: for two weeks.
+  - segment: l14
+    before: He said he was
+    answer: hungry
+    after: ', and he asked me to buy noodles!'
+
+questions:
+  - prompt: Why does Dad’s knee hurt?
+    options:
+      - He fell on the street
+      - He walked too much without good shoes
+      - He sat at home too long
+    correct: 1
+    feedback_ok: 'Đúng: “He was walking too much without good shoes.”'
+    feedback_wrong: Chưa đúng. Nghe lại câu trả lời cho “Why does his knee hurt?”.
+    evidence: l4
+  - prompt: What did the doctor tell Dad to do?
+    options:
+      - Rest for two weeks
+      - Walk every day
+      - Buy new medicine every week
+    correct: 0
+    feedback_ok: 'Đúng: “She told him to rest for two weeks.”'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn Tom kể lời bác sĩ dặn.
+    evidence: l6
+  - prompt: When should Dad take the pill?
+    options:
+      - Before breakfast
+      - Only when it hurts
+      - After he eats breakfast
+    correct: 2
+    feedback_ok: 'Đúng: bác sĩ dặn đừng uống trước bữa sáng.'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn nói về thuốc.
+    evidence: l10
+
+grammar:
+  - point: reported-speech
+    segment: l2
+    match: said that it wasn't
+    note: "Lời gốc: “It isn't serious.” → isn't → wasn't."
+  - point: reported-speech
+    segment: l5
+    match: told him
+    note: told luôn có người nghe đi ngay sau.
+  - point: reported-speech
+    segment: l6
+    match: told him to rest
+    note: 'Lời dặn: tell + người + to V.'
+  - point: reported-speech
+    segment: l8
+    match: said that he couldn't
+    note: can't → couldn't.
+  - point: reported-speech
+    segment: l10
+    match: told him not to take
+    note: 'Dặn đừng làm: tell + người + not to V.'
+  - point: reported-speech
+    segment: l12
+    match: said she wanted
+    note: Có thể bỏ that sau said.
+  - point: reported-speech
+    segment: l14
+    match: said he was … asked me to buy
+    note: say + mệnh đề; ask + người + to V.

@@ -28,4 +28,22 @@ senses:
     en: to do a test or exam; to study a course or class
     collocations: [take a test, take an exam, take a class]
     example: I’m going to take my driving test next week.
+  - key: medicine
+    pos: verb
+    vi: uống (thuốc)
+    en: to swallow medicine
+    collocations: [take a pill, take medicine]
+    example: Take these pills with water.
+  - key: photo
+    pos: verb
+    vi: chụp (ảnh)
+    en: to make a photo with a camera or phone
+    collocations: [take a photo]
+    example: Can you take a photo of us?
+  - key: rest
+    pos: verb
+    vi: (take a break) nghỉ, giải lao
+    en: (take a break) to stop working for a short time
+    collocations: [take a break]
+    example: We took a break at ten.
 status: reviewed

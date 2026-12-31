@@ -1,0 +1,14 @@
+lemma: rice field
+ipa_us: /ˈraɪs fiːld/
+cefr: B1
+oxford3000: false
+is_phrase: true
+forms: [rice fields]
+senses:
+  - key: rice_field
+    pos: noun
+    vi: cánh đồng lúa, ruộng lúa
+    en: an area of land where rice is grown
+    collocations: [a green rice field, work in the rice fields]
+    example: The train goes through green rice fields.
+status: draft

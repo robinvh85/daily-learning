@@ -1,0 +1,13 @@
+lemma: smart
+ipa_us: /smɑːrt/
+cefr: A2
+oxford3000: true
+forms: [smarter, smartest]
+senses:
+  - key: smart
+    pos: adjective
+    vi: thông minh
+    en: quick to learn and understand things
+    collocations: [a smart student, a smart idea]
+    example: She is the smartest person I know.
+status: draft

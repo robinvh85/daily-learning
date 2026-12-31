@@ -94,6 +94,10 @@ senses:
   so: so
   see: goodbye
   on: day
+  where: where
+  kind: type
+  watch: watch
+  break: damage
 
 ignore: [Minh, Nam]
 

@@ -1,0 +1,13 @@
+lemma: watermelon
+ipa_us: /ˈwɔːtərˌmelən/
+cefr: B1
+oxford3000: false
+forms: [watermelons]
+senses:
+  - key: watermelon
+    pos: noun
+    vi: dưa hấu
+    en: a large green fruit that is red and full of water inside
+    collocations: [cold watermelon, a piece of watermelon]
+    example: Cold watermelon is perfect on a hot day.
+status: draft

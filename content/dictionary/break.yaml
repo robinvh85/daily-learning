@@ -10,4 +10,10 @@ senses:
     en: to make something go into pieces or stop working
     collocations: [break a glass, break your leg, be broken]
     example: The TV is broken, so we can’t watch the game.
+  - key: rest
+    pos: noun
+    vi: giờ nghỉ, lúc nghỉ giải lao
+    en: a short time when you stop working
+    collocations: [take a break, without a break]
+    example: Let’s take a short break.
 status: reviewed

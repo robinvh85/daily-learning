@@ -1,0 +1,13 @@
+lemma: teach
+ipa_us: /tiːtʃ/
+cefr: A1
+oxford3000: true
+forms: [teaches, taught, teaching]
+senses:
+  - key: teach
+    pos: verb
+    vi: dạy
+    en: to help someone learn something
+    collocations: [teach English, teach someone to swim]
+    example: My uncle teaches math at a school.
+status: draft

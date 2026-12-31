@@ -1,0 +1,12 @@
+lemma: central
+ipa_us: /ˈsentrəl/
+cefr: B1
+oxford3000: true
+senses:
+  - key: central
+    pos: adjective
+    vi: ở giữa, trung tâm; central Vietnam = miền Trung
+    en: in the middle of an area
+    collocations: [the central area, central Vietnam]
+    example: The hotel is in central London.
+status: draft

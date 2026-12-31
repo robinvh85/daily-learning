@@ -21,4 +21,10 @@ senses:
     en: not later than a particular time
     collocations: [by Friday, by five o’clock, by tomorrow]
     example: Please send me the report by Friday.
+  - key: agent
+    pos: preposition
+    vi: bởi, do (ai làm)
+    en: used to say who or what does something
+    collocations: [made by hand, written by a friend]
+    example: This book was written by a doctor.
 status: reviewed

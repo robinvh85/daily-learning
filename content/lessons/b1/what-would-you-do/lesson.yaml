@@ -1,0 +1,159 @@
+# Listening lesson (day 28). Original dialogue, en-US voices A/B.
+# A = Chloe. B = Sam, a friend.
+kind: listening
+level: B1
+topic: money
+title: What Would You Do?
+order: 28
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: Sam, if you won a million dollars, what would you do?
+    text_vi: Sam, nếu trúng một triệu đô, cậu sẽ làm gì?
+  - id: l2
+    speaker: B
+    text_en: Easy! I’d buy a big house with a swimming pool.
+    text_vi: Dễ ợt! Tớ sẽ mua một căn nhà to có hồ bơi.
+  - id: l3
+    speaker: A
+    text_en: Would you stop working?
+    text_vi: Cậu có nghỉ làm không?
+  - id: l4
+    speaker: B
+    text_en: No, I don’t think so. If I didn’t work, I’d be bored.
+    text_vi: Không, tớ nghĩ là không. Nếu không đi làm, tớ sẽ chán lắm.
+  - id: l5
+    speaker: A
+    text_en: Really? I would quit tomorrow!
+    text_vi: Thật à? Tớ thì mai nghỉ luôn!
+  - id: l6
+    speaker: B
+    text_en: And what would you do all day?
+    text_vi: Rồi cả ngày cậu làm gì?
+  - id: l7
+    speaker: A
+    text_en: I’d open a hotel for street dogs. If I had more space, I’d have ten dogs.
+    text_vi: Tớ sẽ mở một khách sạn cho chó hoang. Nếu có nhiều chỗ hơn, tớ sẽ nuôi mười con.
+  - id: l8
+    speaker: B
+    text_en: Ten? Your neighbors would hate you!
+    text_vi: Mười con? Hàng xóm sẽ ghét cậu mất!
+  - id: l9
+    speaker: A
+    text_en: If I were rich, I wouldn’t have neighbors. I’d live on a farm.
+    text_vi: Nếu tớ giàu, tớ sẽ không có hàng xóm. Tớ sẽ sống ở nông trại.
+  - id: l10
+    speaker: B
+    text_en: Good point. Would you give any money to your friends?
+    text_vi: Cũng đúng. Cậu có cho bạn bè đồng nào không?
+  - id: l11
+    speaker: A
+    text_en: Of course. If I won, I’d pay for your swimming pool.
+    text_vi: Có chứ. Nếu tớ trúng, tớ sẽ trả tiền hồ bơi cho cậu.
+  - id: l12
+    speaker: B
+    text_en: You’re the best! So, did you buy a ticket?
+    text_vi: Cậu là nhất! Thế cậu mua vé số chưa?
+  - id: l13
+    speaker: A
+    text_en: No. I never buy tickets. It’s a waste of money.
+    text_vi: Chưa. Tớ chẳng bao giờ mua vé số. Phí tiền.
+  - id: l14
+    speaker: B
+    text_en: Then how are you going to win?
+    text_vi: Vậy làm sao mà trúng được?
+  - id: l15
+    speaker: A
+    text_en: I’m not. I just like dreaming!
+    text_vi: Có trúng đâu. Tớ chỉ thích mơ thôi!
+
+focus_words: [win, million, quit, bored, rich, waste, dream, space]
+
+senses:
+  do: action
+  'do#3': auxiliary # "So, did you buy"
+  stop: quit
+  work: work
+  so: that
+  'so#2': so # "best! So , did"
+  be: linking
+  'be#3': auxiliary # "how are you going"
+  open: business
+  for: purpose
+  have: own
+  rich: money
+  on: place
+  to: recipient
+  'to#2': infinitive # "going to win?"
+  then: in_that_case
+  go: future
+  like: enjoy
+  dream: verb
+
+ignore: [Sam]
+
+dictation:
+  - segment: l4
+    before: No, I don’t think so. If I didn’t work, I’d be
+    answer: bored
+    after: .
+  - segment: l7
+    before: I’d open a hotel for street dogs. If I had more
+    answer: space
+    after: ', I’d have ten dogs.'
+  - segment: l13
+    before: No. I never buy tickets. It’s a
+    answer: waste
+    after: of money.
+
+questions:
+  - prompt: Why wouldn’t Sam stop working?
+    options:
+      - He needs the money
+      - He would be bored
+      - He loves his boss
+    correct: 1
+    feedback_ok: 'Đúng: “If I didn’t work, I’d be bored.”'
+    feedback_wrong: Chưa đúng. Nghe lại câu trả lời cho “Would you stop working?”.
+    evidence: l4
+  - prompt: What would Chloe do with the money?
+    options:
+      - Buy a swimming pool for herself
+      - Travel around the world
+      - Open a hotel for street dogs
+    correct: 2
+    feedback_ok: 'Đúng: “I’d open a hotel for street dogs.”'
+    feedback_wrong: Chưa đúng. Nghe lại câu trả lời cho “What would you do all day?”.
+    evidence: l7
+  - prompt: Why can’t Chloe win?
+    options:
+      - She never buys tickets
+      - She has already won once
+      - She doesn’t want to be rich
+    correct: 0
+    feedback_ok: 'Đúng: “I never buy tickets. It’s a waste of money.”'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn cuối.
+    evidence: l13
+
+grammar:
+  - point: second-conditional
+    segment: l1
+    match: if you won … would you do
+    note: 'Khó xảy ra, chỉ tưởng tượng: if + quá khứ đơn, would + V.'
+  - point: second-conditional
+    segment: l4
+    match: If I didn't work, I'd be
+    note: I'd = I would.
+  - point: second-conditional
+    segment: l7
+    match: If I had … I'd have
+    note: 'Thực tế: bây giờ không có nhiều chỗ.'
+  - point: second-conditional
+    segment: l9
+    match: If I were … wouldn't have
+    note: "were dùng cho cả I; phủ định: wouldn't + V."
+  - point: second-conditional
+    segment: l11
+    match: If I won, I'd pay
+    note: Kết quả tưởng tượng.

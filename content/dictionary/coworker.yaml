@@ -1,0 +1,13 @@
+lemma: coworker
+ipa_us: /ˈkoʊˌwɝːkər/
+cefr: B1
+oxford3000: false
+forms: [coworkers]
+senses:
+  - key: coworker
+    pos: noun
+    vi: đồng nghiệp
+    en: a person that you work with
+    collocations: [a new coworker, my coworkers]
+    example: I have lunch with my coworkers.
+status: draft

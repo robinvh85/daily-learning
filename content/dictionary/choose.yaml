@@ -1,0 +1,13 @@
+lemma: choose
+ipa_us: /tʃuːz/
+cefr: A1
+oxford3000: true
+forms: [chooses, chose, chosen, choosing]
+senses:
+  - key: choose
+    pos: verb
+    vi: chọn
+    en: to decide which thing or person you want
+    collocations: [choose a gift, choose between two things]
+    example: You can choose the color.
+status: draft

@@ -1,0 +1,13 @@
+lemma: bake
+ipa_us: /beɪk/
+cefr: A2
+oxford3000: true
+forms: [bakes, baked, baking]
+senses:
+  - key: bake
+    pos: verb
+    vi: nướng (bánh, bằng lò)
+    en: to cook bread or cakes in an oven
+    collocations: [bake a cake, bake cookies]
+    example: My aunt bakes a cake every Sunday.
+status: draft

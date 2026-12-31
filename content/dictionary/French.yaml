@@ -1,0 +1,18 @@
+lemma: French
+ipa_us: /frentʃ/
+cefr: A1
+oxford3000: false
+senses:
+  - key: language
+    pos: noun
+    vi: tiếng Pháp
+    en: the language of France
+    collocations: [speak French, learn French]
+    example: She speaks French at home.
+  - key: people
+    pos: noun
+    vi: (the French) người Pháp
+    en: the people of France
+    collocations: [the French]
+    example: The French are famous for their food.
+status: draft

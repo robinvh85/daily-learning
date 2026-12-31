@@ -1,0 +1,100 @@
+slug: may-might-possibility
+title: may / might – có thể, có lẽ
+title_en: may / might for possibility
+level: B1
+group: modals
+summary: Dùng may hoặc might + V khi không chắc một việc có đúng hoặc có xảy ra hay không.
+discover:
+  question: Omar đã chắc chắn về kế hoạch của mình chưa? Từ nào cho biết điều đó?
+  answer: Chưa chắc. Omar dùng might và may (có thể). Lucy đã mua vé rồi nên nói I'm going to.
+  pinned:
+    - will-it-rain-this-weekend#l2
+form:
+  - label: Khẳng định
+    pattern: S + may / might + V (nguyên mẫu)
+    example: I might go to the beach.
+  - label: Phủ định
+    pattern: S + may not / might not + V
+    example: She may not come tomorrow.
+  - label: Có thể sẽ có
+    pattern: There may / might be + danh từ
+    example: There may be a lot of traffic.
+  - label: So với will / be going to
+    pattern: will / be going to (khá chắc) · may / might (chưa chắc)
+    example: I'm going to visit my mother. I might stay for a week.
+usage:
+  - Dự đoán hoặc kế hoạch chưa chắc chắn, ở hiện tại hoặc tương lai.
+  - may và might ở nghĩa này gần như nhau; might nghe ít chắc hơn một chút và hay dùng khi nói.
+  - may be (hai chữ, động từ) khác maybe (một chữ, trạng từ đứng đầu câu) - He may be sick. / Maybe
+    he is sick.
+  - Muốn hỏi thì thường dùng Do you think ...? - Do you think it will rain?
+signals:
+  - I'm not sure
+  - maybe
+  - perhaps
+  - It depends
+common_mistakes:
+  - wrong: I might to go home early.
+    right: I might go home early.
+    why: Sau might là động từ nguyên mẫu, không có to.
+  - wrong: She mays be late.
+    right: She may be late.
+    why: may / might không thêm -s.
+  - wrong: He maybe at home.
+    right: He may be at home.
+    why: Cần động từ → may be (hai chữ).
+exercises:
+  - type: choice
+    prompt: I'm not sure about dinner. I ___ cook, or I might order pizza.
+    options:
+      - am
+      - might
+      - will to
+    correct: 1
+    explain: Chưa chắc → might + V.
+  - type: choice
+    prompt: Take a coat. It ___ be cold tonight.
+    options:
+      - mays
+      - may
+      - may to
+    correct: 1
+    explain: may + V nguyên mẫu, không thêm -s.
+  - type: choice
+    prompt: She has already bought her ticket. She ___ visit her parents.
+    options:
+      - might
+      - may not
+      - is going to
+    correct: 2
+    explain: 'Đã mua vé → kế hoạch chắc chắn: is going to.'
+  - type: gap
+    prompt: Take your raincoat. It might ___ (rain) this afternoon.
+    answer: rain
+    explain: 'Sau might là nguyên mẫu: rain.'
+  - type: gap
+    prompt: Don't wait for me. I may ___ (not / come).
+    answer: not come
+    explain: 'Phủ định: may not + V.'
+  - type: order
+    words:
+      - long
+      - be
+      - a
+      - line
+      - may
+      - there
+    answer: There may be a long line.
+    explain: There may be + danh từ.
+  - type: find_error
+    sentence: He might is at work now.
+    wrong: is
+    right: be
+    explain: 'Sau might là nguyên mẫu: be.'
+  - type: find_error
+    sentence: We may to move next year.
+    wrong: may to move
+    right: may move
+    explain: Không dùng to sau may.
+detect: \b(may|might)\b
+status: draft

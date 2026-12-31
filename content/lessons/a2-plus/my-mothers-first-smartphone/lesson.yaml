@@ -1,0 +1,156 @@
+# Reading lesson (day 19). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: A2+
+topic: technology
+title: My Mother’s First Smartphone
+order: 19
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: My mother is sixty years old, and she lives in a small town far from me.
+    text_vi: Mẹ tôi sáu mươi tuổi, sống ở một thị trấn nhỏ xa chỗ tôi.
+  - id: p1s2
+    paragraph: 1
+    text_en: For years, she used an old phone with big buttons.
+    text_vi: Suốt nhiều năm, mẹ dùng một chiếc điện thoại cũ có phím to.
+  - id: p1s3
+    paragraph: 1
+    text_en: She could make calls, but she couldn’t send photos or see my face.
+    text_vi: Mẹ gọi điện được, nhưng không gửi được ảnh, cũng không nhìn thấy mặt tôi.
+  - id: p2s1
+    paragraph: 2
+    text_en: Last Tet, I gave her a smartphone.
+    text_vi: Tết năm ngoái, tôi tặng mẹ một chiếc điện thoại thông minh.
+  - id: p2s2
+    paragraph: 2
+    text_en: At first, she was afraid to touch it.
+    text_vi: Lúc đầu, mẹ không dám chạm vào nó.
+  - id: p2s3
+    paragraph: 2
+    text_en: She couldn’t unlock the screen, and she couldn’t find her contacts.
+    text_vi: Mẹ không mở khóa được màn hình, cũng không tìm được danh bạ.
+  - id: p2s4
+    paragraph: 2
+    text_en: “I’m too old for this,” she said.
+    text_vi: “Mẹ già quá rồi, không dùng nổi cái này đâu,” mẹ nói.
+  - id: p3s1
+    paragraph: 3
+    text_en: I wrote down every step in a notebook with large letters and simple pictures.
+    text_vi: Tôi ghi lại từng bước vào một cuốn sổ, chữ to và có hình đơn giản.
+  - id: p3s2
+    paragraph: 3
+    text_en: We practiced together for twenty minutes every evening.
+    text_vi: Tối nào hai mẹ con cũng tập với nhau hai mươi phút.
+  - id: p3s3
+    paragraph: 3
+    text_en: After three days, she could answer a video call.
+    text_vi: Sau ba ngày, mẹ đã trả lời được cuộc gọi video.
+  - id: p3s4
+    paragraph: 3
+    text_en: After a week, she could take photos of her garden and send them to me.
+    text_vi: Sau một tuần, mẹ đã chụp được ảnh khu vườn và gửi cho tôi.
+  - id: p4s1
+    paragraph: 4
+    text_en: Now my mother calls me almost every night.
+    text_vi: Giờ hầu như tối nào mẹ cũng gọi cho tôi.
+  - id: p4s2
+    paragraph: 4
+    text_en: She watches cooking videos and even teaches her friends how to use their phones.
+    text_vi: Mẹ xem video nấu ăn, còn dạy bạn bè cách dùng điện thoại của họ.
+  - id: p4s3
+    paragraph: 4
+    text_en: 'Yesterday she sent me a message: “I could do it because you were patient.”'
+    text_vi: 'Hôm qua mẹ nhắn cho tôi: “Mẹ làm được là nhờ con kiên nhẫn.”'
+
+focus_words: [smartphone, touch, unlock, contact, step, notebook, letter, video, patient]
+
+senses:
+  be: linking
+  in: in
+  for: duration
+  'for#2': opinion # "old for this, she"
+  could: ability
+  make: create
+  call: phone
+  see: see
+  last: previous
+  her: her
+  to: infinitive
+  'to#2': recipient # "them to me."
+  too: too
+  take: photo
+  watch: look
+  do: action
+
+ignore: [Tet]
+
+questions:
+  - prompt: What couldn’t the writer’s mother do with her old phone?
+    options:
+      - Make calls
+      - Send photos
+      - Use the buttons
+    correct: 1
+    feedback_ok: 'Đúng: “She couldn’t send photos or see my face.”'
+    feedback_wrong: Chưa đúng. Đọc câu cuối của đoạn 1.
+    evidence: p1s3
+  - prompt: How did the mother feel about the smartphone at first?
+    options:
+      - She was afraid of it
+      - She was bored with it
+      - She loved it
+    correct: 0
+    feedback_ok: 'Đúng: “At first, she was afraid to touch it.”'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 2.
+    evidence: p2s2
+  - prompt: How did the writer help?
+    options:
+      - By buying a phone with big buttons
+      - By calling every evening
+      - By writing down every step in a notebook
+    correct: 2
+    feedback_ok: 'Đúng: ghi từng bước vào cuốn sổ, chữ to và có hình.'
+    feedback_wrong: Chưa đúng. Đọc câu đầu của đoạn 3.
+    evidence: p3s1
+  - prompt: What could the mother do after three days?
+    options:
+      - Answer a video call
+      - Send photos of her garden
+      - Teach her friends
+    correct: 0
+    feedback_ok: 'Đúng: “After three days, she could answer a video call.”'
+    feedback_wrong: Chưa đúng. Đọc câu thứ ba của đoạn 3. Gửi ảnh là sau một tuần.
+    evidence: p3s3
+  - prompt: What does the mother do for her friends now?
+    options:
+      - She cooks for them
+      - She shows them how to use their phones
+      - She takes photos of them
+    correct: 1
+    feedback_ok: 'Đúng: “She… even teaches her friends how to use their phones.”'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 4.
+    evidence: p4s2
+
+grammar:
+  - point: could-past-ability
+    segment: p1s3
+    match: could make … couldn't send
+    note: could = đã làm được, couldn't = đã không làm được (với điện thoại cũ).
+  - point: could-past-ability
+    segment: p2s3
+    match: couldn't unlock … couldn't find
+    note: Sau couldn't là động từ nguyên mẫu.
+  - point: could-past-ability
+    segment: p3s3
+    match: could answer
+    note: Sau ba ngày thì mẹ biết trả lời cuộc gọi.
+  - point: could-past-ability
+    segment: p3s4
+    match: could take
+    note: Khả năng có được trong quá khứ.
+  - point: could-past-ability
+    segment: p4s3
+    match: could do
+    note: Mẹ nói về việc đã làm được.

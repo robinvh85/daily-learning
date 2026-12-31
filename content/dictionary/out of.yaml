@@ -10,4 +10,10 @@ senses:
     en: having no more of something
     collocations: [out of money, out of time, out of milk]
     example: We’re out of eggs. Can you buy some?
+  - key: from_inside
+    pos: preposition
+    vi: ra khỏi, ra ngoài (từ bên trong)
+    en: from the inside to the outside
+    collocations: [look out of the window, get out of the car]
+    example: She looked out of the window.
 status: reviewed

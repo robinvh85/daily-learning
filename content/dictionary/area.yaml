@@ -1,0 +1,13 @@
+lemma: area
+ipa_us: /ˈeriə/
+cefr: A1
+oxford3000: true
+forms: [areas]
+senses:
+  - key: area
+    pos: noun
+    vi: khu vực, vùng
+    en: a part of a town or a country
+    collocations: [a quiet area, in this area]
+    example: There are many good restaurants in this area.
+status: draft

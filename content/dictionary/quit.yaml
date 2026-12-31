@@ -1,0 +1,13 @@
+lemma: quit
+ipa_us: /kwɪt/
+cefr: B1
+oxford3000: true
+forms: [quits, quitting]
+senses:
+  - key: quit
+    pos: verb
+    vi: nghỉ (việc), bỏ
+    en: to leave a job or stop doing something
+    collocations: [quit a job, quit school]
+    example: He quit his job to travel.
+status: draft

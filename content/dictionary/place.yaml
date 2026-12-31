@@ -1,0 +1,13 @@
+lemma: place
+ipa_us: /pleɪs/
+cefr: A1
+oxford3000: true
+forms: [places]
+senses:
+  - key: place
+    pos: noun
+    vi: nơi, chỗ; my place = nhà tôi
+    en: a building, town, or area; someone’s home
+    collocations: [a quiet place, come to my place]
+    example: This is a good place for a picnic.
+status: draft

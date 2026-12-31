@@ -1,0 +1,14 @@
+lemma: break down
+ipa_us: /ˌbreɪk ˈdaʊn/
+cefr: B1
+oxford3000: false
+is_phrase: true
+forms: [breaks down, broke down, broken down, breaking down]
+senses:
+  - key: break_down
+    pos: phrasal verb
+    vi: bị hỏng, ngừng chạy (máy, xe)
+    en: to stop working (of a machine or a car)
+    collocations: [the car broke down, the elevator broke down]
+    example: Our bus broke down on the way to the city.
+status: draft

@@ -1,0 +1,12 @@
+lemma: yours
+ipa_us: /jʊrz/
+cefr: A2
+oxford3000: true
+senses:
+  - key: yours
+    pos: pronoun
+    vi: của bạn, của anh, của chị (cái của bạn)
+    en: the thing that belongs to you
+    collocations: [is this yours?, a friend of yours]
+    example: My phone is black. What color is yours?
+status: draft

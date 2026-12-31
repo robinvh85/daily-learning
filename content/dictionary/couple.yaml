@@ -1,0 +1,13 @@
+lemma: couple
+ipa_us: /ˈkʌpl/
+cefr: A2
+oxford3000: true
+forms: [couples]
+senses:
+  - key: two_people
+    pos: noun
+    vi: cặp đôi, vợ chồng
+    en: two people who are married or in a relationship
+    collocations: [an old couple, a young couple]
+    example: A young couple lives next door.
+status: draft

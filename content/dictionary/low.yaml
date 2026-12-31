@@ -1,0 +1,13 @@
+lemma: low
+ipa_us: /loʊ/
+cefr: A2
+oxford3000: true
+forms: [lower, lowest]
+senses:
+  - key: low
+    pos: adjective
+    vi: thấp
+    en: near the ground; not high
+    collocations: [a low price, too low]
+    example: This chair is too low for me.
+status: draft

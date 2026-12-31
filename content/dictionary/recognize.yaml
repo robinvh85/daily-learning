@@ -1,0 +1,13 @@
+lemma: recognize
+ipa_us: /ˈrekəɡnaɪz/
+cefr: B1
+oxford3000: true
+forms: [recognizes, recognized, recognizing]
+senses:
+  - key: recognize
+    pos: verb
+    vi: nhận ra (người, vật đã biết)
+    en: to know someone or something because you have seen them before
+    collocations: [recognize a voice, recognize someone]
+    example: I didn’t recognize him with his new hat.
+status: draft

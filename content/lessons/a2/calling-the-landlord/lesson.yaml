@@ -92,6 +92,7 @@ senses:
   do: auxiliary
   for: purpose
   rent: noun
+  that: that
 
 ignore: [Minh, Lee, 8B]
 

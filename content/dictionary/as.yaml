@@ -9,4 +9,10 @@ senses:
     en: used to describe the job or position someone has
     collocations: [work as a teacher, as a manager]
     example: My father worked as a taxi driver for ten years.
+  - key: comparison
+    pos: conjunction
+    vi: (as … as) bằng, như
+    en: (as … as) used to say that two things are the same in some way
+    collocations: [as high as, as long as, as good as]
+    example: My sister is as tall as me.
 status: reviewed

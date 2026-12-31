@@ -1,0 +1,13 @@
+lemma: father
+ipa_us: /ˈfɑːðər/
+cefr: A1
+oxford3000: true
+forms: [fathers]
+senses:
+  - key: father
+    pos: noun
+    vi: bố, cha
+    en: a male parent
+    collocations: [my father, a new father]
+    example: My father works in a bank.
+status: draft

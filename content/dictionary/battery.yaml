@@ -1,0 +1,13 @@
+lemma: battery
+ipa_us: /ˈbætəri/
+cefr: B1
+oxford3000: true
+forms: [batteries]
+senses:
+  - key: battery
+    pos: noun
+    vi: pin, bình điện
+    en: a thing that gives electricity to a phone, a toy, or a car
+    collocations: [a phone battery, a new battery]
+    example: My phone battery only lasts one day.
+status: draft

@@ -1,0 +1,110 @@
+slug: present-perfect-vs-past-simple
+title: Hiện tại hoàn thành và quá khứ đơn
+title_en: Present perfect and past simple
+level: A2+
+group: tenses
+summary: Có thời điểm đã qua (yesterday, last week, ago) thì dùng quá khứ đơn. Không nói lúc nào,
+  hoặc việc còn liên quan đến hiện tại, thì dùng hiện tại hoàn thành.
+discover:
+  question: So sánh "I've lost my backpack" và "I had it when I bought a coffee". Câu nào nói về kết
+    quả ở hiện tại, câu nào kể một thời điểm đã qua?
+  answer: '"I''ve lost" nói về hiện tại, bây giờ không có ba lô. "had", "bought" kể một lúc đã
+    qua nên dùng quá khứ đơn.'
+form:
+  - label: Hiện tại hoàn thành
+    pattern: S + have / has + V3 (không có thời điểm đã qua)
+    example: I've lost my keys.
+  - label: Quá khứ đơn
+    pattern: S + V-ed / V2 + thời điểm đã qua
+    example: I lost my keys yesterday.
+  - label: Hỏi "đã ... chưa"
+    pattern: Have / Has + S + V3?
+    example: Have you found my bag?
+  - label: Hỏi "lúc nào"
+    pattern: When did + S + V?
+    example: When did you find it?
+  - label: already / yet
+    pattern: have already + V3 · haven't + V3 + yet
+    example: I've already finished. She hasn't called yet.
+usage:
+  - Hội thoại thường mở đầu bằng hiện tại hoàn thành (tin mới), rồi chuyển sang quá khứ đơn để kể
+    chi tiết - I've lost my bag. I left it on the bus.
+  - today, this week, this morning (chưa hết) → hiện tại hoàn thành; yesterday, last week, in March
+    → quá khứ đơn.
+  - Hỏi với When thì luôn dùng quá khứ đơn - When did you buy it?
+signals:
+  - already
+  - yet
+  - just
+  - this week
+  - yesterday
+  - last week
+  - ... ago
+  - in 2020
+common_mistakes:
+  - wrong: I have seen him yesterday.
+    right: I saw him yesterday.
+    why: yesterday là thời điểm đã qua → quá khứ đơn.
+  - wrong: When have you bought it?
+    right: When did you buy it?
+    why: Hỏi When → quá khứ đơn.
+  - wrong: I didn't finish my report yet.
+    right: I haven't finished my report yet.
+    why: yet (tính đến bây giờ) → haven't + V3.
+exercises:
+  - type: choice
+    prompt: I ___ this book last month.
+    options:
+      - have read
+      - read
+      - has read
+    correct: 1
+    explain: last month → quá khứ đơn. read (quá khứ) viết giống nguyên mẫu, đọc là /red/.
+  - type: choice
+    prompt: Oh no! I ___ my passport. I can't find it!
+    options:
+      - have lost
+      - lose
+      - was losing
+    correct: 0
+    explain: Kết quả ở hiện tại (bây giờ không có) → have lost.
+  - type: choice
+    prompt: When ___ you arrive?
+    options:
+      - have
+      - did
+      - are
+    correct: 1
+    explain: Hỏi When → did + V nguyên mẫu.
+  - type: gap
+    prompt: We ___ (receive) five bags this morning, and it's only ten o'clock.
+    answer: have received
+    accept:
+      - "'ve received"
+    explain: this morning chưa hết → have received.
+  - type: gap
+    prompt: She ___ (move) here two years ago.
+    answer: moved
+    explain: 'ago → quá khứ đơn: moved.'
+  - type: order
+    words:
+      - this
+      - finished
+      - have
+      - I
+      - book
+      - already
+    answer: I have already finished this book.
+    explain: already đứng giữa have và V3.
+  - type: find_error
+    sentence: I have met her yesterday.
+    wrong: have met
+    right: met
+    explain: 'yesterday → quá khứ đơn: met.'
+  - type: find_error
+    sentence: Did you found your bag?
+    wrong: found
+    right: find
+    explain: 'Sau did là nguyên mẫu: find.'
+detect: \b(have|has|haven['’]t|hasn['’]t|['’]ve|ago|already|yet)\b
+status: draft

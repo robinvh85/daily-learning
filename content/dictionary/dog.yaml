@@ -1,0 +1,13 @@
+lemma: dog
+ipa_us: /dɔːɡ/
+cefr: A1
+oxford3000: true
+forms: [dogs]
+senses:
+  - key: dog
+    pos: noun
+    vi: con chó
+    en: an animal that people keep at home as a friend or guard
+    collocations: [walk the dog, a street dog]
+    example: I walk my dog every evening.
+status: draft

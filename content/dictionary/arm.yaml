@@ -1,0 +1,13 @@
+lemma: arm
+ipa_us: /ɑːrm/
+cefr: A1
+oxford3000: true
+forms: [arms]
+senses:
+  - key: arm
+    pos: noun
+    vi: cánh tay
+    en: the part of your body between your shoulder and your hand
+    collocations: [break your arm, a strong arm]
+    example: She has a bag on her arm.
+status: draft

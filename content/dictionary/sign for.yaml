@@ -1,0 +1,14 @@
+lemma: sign for
+ipa_us: /ˈsaɪn fər/
+cefr: B1
+oxford3000: false
+is_phrase: true
+forms: [signs for, signed for, signing for]
+senses:
+  - key: sign_for
+    pos: phrase
+    vi: ký nhận (hàng, thư)
+    en: to write your name to show that you have received something
+    collocations: [sign for a package]
+    example: Can you sign for this package, please?
+status: draft

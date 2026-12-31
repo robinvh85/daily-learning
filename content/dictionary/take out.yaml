@@ -1,0 +1,14 @@
+lemma: take out
+ipa_us: /ˌteɪk ˈaʊt/
+cefr: A2
+oxford3000: false
+is_phrase: true
+forms: [takes out, took out, taken out, taking out]
+senses:
+  - key: remove
+    pos: phrasal verb
+    vi: lấy ra, đem ra (take out the trash = đi đổ rác)
+    en: to remove something from a place
+    collocations: [take out the trash, take out your phone]
+    example: She took out her phone and called a taxi.
+status: draft

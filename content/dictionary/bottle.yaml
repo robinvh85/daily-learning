@@ -1,0 +1,13 @@
+lemma: bottle
+ipa_us: /ˈbɑːtl/
+cefr: A1
+oxford3000: true
+forms: [bottles]
+senses:
+  - key: bottle
+    pos: noun
+    vi: chai, bình
+    en: a container for drinks with a narrow top
+    collocations: [a water bottle, a bottle of milk]
+    example: There is a bottle of water on the table.
+status: draft

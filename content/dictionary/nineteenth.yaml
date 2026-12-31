@@ -1,0 +1,12 @@
+lemma: nineteenth
+ipa_us: /ˌnaɪnˈtiːnθ/
+cefr: A2
+oxford3000: false
+senses:
+  - key: nineteenth
+    pos: number
+    vi: thứ mười chín
+    en: 19th
+    collocations: [the nineteenth century, the nineteenth floor]
+    example: Our office is on the nineteenth floor.
+status: draft

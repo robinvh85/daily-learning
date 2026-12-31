@@ -9,4 +9,10 @@ senses:
     en: used in questions to ask about one thing from a limited group
     collocations: [which platform, which one]
     example: 'Excuse me, which platform does the 10:15 train to Oxford leave from?'
+  - key: relative
+    pos: pronoun
+    vi: cái mà (nối thêm thông tin về vật vừa nhắc đến)
+    en: used to give more information about a thing
+    collocations: [a box which is full, a bag which I use]
+    example: I have a phone which is ten years old.
 status: reviewed

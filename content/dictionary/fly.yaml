@@ -1,0 +1,13 @@
+lemma: fly
+ipa_us: /flaɪ/
+cefr: A1
+oxford3000: true
+forms: [flies, flew, flown, flying]
+senses:
+  - key: kite
+    pos: verb
+    vi: thả (diều)
+    en: to make a kite move in the air
+    collocations: [fly a kite]
+    example: The children are flying kites on the beach.
+status: draft

@@ -90,6 +90,7 @@ senses:
   take: hold
   back: back
   dry: dried
+  dark: dark
 
 ignore: [Minh, Ryan]
 
@@ -151,3 +152,11 @@ grammar:
     segment: l14
     match: I will … I'll bring
     note: '"I will." = câu trả lời ngắn, như một lời hứa. "I''ll bring ..." cũng là lời hứa.'
+  - point: should-advice
+    segment: l8
+    match: should come back
+    note: 'should + V: tự khuyên mình nên làm gì.'
+  - point: may-might-possibility
+    segment: l2
+    match: might rain
+    note: Chưa chắc có mưa hay không.

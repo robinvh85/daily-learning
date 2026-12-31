@@ -1,0 +1,13 @@
+lemma: boy
+ipa_us: /bɔɪ/
+cefr: A1
+oxford3000: true
+forms: [boys]
+senses:
+  - key: boy
+    pos: noun
+    vi: cậu bé, con trai
+    en: a male child
+    collocations: [a little boy, boys and girls]
+    example: The boy is playing with his dog.
+status: draft

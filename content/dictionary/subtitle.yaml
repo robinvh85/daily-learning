@@ -1,0 +1,13 @@
+lemma: subtitle
+ipa_us: /ˈsʌbˌtaɪtl/
+cefr: B1
+oxford3000: false
+forms: [subtitles]
+senses:
+  - key: subtitle
+    pos: noun
+    vi: phụ đề
+    en: words at the bottom of a video that show what people say
+    collocations: [with subtitles, English subtitles]
+    example: I watch movies with English subtitles.
+status: draft

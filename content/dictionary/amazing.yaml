@@ -1,0 +1,12 @@
+lemma: amazing
+ipa_us: /əˈmeɪzɪŋ/
+cefr: A1
+oxford3000: true
+senses:
+  - key: amazing
+    pos: adjective
+    vi: tuyệt vời, đáng kinh ngạc
+    en: very good, in a surprising way
+    collocations: [an amazing trip, amazing food]
+    example: The view from the hill is amazing.
+status: draft

@@ -1,0 +1,13 @@
+lemma: drop
+ipa_us: /drɑːp/
+cefr: A2
+oxford3000: true
+forms: [drops, dropped, dropping]
+senses:
+  - key: let_fall
+    pos: verb
+    vi: làm rơi, đánh rơi
+    en: to let something fall by accident
+    collocations: [drop a glass, drop your phone]
+    example: I dropped my phone in the street.
+status: draft

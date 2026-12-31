@@ -1,0 +1,13 @@
+lemma: weigh
+ipa_us: /weɪ/
+cefr: B1
+oxford3000: true
+forms: [weighs, weighed, weighing]
+senses:
+  - key: weigh
+    pos: verb
+    vi: nặng, cân nặng
+    en: to have a particular weight
+    collocations: [weigh a kilo, weigh a lot]
+    example: My suitcase weighs twenty kilos.
+status: draft

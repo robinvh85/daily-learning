@@ -16,4 +16,10 @@ senses:
     en: to put something somewhere and not take it with you
     collocations: [leave something at home, leave your bag here]
     example: I left my umbrella at the office.
+  - key: quit
+    pos: verb
+    vi: nghỉ, bỏ (việc)
+    en: to stop working at a place
+    collocations: [leave your job, leave the company]
+    example: She left her job last month.
 status: reviewed

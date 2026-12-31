@@ -82,6 +82,7 @@ senses:
   for#2: reason # "Thanks for your help"
   second: unit
   call: phone
+  that: that
 
 ignore: [Kevin]
 

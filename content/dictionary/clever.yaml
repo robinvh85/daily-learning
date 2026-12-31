@@ -1,0 +1,13 @@
+lemma: clever
+ipa_us: /ˈklevər/
+cefr: A2
+oxford3000: true
+forms: [cleverer, cleverest]
+senses:
+  - key: clever
+    pos: adjective
+    vi: thông minh; (ý tưởng) hay, khéo
+    en: quick to understand things; well designed
+    collocations: [a clever idea, a clever child]
+    example: That’s a clever way to save space.
+status: draft

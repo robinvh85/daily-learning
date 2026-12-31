@@ -1,0 +1,12 @@
+lemma: front
+ipa_us: /frʌnt/
+cefr: A1
+oxford3000: true
+senses:
+  - key: front
+    pos: noun
+    vi: mặt trước, phía trước
+    en: the part of something that faces forward
+    collocations: [on the front, the front of the building]
+    example: There is a photo on the front of the book.
+status: draft

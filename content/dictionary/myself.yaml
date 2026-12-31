@@ -1,0 +1,12 @@
+lemma: myself
+ipa_us: /maɪˈself/
+cefr: A2
+oxford3000: true
+senses:
+  - key: myself
+    pos: pronoun
+    vi: chính tôi, bản thân tôi
+    en: used when the person who does the action is also “me”
+    collocations: [ask myself, by myself]
+    example: I bought myself a new bag.
+status: draft

@@ -1,0 +1,13 @@
+lemma: headache
+ipa_us: /ˈhedeɪk/
+cefr: A2
+oxford3000: false
+forms: [headaches]
+senses:
+  - key: headache
+    pos: noun
+    vi: cơn đau đầu
+    en: a pain in your head
+    collocations: [have a headache, a bad headache]
+    example: I have a headache, so I’m going to bed.
+status: draft

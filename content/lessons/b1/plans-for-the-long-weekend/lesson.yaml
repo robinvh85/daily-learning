@@ -1,0 +1,173 @@
+# Listening lesson (day 27). Original dialogue, en-US voices A/B.
+# A = Lucy. B = Omar, a coworker.
+kind: listening
+level: B1
+topic: travel
+title: Plans for the Long Weekend
+order: 27
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: Omar, what are you doing for the long weekend?
+    text_vi: Omar, cuối tuần dài này anh làm gì?
+  - id: l2
+    speaker: B
+    text_en: I’m not sure yet. I might go to the beach with my brother.
+    text_vi: Tôi chưa chắc. Có thể tôi sẽ đi biển với em trai.
+  - id: l3
+    speaker: A
+    text_en: Nice! Which beach?
+    text_vi: Hay đó! Biển nào?
+  - id: l4
+    speaker: B
+    text_en: We may go to Phan Thiet. It depends on the hotels.
+    text_vi: Có thể bọn tôi đi Phan Thiết. Còn tùy khách sạn.
+  - id: l5
+    speaker: A
+    text_en: You should book now. They might be full already.
+    text_vi: Anh nên đặt ngay đi. Có thể họ hết phòng rồi đấy.
+  - id: l6
+    speaker: B
+    text_en: I know. But my brother may have to work on Saturday.
+    text_vi: Tôi biết. Nhưng có thể em trai tôi phải đi làm thứ Bảy.
+  - id: l7
+    speaker: A
+    text_en: Oh, that’s a pity.
+    text_vi: Ồ, tiếc nhỉ.
+  - id: l8
+    speaker: B
+    text_en: If he can’t come, I might just stay home and paint my room. How about you?
+    text_vi: Nếu nó không đi được, có thể tôi ở nhà sơn lại phòng thôi. Còn cô?
+  - id: l9
+    speaker: A
+    text_en: I’m going to visit my grandmother. I’ve already bought my ticket.
+    text_vi: Tôi sẽ đi thăm bà. Tôi mua vé rồi.
+  - id: l10
+    speaker: B
+    text_en: Lucky you. What’s the weather like there?
+    text_vi: Thích thế. Thời tiết ở đó thế nào?
+  - id: l11
+    speaker: A
+    text_en: It might be cold, so I’m taking a warm coat.
+    text_vi: Có thể sẽ lạnh, nên tôi mang áo khoác ấm.
+  - id: l12
+    speaker: B
+    text_en: Be careful with the traffic on Friday. There may be long lines at the station.
+    text_vi: Thứ Sáu cô cẩn thận kẹt xe nhé. Ở nhà ga có thể phải xếp hàng dài.
+  - id: l13
+    speaker: A
+    text_en: Good point. I might leave work a little early.
+    text_vi: Anh nói đúng. Có thể tôi sẽ về sớm một chút.
+  - id: l14
+    speaker: B
+    text_en: Ask the boss today. She may not be here tomorrow.
+    text_vi: Hỏi sếp hôm nay đi. Mai có thể sếp không có ở đây.
+  - id: l15
+    speaker: A
+    text_en: Good idea. I’ll ask her right now.
+    text_vi: Ý hay. Tôi đi hỏi ngay.
+
+focus_words: [depend on, pity, paint, coat, boss, line, careful, already]
+
+senses:
+  be: linking
+  'be#1': auxiliary # "what are you doing"
+  'be#5': location # "may be long lines"
+  'be#6': location # "not be here tomorrow."
+  do: action
+  for: purpose
+  go: go
+  'go#3': future # "I’m going to visit"
+  to: direction
+  'to#3': infinitive # "going to visit my"
+  which: which
+  may: possibility
+  book: reserve
+  work: work
+  'work#2': workplace # "leave work a little"
+  on: day
+  stay: remain
+  visit: verb
+  like: similar
+  so: so
+  take: hold
+  at: place
+  leave: leave
+  'a little': slightly
+  her: object
+
+ignore: [Phan Thiet, Omar]
+
+dictation:
+  - segment: l5
+    before: You should book now. They might be
+    answer: full
+    after: already.
+  - segment: l11
+    before: It might be cold, so I’m taking a warm
+    answer: coat
+    after: .
+  - segment: l13
+    before: Good point. I might leave work a little
+    answer: early
+    after: .
+
+questions:
+  - prompt: Why hasn’t Omar booked a hotel yet?
+    options:
+      - He has no money
+      - His brother may have to work
+      - He doesn’t like the beach
+    correct: 1
+    feedback_ok: 'Đúng: “My brother may have to work on Saturday.”'
+    feedback_wrong: Chưa đúng. Nghe lại câu Omar trả lời sau khi Lucy khuyên đặt phòng ngay.
+    evidence: l6
+  - prompt: Which plan is certain?
+    options:
+      - Omar’s trip to the beach
+      - Omar’s plan to paint his room
+      - Lucy’s visit to her grandmother
+    correct: 2
+    feedback_ok: 'Đúng: Lucy đã mua vé rồi. Kế hoạch của Omar đều dùng might / may.'
+    feedback_wrong: Chưa đúng. Nghe lại xem ai nói “I’m going to…” và đã mua vé.
+    evidence: l9
+  - prompt: Why should Lucy talk to the boss today?
+    options:
+      - The boss may not be there tomorrow
+      - The boss is going to the station
+      - Lucy wants a new job
+    correct: 0
+    feedback_ok: 'Đúng: “She may not be here tomorrow.”'
+    feedback_wrong: Chưa đúng. Nghe lại lời khuyên cuối của Omar.
+    evidence: l14
+
+grammar:
+  - point: may-might-possibility
+    segment: l2
+    match: might go
+    note: "Chưa chắc: I'm not sure yet → might."
+  - point: may-might-possibility
+    segment: l4
+    match: may go
+    note: may và might ở đây nghĩa gần như nhau.
+  - point: may-might-possibility
+    segment: l5
+    match: might be
+    note: 'Đoán về hiện tại: có thể đã hết phòng.'
+  - point: may-might-possibility
+    segment: l6
+    match: may have to
+    note: 'may + have to: có thể phải.'
+  - point: may-might-possibility
+    segment: l11
+    match: might be
+    note: Dự đoán không chắc về thời tiết.
+  - point: may-might-possibility
+    segment: l12
+    match: There may be
+    note: There may be = có thể sẽ có.
+  - point: may-might-possibility
+    segment: l14
+    match: may not be
+    note: 'Phủ định: có thể không.'

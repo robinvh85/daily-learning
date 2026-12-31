@@ -1,0 +1,160 @@
+# Listening lesson (day 19). Original dialogue, en-US voices A/B.
+# A = Hana. B = David, a friend.
+kind: listening
+level: A2+
+topic: family
+title: When We Were Kids
+order: 19
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: Look at this photo, David. That’s me when I was six.
+    text_vi: Nhìn tấm ảnh này đi David. Tớ lúc sáu tuổi đó.
+  - id: l2
+    speaker: B
+    text_en: You’re on a horse! Could you really ride it?
+    text_vi: Cậu ngồi trên ngựa kìa! Hồi đó cậu cưỡi được thật à?
+  - id: l3
+    speaker: A
+    text_en: Yes, I could. My grandparents had a farm.
+    text_vi: Được chứ. Ông bà tớ có một nông trại.
+  - id: l4
+    speaker: B
+    text_en: Wow. I couldn’t even ride a bike when I was six.
+    text_vi: Chà. Lúc sáu tuổi tớ còn chưa biết đi xe đạp.
+  - id: l5
+    speaker: A
+    text_en: Really? What could you do?
+    text_vi: Thật hả? Vậy cậu biết làm gì?
+  - id: l6
+    speaker: B
+    text_en: I could draw. I drew animals on every wall in our house.
+    text_vi: Tớ biết vẽ. Tớ vẽ thú vật lên khắp các bức tường trong nhà.
+  - id: l7
+    speaker: A
+    text_en: I’m sure your parents loved that!
+    text_vi: Chắc bố mẹ cậu thích lắm nhỉ!
+  - id: l8
+    speaker: B
+    text_en: Not at all. They had to paint the walls twice.
+    text_vi: Không hề. Bố mẹ tớ phải sơn lại tường hai lần.
+  - id: l9
+    speaker: A
+    text_en: Could you speak English at that age?
+    text_vi: Tuổi đó cậu nói được tiếng Anh chưa?
+  - id: l10
+    speaker: B
+    text_en: No, I couldn’t. We only spoke French at home.
+    text_vi: Chưa. Ở nhà tớ chỉ nói tiếng Pháp.
+  - id: l11
+    speaker: A
+    text_en: So when did you learn?
+    text_vi: Vậy cậu học lúc nào?
+  - id: l12
+    speaker: B
+    text_en: At ten. We moved to the US, and I couldn’t understand my teacher at all.
+    text_vi: Lúc mười tuổi. Nhà tớ chuyển sang Mỹ, và tớ hoàn toàn không hiểu cô giáo nói gì.
+  - id: l13
+    speaker: A
+    text_en: That sounds hard.
+    text_vi: Nghe khó khăn thật.
+  - id: l14
+    speaker: B
+    text_en: It was. But after one year, I could tell jokes in English.
+    text_vi: Khó lắm. Nhưng sau một năm, tớ đã biết kể chuyện cười bằng tiếng Anh.
+  - id: l15
+    speaker: A
+    text_en: And now you never stop talking!
+    text_vi: Còn giờ thì cậu nói không ngừng!
+
+focus_words: [horse, farm, draw, wall, paint, age, joke, animal]
+
+senses:
+  be: linking
+  on: place
+  could: ability
+  have: own
+  do: action
+  'do#2': auxiliary # "when did you learn?"
+  in: in
+  that: that
+  speak: speak
+  at: time
+  french: language
+  so: so
+  to: direction
+  sound: seem
+  one: number
+  stop: quit
+
+ignore: [David, US]
+
+dictation:
+  - segment: l6
+    before: I could
+    answer: draw
+    after: . I drew animals on every wall in our house.
+  - segment: l8
+    before: Not at all. They had to
+    answer: paint
+    after: the walls twice.
+  - segment: l14
+    before: It was. But after one year, I could tell
+    answer: jokes
+    after: in English.
+
+questions:
+  - prompt: What could Hana do when she was six?
+    options:
+      - Ride a horse
+      - Ride a bike
+      - Draw animals
+    correct: 0
+    feedback_ok: 'Đúng: ông bà Hana có nông trại và Hana biết cưỡi ngựa.'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn đầu, lúc hai người xem ảnh.
+    evidence: l3
+  - prompt: Why did David’s parents paint the walls?
+    options:
+      - They moved to a new house
+      - He drew animals on them
+      - They didn’t like the color
+    correct: 1
+    feedback_ok: 'Đúng: “I drew animals on every wall in our house.”'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn David nói về việc vẽ.
+    evidence: l6
+  - prompt: When did David learn English?
+    options:
+      - When he was six
+      - After he moved to the US
+      - At home with his parents
+    correct: 1
+    feedback_ok: 'Đúng: lúc mười tuổi, sau khi gia đình chuyển sang Mỹ.'
+    feedback_wrong: Chưa đúng. Ở nhà David chỉ nói tiếng Pháp. Nghe lại câu trả lời cho “So when did you learn?”.
+    evidence: l12
+
+grammar:
+  - point: could-past-ability
+    segment: l2
+    match: Could you … ride
+    note: 'Câu hỏi về khả năng trong quá khứ: Could + chủ ngữ + V.'
+  - point: could-past-ability
+    segment: l4
+    match: couldn't … ride
+    note: Lúc sáu tuổi chưa biết đi xe đạp.
+  - point: could-past-ability
+    segment: l6
+    match: could draw
+    note: Khả năng chung hồi nhỏ → could.
+  - point: could-past-ability
+    segment: l9
+    match: Could you speak
+    note: Hỏi về khả năng ở tuổi đó.
+  - point: could-past-ability
+    segment: l12
+    match: couldn't understand
+    note: Không hiểu được cô giáo.
+  - point: could-past-ability
+    segment: l14
+    match: could tell
+    note: Sau một năm thì làm được.

@@ -1,0 +1,13 @@
+lemma: vacation
+ipa_us: /veɪˈkeɪʃn/
+cefr: A1
+oxford3000: true
+forms: [vacations]
+senses:
+  - key: vacation
+    pos: noun
+    vi: kỳ nghỉ
+    en: a time when you do not work or go to school, often for travel
+    collocations: [on vacation, a summer vacation]
+    example: We are going on vacation in July.
+status: draft

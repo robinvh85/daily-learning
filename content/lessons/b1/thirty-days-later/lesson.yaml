@@ -1,0 +1,202 @@
+# Reading lesson (day 30). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: B1
+topic: education
+title: Thirty Days Later
+order: 30
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: Thirty days ago, I was sitting on my bed with my phone, and I was feeling bored.
+    text_vi: Ba mươi ngày trước, tôi đang ngồi trên giường cầm điện thoại và thấy chán.
+  - id: p1s2
+    paragraph: 1
+    text_en: I used to study English for one week and then give up.
+    text_vi: Trước đây tôi hay học tiếng Anh được một tuần rồi bỏ.
+  - id: p1s3
+    paragraph: 1
+    text_en: 'That night, I made a small promise: fifteen minutes a day, for thirty days.'
+    text_vi: 'Tối hôm đó, tôi tự hứa một điều nhỏ: mỗi ngày mười lăm phút, trong ba mươi ngày.'
+  - id: p2s1
+    paragraph: 2
+    text_en: I have kept my promise.
+    text_vi: Tôi đã giữ lời hứa.
+  - id: p2s2
+    paragraph: 2
+    text_en: I haven’t missed a day since then, and I have learned more than three hundred new words.
+    text_vi: Từ đó đến giờ tôi chưa bỏ ngày nào, và đã học được hơn ba trăm từ mới.
+  - id: p2s3
+    paragraph: 2
+    text_en: I have read stories that made me laugh, and I have listened to people who speak very fast.
+    text_vi: Tôi đã đọc những câu chuyện làm tôi cười, và đã nghe những người nói rất nhanh.
+  - id: p3s1
+    paragraph: 3
+    text_en: Some days were hard.
+    text_vi: Có những ngày rất khó.
+  - id: p3s2
+    paragraph: 3
+    text_en: In the second week, I was too tired to study after work, so I studied in the morning.
+    text_vi: Tuần thứ hai, tôi mệt quá không học nổi sau giờ làm, nên chuyển sang học buổi sáng.
+  - id: p3s3
+    paragraph: 3
+    text_en: A friend told me that I shouldn’t worry about mistakes.
+    text_vi: Một người bạn nói tôi không nên lo về lỗi sai.
+  - id: p3s4
+    paragraph: 3
+    text_en: She said that mistakes were part of learning.
+    text_vi: Bạn ấy nói lỗi sai là một phần của việc học.
+  - id: p4s1
+    paragraph: 4
+    text_en: What has changed?
+    text_vi: Điều gì đã thay đổi?
+  - id: p4s2
+    paragraph: 4
+    text_en: A month ago, I couldn’t understand a short video without subtitles.
+    text_vi: Một tháng trước, tôi không hiểu nổi một video ngắn nếu không có phụ đề.
+  - id: p4s3
+    paragraph: 4
+    text_en: Yesterday, I watched one, and I understood most of it.
+    text_vi: Hôm qua, tôi xem một video, và hiểu được phần lớn.
+  - id: p5s1
+    paragraph: 5
+    text_en: My English isn’t perfect, and it may never be.
+    text_vi: Tiếng Anh của tôi không hoàn hảo, và có thể sẽ không bao giờ hoàn hảo.
+  - id: p5s2
+    paragraph: 5
+    text_en: But if I study for fifteen minutes every day, I will be better next month.
+    text_vi: Nhưng nếu mỗi ngày học mười lăm phút, tháng sau tôi sẽ giỏi hơn.
+  - id: p5s3
+    paragraph: 5
+    text_en: 'If I had a time machine, I would go back and tell myself: “Start small, and don’t stop.”'
+    text_vi: 'Nếu có cỗ máy thời gian, tôi sẽ quay về và tự nhủ: “Hãy bắt đầu từ việc nhỏ, và đừng dừng lại.”'
+
+focus_words: [promise, give up, miss, laugh, mistake, subtitle, perfect, machine, myself]
+
+senses:
+  be: linking
+  'be#1': auxiliary # "I was sitting on"
+  'be#2': auxiliary # "I was feeling bored."
+  on: place
+  for: duration
+  one: number
+  'one#2': pronoun # "watched one , and"
+  then: then
+  'then#2': at_that_time # "since then , and"
+  that: conjunction
+  'that#1': that # "That night, I"
+  'that#2': relative # "stories that made me"
+  make: create
+  'make#2': cause # "that made me laugh,"
+  have: auxiliary
+  'have#6': own # "I had a time"
+  keep: continue
+  miss: miss
+  who: relative
+  speak: speak
+  fast: quickly
+  in: time
+  second: second
+  too: too
+  to: infinitive
+  work: workplace
+  so: so
+  about: topic
+  change: verb
+  watch: look
+  may: possibility
+  next: following
+  time: time
+  stop: quit
+
+ignore: []
+
+questions:
+  - prompt: What did the writer use to do?
+    options:
+      - Study every morning
+      - Give up after one week
+      - Watch videos in English
+    correct: 1
+    feedback_ok: 'Đúng: “I used to study English for one week and then give up.”'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 1.
+    evidence: p1s2
+  - prompt: How many days has the writer missed?
+    options:
+      - None
+      - One
+      - Seven
+    correct: 0
+    feedback_ok: 'Đúng: “I haven’t missed a day since then.”'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 2.
+    evidence: p2s2
+  - prompt: What did the writer do in the second week?
+    options:
+      - Stopped studying
+      - Studied for a shorter time
+      - Changed the study time to the morning
+    correct: 2
+    feedback_ok: 'Đúng: sau giờ làm mệt quá nên chuyển sang học buổi sáng.'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 3.
+    evidence: p3s2
+  - prompt: What can the writer do now?
+    options:
+      - Speak perfect English
+      - Understand most of a short video without subtitles
+      - Write stories in English
+    correct: 1
+    feedback_ok: 'Đúng: hôm qua người viết đã xem và hiểu được phần lớn.'
+    feedback_wrong: Chưa đúng. Đọc hai câu cuối của đoạn 4.
+    evidence: p4s3
+  - prompt: What is the main idea of the text?
+    options:
+      - Learning is always easy
+      - You need a lot of time to learn
+      - A small habit every day makes a difference
+    correct: 2
+    feedback_ok: 'Đúng: mỗi ngày mười lăm phút đã tạo ra thay đổi.'
+    feedback_wrong: Chưa đúng. Đọc lại câu cuối của bài.
+    evidence: p5s3
+
+grammar:
+  - point: review-days-16-29
+    segment: p1s1
+    match: was sitting … was feeling
+    note: Quá khứ tiếp diễn (ngày 18).
+  - point: review-days-16-29
+    segment: p1s2
+    match: used to study
+    note: 'used to: thói quen cũ (ngày 23).'
+  - point: review-days-16-29
+    segment: p2s2
+    match: haven't missed … since
+    note: Hiện tại hoàn thành với since (ngày 21).
+  - point: review-days-16-29
+    segment: p2s3
+    match: that made … who speak
+    note: 'Mệnh đề quan hệ: that (vật), who (người) (ngày 24).'
+  - point: review-days-16-29
+    segment: p3s2
+    match: too tired to study
+    note: too + tính từ + to V (ngày 25).
+  - point: review-days-16-29
+    segment: p3s3
+    match: told me that I shouldn't
+    note: Tường thuật với told (ngày 29), shouldn't (ngày 16).
+  - point: review-days-16-29
+    segment: p4s2
+    match: couldn't understand
+    note: "could / couldn't: khả năng trong quá khứ (ngày 19)."
+  - point: review-days-16-29
+    segment: p5s1
+    match: may never be
+    note: 'may: có thể (ngày 27).'
+  - point: review-days-16-29
+    segment: p5s2
+    match: if I study … will be
+    note: Câu điều kiện loại 1 (ngày 17).
+  - point: review-days-16-29
+    segment: p5s3
+    match: If I had … would go
+    note: Câu điều kiện loại 2 (ngày 28).

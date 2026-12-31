@@ -1,0 +1,171 @@
+# Reading lesson (day 26). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: B1
+topic: food
+title: From Tree to Cup
+order: 26
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: Every morning, millions of cups of coffee are served in Vietnam.
+    text_vi: Mỗi buổi sáng, hàng triệu ly cà phê được phục vụ ở Việt Nam.
+  - id: p1s2
+    paragraph: 1
+    text_en: But how does a small red fruit become your morning drink?
+    text_vi: Nhưng làm sao một loại quả đỏ nhỏ xíu lại trở thành thức uống buổi sáng của bạn?
+  - id: p2s1
+    paragraph: 2
+    text_en: Coffee was brought to Vietnam by the French in the nineteenth century.
+    text_vi: Cà phê được người Pháp mang đến Việt Nam vào thế kỷ mười chín.
+  - id: p2s2
+    paragraph: 2
+    text_en: Today, most of it is grown in the Central Highlands, where the weather is cool and the soil is rich.
+    text_vi: Ngày nay, phần lớn cà phê được trồng ở Tây Nguyên, nơi thời tiết mát mẻ và đất màu mỡ.
+  - id: p3s1
+    paragraph: 3
+    text_en: At the end of the year, the red fruit is picked, often by hand.
+    text_vi: Vào cuối năm, quả chín đỏ được hái, thường là hái tay.
+  - id: p3s2
+    paragraph: 3
+    text_en: On many farms, it is dried in the sun for two or three weeks.
+    text_vi: Ở nhiều nông trại, quả được phơi nắng hai đến ba tuần.
+  - id: p3s3
+    paragraph: 3
+    text_en: Then the green beans inside are taken out and put in large bags.
+    text_vi: Sau đó, hạt xanh bên trong được tách ra và cho vào bao lớn.
+  - id: p4s1
+    paragraph: 4
+    text_en: The beans are not brown until they are roasted.
+    text_vi: Hạt cà phê chưa có màu nâu cho đến khi được rang.
+  - id: p4s2
+    paragraph: 4
+    text_en: This step is very important, because the smell and the taste are created by the heat.
+    text_vi: Bước này rất quan trọng, vì mùi và vị được tạo ra nhờ sức nóng.
+  - id: p4s3
+    paragraph: 4
+    text_en: After that, the coffee is ground and sent to shops.
+    text_vi: Sau đó, cà phê được xay và gửi đến các cửa hàng.
+  - id: p5s1
+    paragraph: 5
+    text_en: In a traditional café, hot water is poured slowly through a small metal filter.
+    text_vi: Trong một quán cà phê truyền thống, nước nóng được rót từ từ qua một chiếc phin kim loại nhỏ.
+  - id: p5s2
+    paragraph: 5
+    text_en: It takes about five minutes, so you can’t hurry.
+    text_vi: Mất khoảng năm phút, nên bạn không vội được.
+  - id: p5s3
+    paragraph: 5
+    text_en: Next time you drink coffee, remember how many hands have helped to make it.
+    text_vi: Lần tới khi uống cà phê, hãy nhớ đã có bao nhiêu bàn tay góp phần làm ra nó.
+
+focus_words: [serve, soil, bean, roast, smell, create, traditional, pour, metal]
+
+senses:
+  be: auxiliary
+  'be#4': linking # "weather is cool and"
+  'be#5': linking # "soil is rich."
+  'be#9': linking # "beans are not brown"
+  'be#11': linking # "step is very important,"
+  in: in
+  'in#2': time # "French in the nineteenth"
+  do: auxiliary
+  drink: noun
+  'drink#2': drink # "you drink coffee, remember"
+  to: direction
+  'to#3': infinitive # "helped to make it."
+  by: agent
+  'by#2': means # "often by hand."
+  french: people
+  where: relative
+  rich: soil
+  on: place
+  dry: dried
+  for: duration
+  then: then
+  taste: flavor
+  take: time
+  about: approximately
+  so: so
+  have: auxiliary
+  make: create
+
+ignore: [Vietnam, Central Highlands]
+
+questions:
+  - prompt: Who brought coffee to Vietnam?
+    options:
+      - Farmers from the Central Highlands
+      - The French
+      - Café owners
+    correct: 1
+    feedback_ok: 'Đúng: “Coffee was brought to Vietnam by the French.”'
+    feedback_wrong: Chưa đúng. Đọc câu đầu của đoạn 2.
+    evidence: p2s1
+  - prompt: Why is a lot of coffee grown in the Central Highlands?
+    options:
+      - The weather is cool and the soil is rich
+      - The farms are near big cities
+      - It never rains there
+    correct: 0
+    feedback_ok: 'Đúng: thời tiết mát và đất màu mỡ.'
+    feedback_wrong: Chưa đúng. Đọc câu cuối của đoạn 2.
+    evidence: p2s2
+  - prompt: What happens to the fruit on many farms after it is picked?
+    options:
+      - It is roasted
+      - It is sent to cafés
+      - It is dried in the sun
+    correct: 2
+    feedback_ok: 'Đúng: phơi nắng hai đến ba tuần.'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 3.
+    evidence: p3s2
+  - prompt: When do the beans become brown?
+    options:
+      - When they are picked
+      - When they are roasted
+      - When they are ground
+    correct: 1
+    feedback_ok: 'Đúng: “The beans are not brown until they are roasted.”'
+    feedback_wrong: Chưa đúng. Đọc câu đầu của đoạn 4.
+    evidence: p4s1
+  - prompt: Why can’t you hurry in a traditional café?
+    options:
+      - There are too many customers
+      - The coffee is too hot
+      - The water goes through the filter slowly
+    correct: 2
+    feedback_ok: 'Đúng: nước được rót từ từ qua phin, mất khoảng năm phút.'
+    feedback_wrong: Chưa đúng. Đọc hai câu đầu của đoạn 5.
+    evidence: p5s1
+
+grammar:
+  - point: passive-present-past
+    segment: p1s1
+    match: are served
+    note: 'Bị động hiện tại: am / is / are + V3.'
+  - point: passive-present-past
+    segment: p2s1
+    match: was brought … by
+    note: 'Bị động quá khứ: was / were + V3; by + người làm.'
+  - point: passive-present-past
+    segment: p2s2
+    match: is grown
+    note: grow → grown. Không cần nói ai trồng.
+  - point: passive-present-past
+    segment: p3s1
+    match: is picked
+    note: Quan trọng là việc gì xảy ra với quả cà phê, không phải ai hái.
+  - point: passive-present-past
+    segment: p3s3
+    match: are taken out
+    note: Chủ ngữ số nhiều (beans) → are + V3.
+  - point: passive-present-past
+    segment: p4s1
+    match: are roasted
+    note: they = the beans.
+  - point: passive-present-past
+    segment: p5s1
+    match: is poured
+    note: hot water không đếm được → is.

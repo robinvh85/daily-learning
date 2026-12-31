@@ -1,0 +1,103 @@
+slug: past-continuous
+title: 'Quá khứ tiếp diễn: was / were + V-ing'
+title_en: Past continuous
+level: A2+
+group: tenses
+summary: Dùng cho việc đang diễn ra tại một thời điểm trong quá khứ, thường là khi có một việc khác xen vào.
+discover:
+  question: Trong "I was turning left when a dog ran into the street", việc nào đang diễn ra và việc
+    nào xen vào? Mỗi việc dùng dạng động từ nào?
+  answer: '"was turning" là việc đang diễn ra (was / were + V-ing). "ran" là việc xen vào, ngắn và
+    xong ngay (quá khứ đơn).'
+form:
+  - label: Khẳng định
+    pattern: I / he / she / it + was + V-ing · you / we / they + were + V-ing
+    example: I was cooking dinner at eight o'clock.
+  - label: Phủ định
+    pattern: S + wasn't / weren't + V-ing
+    example: They weren't sleeping.
+  - label: Nghi vấn
+    pattern: Was / Were + S + V-ing?
+    example: Were you riding fast?
+  - label: Việc xen vào với when
+    pattern: S + was / were + V-ing + when + S + quá khứ đơn
+    example: I was working when you called.
+  - label: Việc đang diễn ra với while
+    pattern: While + S + was / were + V-ing, S + quá khứ đơn
+    example: While I was waiting, my boss called me.
+usage:
+  - Việc đang diễn ra tại một thời điểm trong quá khứ - at eight o'clock, when the lights went out.
+  - Tả khung cảnh lúc bắt đầu câu chuyện - It was raining. Some children were playing.
+  - Việc dài dùng quá khứ tiếp diễn, việc ngắn xen vào dùng quá khứ đơn.
+  - Các động từ chỉ trạng thái (know, want, like, need) thường không dùng tiếp diễn - I knew him,
+    không phải I was knowing him.
+signals:
+  - while
+  - when
+  - at eight o'clock last night
+  - at that time
+spelling:
+  - 'Động từ tận cùng -e: bỏ e rồi thêm -ing (ride → riding)'
+  - 'Một nguyên âm + một phụ âm: gấp đôi phụ âm cuối (sit → sitting, run → running)'
+common_mistakes:
+  - wrong: I walking home when it started to rain.
+    right: I was walking home when it started to rain.
+    why: Phải có was / were trước V-ing.
+  - wrong: They was playing outside.
+    right: They were playing outside.
+    why: they / we / you → were.
+  - wrong: While I was cooking, the phone was ringing once.
+    right: While I was cooking, the phone rang once.
+    why: Việc ngắn, xảy ra một lần → quá khứ đơn.
+exercises:
+  - type: choice
+    prompt: At nine last night, I ___ a movie.
+    options:
+      - watch
+      - was watching
+      - am watching
+    correct: 1
+    explain: Một thời điểm trong quá khứ (at nine last night) → was + V-ing.
+  - type: choice
+    prompt: We were having dinner when the lights ___ out.
+    options:
+      - went
+      - were going
+      - go
+    correct: 0
+    explain: 'Việc ngắn xen vào → quá khứ đơn: went.'
+  - type: gap
+    prompt: The children ___ (play) in the garden when I got home.
+    answer: were playing
+    explain: children số nhiều → were + playing.
+  - type: gap
+    prompt: What ___ you doing when I called?
+    answer: were
+    explain: 'you → were: What were you doing...?'
+  - type: gap
+    prompt: While she ___ (wait) for the bus, she read a book.
+    answer: was waiting
+    explain: While + was / were + V-ing.
+  - type: order
+    words:
+      - o'clock
+      - doing
+      - were
+      - what
+      - eight
+      - at
+      - you
+    answer: What were you doing at eight o'clock?
+    explain: 'Câu hỏi: từ để hỏi + were + chủ ngữ + V-ing.'
+  - type: find_error
+    sentence: My sister were cooking dinner at seven.
+    wrong: were
+    right: was
+    explain: My sister (she) → was.
+  - type: find_error
+    sentence: He was fall off his bike while he was riding to work.
+    wrong: was fall
+    right: fell
+    explain: 'Ngã là việc ngắn xen vào → quá khứ đơn: fell.'
+detect: \b(was|were|wasn['’]t|weren['’]t)\b.*\b\w+ing\b
+status: draft

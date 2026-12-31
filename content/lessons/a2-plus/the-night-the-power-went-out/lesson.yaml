@@ -1,0 +1,159 @@
+# Reading lesson (day 18). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: A2+
+topic: home
+title: The Night the Power Went Out
+order: 18
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: It was about eight o’clock on a hot Thursday night.
+    text_vi: Lúc đó khoảng tám giờ, một tối thứ Năm nóng nực.
+  - id: p1s2
+    paragraph: 1
+    text_en: I was working on a report, and my sister was cooking dinner.
+    text_vi: Tôi đang làm báo cáo, còn em gái tôi đang nấu bữa tối.
+  - id: p1s3
+    paragraph: 1
+    text_en: Suddenly, everything became dark.
+    text_vi: Bỗng nhiên, mọi thứ tối om.
+  - id: p2s1
+    paragraph: 2
+    text_en: “What happened?” my sister shouted from the kitchen.
+    text_vi: “Có chuyện gì vậy?” em gái tôi hét lên từ trong bếp.
+  - id: p2s2
+    paragraph: 2
+    text_en: I looked out of the window, and there were no lights on our street.
+    text_vi: Tôi nhìn ra cửa sổ, và cả con đường không có ánh đèn nào.
+  - id: p2s3
+    paragraph: 2
+    text_en: While I was looking for a flashlight, I hit my foot on a chair.
+    text_vi: Trong lúc tìm đèn pin, tôi va chân vào cái ghế.
+  - id: p2s4
+    paragraph: 2
+    text_en: It hurt a lot, but my sister couldn’t stop laughing.
+    text_vi: Đau lắm, vậy mà em gái tôi cười không ngừng được.
+  - id: p3s1
+    paragraph: 3
+    text_en: It was too hot to stay inside, so we went downstairs.
+    text_vi: Trong nhà nóng quá không ở được, nên chúng tôi xuống dưới nhà.
+  - id: p3s2
+    paragraph: 3
+    text_en: Many neighbors were already sitting in front of the building.
+    text_vi: Nhiều hàng xóm đã ngồi sẵn trước tòa nhà.
+  - id: p3s3
+    paragraph: 3
+    text_en: Some children were playing, and an old man was telling them stories.
+    text_vi: Mấy đứa trẻ đang chơi, và một ông cụ đang kể chuyện cho chúng nghe.
+  - id: p3s4
+    paragraph: 3
+    text_en: While we were talking, a woman from the third floor brought everyone some cold watermelon.
+    text_vi: Trong lúc chúng tôi nói chuyện, một chị ở tầng ba mang dưa hấu mát ra mời mọi người.
+  - id: p4s1
+    paragraph: 4
+    text_en: When the lights came back at ten, nobody was looking at a phone.
+    text_vi: Lúc mười giờ có điện lại, không ai đang nhìn vào điện thoại cả.
+  - id: p4s2
+    paragraph: 4
+    text_en: I didn’t finish my report that night, but I learned the names of six neighbors.
+    text_vi: Tối đó tôi không làm xong báo cáo, nhưng tôi biết được tên của sáu người hàng xóm.
+
+focus_words: [report, suddenly, shout, flashlight, downstairs, neighbor, watermelon, hit]
+
+senses:
+  be: auxiliary
+  'be#1': linking # "It was about eight"
+  'be#5': linking # "It was too hot"
+  about: approximately
+  on: place
+  'on#1': day # "o’clock on a hot"
+  'on#2': task # "working on a report,"
+  work: work
+  dark: no_light
+  'out of': from_inside
+  stop: quit
+  too: too
+  to: infinitive
+  stay: remain
+  so: so
+  go: go
+  floor: level
+  at: time
+  that: that
+
+ignore: []
+
+questions:
+  - prompt: What was the writer doing when the power went out?
+    options:
+      - Cooking dinner
+      - Working on a report
+      - Watching TV
+    correct: 1
+    feedback_ok: 'Đúng: “I was working on a report.” Người nấu ăn là em gái.'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 1.
+    evidence: p1s2
+  - prompt: How did the writer know that the whole street had no power?
+    options:
+      - A neighbor called
+      - The writer looked out of the window
+      - The writer’s sister said so
+    correct: 1
+    feedback_ok: 'Đúng: nhìn ra cửa sổ thì cả con đường không có đèn.'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 2.
+    evidence: p2s2
+  - prompt: Why did the writer’s sister laugh?
+    options:
+      - She heard a funny story
+      - She was happy about the dark
+      - The writer hit a chair in the dark
+    correct: 2
+    feedback_ok: 'Đúng: người viết va chân vào ghế khi tìm đèn pin.'
+    feedback_wrong: Chưa đúng. Đọc câu thứ ba và thứ tư của đoạn 2.
+    evidence: p2s3
+  - prompt: Why did they go downstairs?
+    options:
+      - It was too hot inside
+      - They wanted to eat out
+      - They were afraid
+    correct: 0
+    feedback_ok: 'Đúng: “It was too hot to stay inside, so we went downstairs.”'
+    feedback_wrong: Chưa đúng. Đọc câu đầu của đoạn 3.
+    evidence: p3s1
+  - prompt: What good thing happened that night?
+    options:
+      - The writer finished the report
+      - The writer bought a new flashlight
+      - The writer got to know some neighbors
+    correct: 2
+    feedback_ok: 'Đúng: “I learned the names of six neighbors.”'
+    feedback_wrong: Chưa đúng. Đọc câu cuối của bài.
+    evidence: p4s2
+
+grammar:
+  - point: past-continuous
+    segment: p1s2
+    match: was working … was cooking
+    note: Hai việc đang diễn ra cùng lúc trong quá khứ.
+  - point: past-continuous
+    segment: p2s3
+    match: While I was looking … hit
+    note: Việc đang diễn ra (was looking) thì việc khác xen vào (hit).
+  - point: past-continuous
+    segment: p3s2
+    match: were … sitting
+    note: Chủ ngữ số nhiều (neighbors) dùng were + V-ing.
+  - point: past-continuous
+    segment: p3s3
+    match: were playing … was telling
+    note: children dùng were, an old man dùng was.
+  - point: past-continuous
+    segment: p3s4
+    match: While we were talking … brought
+    note: 'Việc dài: quá khứ tiếp diễn; việc xen vào: quá khứ đơn.'
+  - point: past-continuous
+    segment: p4s1
+    match: was looking
+    note: Việc đang diễn ra (hoặc không) vào đúng lúc có điện lại.

@@ -1,0 +1,13 @@
+lemma: create
+ipa_us: /kriˈeɪt/
+cefr: A1
+oxford3000: true
+forms: [creates, created, creating]
+senses:
+  - key: create
+    pos: verb
+    vi: tạo ra
+    en: to make something new
+    collocations: [create a plan, create an account]
+    example: You need to create a new password.
+status: draft

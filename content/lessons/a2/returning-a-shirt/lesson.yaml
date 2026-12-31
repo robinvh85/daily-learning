@@ -84,6 +84,7 @@ senses:
   get: obtain
   take: time
   then: in_that_case # "Can I get a refund, then?"
+  that: that
 
 ignore: []
 

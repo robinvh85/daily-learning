@@ -1,0 +1,13 @@
+lemma: serve
+ipa_us: /sɝːv/
+cefr: A2
+oxford3000: true
+forms: [serves, served, serving]
+senses:
+  - key: food
+    pos: verb
+    vi: phục vụ, dọn (đồ ăn, thức uống)
+    en: to give food or drinks to someone
+    collocations: [serve breakfast, serve customers]
+    example: The hotel serves breakfast until ten.
+status: draft

@@ -1,0 +1,13 @@
+lemma: notice
+ipa_us: /ˈnoʊtɪs/
+cefr: A2
+oxford3000: true
+forms: [notices, noticed, noticing]
+senses:
+  - key: notice
+    pos: verb
+    vi: nhận ra, để ý thấy
+    en: to see something and become aware of it
+    collocations: [notice a change, notice something]
+    example: Did you notice his new shoes?
+status: draft

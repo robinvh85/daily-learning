@@ -1,0 +1,13 @@
+lemma: palace
+ipa_us: /ˈpæləs/
+cefr: B1
+oxford3000: true
+forms: [palaces]
+senses:
+  - key: palace
+    pos: noun
+    vi: cung điện, hoàng cung
+    en: a large house where a king or queen lives
+    collocations: [an old palace, visit a palace]
+    example: The king lived in this palace.
+status: draft

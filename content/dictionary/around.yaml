@@ -9,4 +9,10 @@ senses:
     en: a little more or less than a time or number
     collocations: [around 10 o’clock, around twenty people]
     example: I usually get home around six.
+  - key: surround
+    pos: preposition
+    vi: quanh, xung quanh
+    en: on all sides of something
+    collocations: [sit around the fire, around the table]
+    example: We sat around the table and talked.
 status: reviewed

@@ -1,0 +1,12 @@
+lemma: through
+ipa_us: /θruː/
+cefr: A1
+oxford3000: true
+senses:
+  - key: through
+    pos: preposition
+    vi: qua, xuyên qua
+    en: from one side or end of something to the other
+    collocations: [walk through the park, through the window]
+    example: We drove through a small town.
+status: draft

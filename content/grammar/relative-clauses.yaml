@@ -1,0 +1,105 @@
+slug: relative-clauses
+title: Mệnh đề quan hệ với who, which, that
+title_en: Relative clauses with who, which, that
+level: B1
+group: sentence
+summary: Dùng who (người), which (vật) hoặc that (cả hai) để nói rõ đang nhắc đến người nào, vật
+  nào, thay vì viết hai câu rời.
+discover:
+  question: Trong "a nurse who works at night", phần sau who cho biết điều gì? Khi nào dùng who, khi
+    nào dùng which?
+  answer:
+    Phần đó cho biết đó là y tá nào (người làm ca đêm). who thay cho người, which thay cho vật,
+    that dùng được cho cả hai.
+form:
+  - label: Người, làm chủ ngữ
+    pattern: người + who / that + V
+    example: I have a friend who lives in Japan.
+  - label: Vật, làm chủ ngữ
+    pattern: vật + which / that + V
+    example: It's a bag that folds up very small.
+  - label: Làm tân ngữ (có thể bỏ)
+    pattern: danh từ + (that / which / who) + S + V
+    example: I like the book that you gave me.
+  - label: Nơi chốn
+    pattern: nơi + where + S + V
+    example: This is the café where we met.
+usage:
+  - Ghép hai câu thành một - I met a woman. She is a nurse. → I met a woman who is a nurse.
+  - Động từ sau who / which / that chia theo danh từ đứng trước - a boy who plays, two boys who play.
+  - Khi who / which / that làm tân ngữ thì có thể bỏ - the songs (that) he plays.
+  - Mệnh đề quan hệ đứng ngay sau danh từ mà nó nói rõ.
+signals:
+  - who
+  - which
+  - that
+  - where
+common_mistakes:
+  - wrong: I have a friend lives in Japan.
+    right: I have a friend who lives in Japan.
+    why: who làm chủ ngữ của lives nên không bỏ được.
+  - wrong: The man who he called is my uncle.
+    right: The man who called is my uncle.
+    why: who đã là chủ ngữ, không thêm he.
+  - wrong: She is a nurse which works at night.
+    right: She is a nurse who works at night.
+    why: Người → who (hoặc that), không dùng which.
+exercises:
+  - type: choice
+    prompt: The woman ___ lives next door is a teacher.
+    options:
+      - which
+      - who
+      - she
+    correct: 1
+    explain: Người, làm chủ ngữ → who.
+  - type: choice
+    prompt: I bought a lamp ___ has a battery.
+    options:
+      - who
+      - it
+      - that
+    correct: 2
+    explain: Vật → that (hoặc which).
+  - type: choice
+    prompt: He is a man who ___ shopping.
+    options:
+      - hate
+      - hates
+      - hating
+    correct: 1
+    explain: who thay cho a man (số ít) → hates.
+  - type: gap
+    prompt: I know a shop ___ sells old radios.
+    answer: that
+    accept:
+      - which
+    explain: Vật / nơi bán hàng làm chủ ngữ → that hoặc which.
+  - type: gap
+    prompt: This is the town ___ I met my wife.
+    answer: where
+    explain: Nơi chốn, theo sau là S + V đầy đủ → where.
+  - type: order
+    words:
+      - plays
+      - who
+      - met
+      - piano
+      - boy
+      - a
+      - I
+      - the
+    answer: I met a boy who plays the piano.
+    explain: Danh từ (a boy) + who + V.
+  - type: find_error
+    sentence: The book which I read it was great.
+    wrong: read it
+    right: read
+    explain: which đã thay cho the book, không thêm it.
+  - type: find_error
+    sentence: My uncle is a man who work at night.
+    wrong: work
+    right: works
+    explain: who thay cho a man → works.
+detect: \b(who|which|that|where)\b
+status: draft

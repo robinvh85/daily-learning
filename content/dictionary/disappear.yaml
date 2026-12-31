@@ -1,0 +1,13 @@
+lemma: disappear
+ipa_us: /ˌdɪsəˈpɪr/
+cefr: A2
+oxford3000: true
+forms: [disappears, disappeared, disappearing]
+senses:
+  - key: disappear
+    pos: verb
+    vi: biến mất
+    en: to stop existing or being seen
+    collocations: [suddenly disappear, disappear from sight]
+    example: Small shops are disappearing from this street.
+status: draft

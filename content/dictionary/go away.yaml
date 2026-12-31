@@ -1,0 +1,14 @@
+lemma: go away
+ipa_us: /ˌɡoʊ əˈweɪ/
+cefr: A2
+oxford3000: false
+is_phrase: true
+forms: [goes away, went away, gone away, going away]
+senses:
+  - key: disappear
+    pos: phrasal verb
+    vi: hết, biến mất (cơn đau, vấn đề)
+    en: to disappear; to stop
+    collocations: [the pain goes away]
+    example: My cough went away after a week.
+status: draft

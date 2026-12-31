@@ -1,0 +1,13 @@
+lemma: list
+ipa_us: /lɪst/
+cefr: A1
+oxford3000: true
+forms: [lists]
+senses:
+  - key: list
+    pos: noun
+    vi: danh sách
+    en: things that are written one after another
+    collocations: [make a list, a long list]
+    example: Your name is on the list.
+status: draft

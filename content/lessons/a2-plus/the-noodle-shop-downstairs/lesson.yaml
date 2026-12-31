@@ -1,0 +1,176 @@
+# Reading lesson (day 21). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: A2+
+topic: daily-life
+title: The Noodle Shop Downstairs
+order: 21
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: I have lived in the same building since 2015.
+    text_vi: Tôi sống ở cùng một tòa nhà từ năm 2015.
+  - id: p1s2
+    paragraph: 1
+    text_en: Many things on my street have changed, but Mrs. Hoa’s noodle shop is still here.
+    text_vi: Nhiều thứ trên phố tôi đã thay đổi, nhưng tiệm phở của bà Hoa vẫn còn đây.
+  - id: p1s3
+    paragraph: 1
+    text_en: She has sold beef noodle soup on the first floor for more than twenty years.
+    text_vi: Bà bán phở bò ở tầng một đã hơn hai mươi năm.
+  - id: p2s1
+    paragraph: 2
+    text_en: Mrs. Hoa gets up at three every morning to make the soup.
+    text_vi: Sáng nào bà Hoa cũng dậy lúc ba giờ để nấu nước dùng.
+  - id: p2s2
+    paragraph: 2
+    text_en: She has used the same recipe since she opened the shop.
+    text_vi: Bà dùng cùng một công thức từ khi mở tiệm.
+  - id: p2s3
+    paragraph: 2
+    text_en: Her husband has worked with her since 2010, when he left his job at a factory.
+    text_vi: Chồng bà làm cùng bà từ năm 2010, khi ông nghỉ việc ở nhà máy.
+  - id: p3s1
+    paragraph: 3
+    text_en: I have been a customer for a long time, so I never need to order.
+    text_vi: Tôi là khách quen đã lâu, nên chẳng bao giờ cần gọi món.
+  - id: p3s2
+    paragraph: 3
+    text_en: 'When I sit down, she already knows what I want: a small bowl with extra onions.'
+    text_vi: 'Tôi vừa ngồi xuống là bà đã biết tôi muốn gì: một tô nhỏ, thêm hành.'
+  - id: p3s3
+    paragraph: 3
+    text_en: We have known each other for ten years, but she has never told me her secret.
+    text_vi: Chúng tôi biết nhau đã mười năm, nhưng bà chưa bao giờ kể cho tôi bí quyết của bà.
+  - id: p3s4
+    paragraph: 3
+    text_en: “It’s just time and love,” she always says.
+    text_vi: “Chỉ là thời gian và tình yêu thôi,” bà luôn nói vậy.
+  - id: p4s1
+    paragraph: 4
+    text_en: 'Last week, a sign appeared on the door: “Closed for a few days.”'
+    text_vi: 'Tuần trước, trên cửa có một tấm biển: “Nghỉ vài ngày.”'
+  - id: p4s2
+    paragraph: 4
+    text_en: Everyone in the building was worried.
+    text_vi: Mọi người trong tòa nhà đều lo lắng.
+  - id: p4s3
+    paragraph: 4
+    text_en: 'But the news was good: Mrs. Hoa was visiting her new grandson.'
+    text_vi: 'Nhưng đó là tin vui: bà Hoa đi thăm cháu trai mới sinh.'
+  - id: p4s4
+    paragraph: 4
+    text_en: I haven’t had breakfast at home since she came back!
+    text_vi: Từ khi bà về, tôi chưa ăn sáng ở nhà bữa nào!
+
+focus_words: [recipe, husband, factory, extra, onion, secret, appear, worried, grandson]
+
+senses:
+  have: auxiliary
+  'have#9': eat_drink # "haven’t had breakfast at"
+  in: in
+  on: place
+  change: verb
+  be: linking
+  'be#1': location # "shop is still here."
+  'be#5': auxiliary # "Hoa was visiting her"
+  still: continuing
+  first: first
+  floor: level
+  for: duration
+  at: time
+  'at#2': place # "job at a factory."
+  to: infinitive
+  make: cook
+  open: business
+  her: her
+  'her#2': object # "with her since 2010,"
+  work: work
+  leave: quit
+  time: time
+  so: so
+  order: order
+  last: previous
+  sign: board
+  close: stop_open
+  visit: verb
+
+ignore: [Hoa]
+
+questions:
+  - prompt: How long has Mrs. Hoa sold noodle soup in the building?
+    options:
+      - For ten years
+      - For more than twenty years
+      - Since 2015
+    correct: 1
+    feedback_ok: 'Đúng: “for more than twenty years” (hơn hai mươi năm).'
+    feedback_wrong: Chưa đúng. Năm 2015 là lúc người viết dọn đến. Đọc câu cuối của đoạn 1.
+    evidence: p1s3
+  - prompt: Where did Mrs. Hoa’s husband work before 2010?
+    options:
+      - In a factory
+      - In a restaurant
+      - In an office
+    correct: 0
+    feedback_ok: 'Đúng: ông nghỉ việc ở nhà máy năm 2010.'
+    feedback_wrong: Chưa đúng. Đọc câu cuối của đoạn 2.
+    evidence: p2s3
+  - prompt: Why does the writer never need to order?
+    options:
+      - There is only one dish
+      - The writer orders by phone
+      - Mrs. Hoa already knows what the writer wants
+    correct: 2
+    feedback_ok: 'Đúng: “She already knows what I want.”'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 3.
+    evidence: p3s2
+  - prompt: What has Mrs. Hoa never told the writer?
+    options:
+      - Her name
+      - The secret of her soup
+      - The price of the soup
+    correct: 1
+    feedback_ok: 'Đúng: “She has never told me her secret.”'
+    feedback_wrong: Chưa đúng. Đọc câu thứ ba của đoạn 3.
+    evidence: p3s3
+  - prompt: Why was the shop closed last week?
+    options:
+      - Mrs. Hoa was sick
+      - The building needed repairs
+      - Mrs. Hoa was visiting her new grandson
+    correct: 2
+    feedback_ok: 'Đúng: đó là tin vui, bà đi thăm cháu trai.'
+    feedback_wrong: Chưa đúng. Đọc câu thứ ba của đoạn 4.
+    evidence: p4s3
+
+grammar:
+  - point: present-perfect-for-since
+    segment: p1s1
+    match: have lived … since 2015
+    note: since + mốc bắt đầu (năm 2015); bây giờ vẫn còn sống ở đó.
+  - point: present-perfect-for-since
+    segment: p1s3
+    match: has sold … for more than twenty years
+    note: for + khoảng thời gian.
+  - point: present-perfect-for-since
+    segment: p2s2
+    match: has used … since
+    note: since + mệnh đề quá khứ đơn (she opened the shop).
+  - point: present-perfect-for-since
+    segment: p2s3
+    match: has worked … since 2010
+    note: Bắt đầu năm 2010 và vẫn đang làm.
+  - point: present-perfect-for-since
+    segment: p3s1
+    match: have been … for a long time
+    note: be → been.
+  - point: present-perfect-for-since
+    segment: p3s3
+    match: have known … for ten years
+    note: 'Động từ know không dùng tiếp diễn: have known.'
+  - point: present-perfect-for-since
+    segment: p4s4
+    match: haven't had … since
+    note: 'Phủ định: từ lúc đó đến giờ chưa có lần nào.'

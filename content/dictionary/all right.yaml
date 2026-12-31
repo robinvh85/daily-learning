@@ -1,0 +1,12 @@
+lemma: all right
+ipa_us: /ˌɔːl ˈraɪt/
+cefr: A2
+oxford3000: true
+is_phrase: true
+senses:
+  - key: all_right
+    pos: exclamation
+    vi: được rồi, vâng
+    en: used to say that you agree or understand
+    example: All right. I’ll see you at six.
+status: draft

@@ -1,0 +1,13 @@
+lemma: hit
+ipa_us: /hɪt/
+cefr: A2
+oxford3000: true
+forms: [hits, hitting]
+senses:
+  - key: touch_hard
+    pos: verb
+    vi: va vào, đụng trúng; đánh
+    en: to touch someone or something with force
+    collocations: [hit your head, hit a tree]
+    example: The car hit a tree.
+status: draft

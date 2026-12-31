@@ -1,0 +1,13 @@
+lemma: song
+ipa_us: /sɔːŋ/
+cefr: A1
+oxford3000: true
+forms: [songs]
+senses:
+  - key: song
+    pos: noun
+    vi: bài hát, bản nhạc
+    en: a short piece of music, usually with words
+    collocations: [sing a song, my favorite song]
+    example: This is my favorite song.
+status: draft

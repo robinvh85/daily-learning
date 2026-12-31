@@ -1,0 +1,13 @@
+lemma: glass
+ipa_us: /ɡlæs/
+cefr: A1
+oxford3000: true
+forms: [glasses]
+senses:
+  - key: cup
+    pos: noun
+    vi: cái ly, cốc thủy tinh
+    en: a container for drinks that you can see through
+    collocations: [a glass of water, a clean glass]
+    example: Can I have a glass of milk?
+status: draft

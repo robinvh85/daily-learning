@@ -1,0 +1,19 @@
+lemma: lose
+ipa_us: /luːz/
+cefr: A1
+oxford3000: true
+forms: [loses, lost, losing]
+senses:
+  - key: not_have
+    pos: verb
+    vi: mất, làm mất
+    en: to no longer have something
+    collocations: [lose your keys, lose your job]
+    example: I lost my umbrella on the bus.
+  - key: lost
+    pos: adjective
+    vi: (be lost) bị lạc đường
+    en: (lost) not knowing where you are
+    collocations: [be lost, get lost]
+    example: We were lost, so we asked for help.
+status: draft

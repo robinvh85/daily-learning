@@ -1,0 +1,12 @@
+lemma: history
+ipa_us: /ˈhɪstəri/
+cefr: A1
+oxford3000: true
+senses:
+  - key: history
+    pos: noun
+    vi: lịch sử
+    en: the study of things that happened in the past
+    collocations: [a history book, the history of the city]
+    example: I like books about history.
+status: draft

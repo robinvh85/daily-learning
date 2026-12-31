@@ -1,0 +1,13 @@
+lemma: road
+ipa_us: /roʊd/
+cefr: A1
+oxford3000: true
+forms: [roads]
+senses:
+  - key: road
+    pos: noun
+    vi: con đường
+    en: a hard surface for cars and other vehicles
+    collocations: [a busy road, across the road]
+    example: The road to the village is very narrow.
+status: draft

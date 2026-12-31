@@ -1,0 +1,11 @@
+lemma: weren't
+ipa_us: /wɝːnt/
+cefr: A1
+oxford3000: false
+senses:
+  - key: were_not
+    pos: contraction
+    vi: đã không (viết tắt của were not)
+    en: short form of “were not”
+    example: We weren’t at home last night.
+status: draft

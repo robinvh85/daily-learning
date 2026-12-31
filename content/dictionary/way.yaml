@@ -10,4 +10,10 @@ senses:
     en: a method or style of doing something
     collocations: [a good way to…, the best way, in the same way]
     example: Walking is a cheap way to stay healthy.
+  - key: route
+    pos: noun
+    vi: đường đi (on the way to… = trên đường đến…)
+    en: the road or direction that you take to get to a place
+    collocations: [on the way to work, show someone the way]
+    example: Can you tell me the way to the station?
 status: reviewed

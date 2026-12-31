@@ -1,0 +1,12 @@
+lemma: extra
+ipa_us: /ˈekstrə/
+cefr: A2
+oxford3000: true
+senses:
+  - key: extra
+    pos: adjective
+    vi: thêm, phụ thêm
+    en: more than usual
+    collocations: [extra money, an extra day]
+    example: Can I have some extra rice, please?
+status: draft

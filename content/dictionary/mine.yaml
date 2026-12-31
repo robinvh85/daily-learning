@@ -1,0 +1,12 @@
+lemma: mine
+ipa_us: /maɪn/
+cefr: A2
+oxford3000: true
+senses:
+  - key: mine
+    pos: pronoun
+    vi: của tôi (cái của tôi)
+    en: the thing that belongs to me
+    collocations: [a friend of mine, that’s mine]
+    example: This cup is mine. Yours is over there.
+status: draft

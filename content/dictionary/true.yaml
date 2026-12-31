@@ -1,0 +1,12 @@
+lemma: 'true'
+ipa_us: /truː/
+cefr: A1
+oxford3000: true
+senses:
+  - key: 'true'
+    pos: adjective
+    vi: đúng, thật
+    en: right; not false
+    collocations: [a true story, that’s true]
+    example: Is it true that you can speak French?
+status: draft

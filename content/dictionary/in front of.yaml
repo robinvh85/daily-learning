@@ -1,0 +1,13 @@
+lemma: in front of
+ipa_us: /ɪn ˈfrʌnt əv/
+cefr: A1
+oxford3000: false
+is_phrase: true
+senses:
+  - key: in_front_of
+    pos: preposition
+    vi: phía trước, trước (mặt)
+    en: close to the front part of something or someone
+    collocations: [in front of the house, in front of other people]
+    example: I’ll wait in front of the station.
+status: draft

@@ -1,0 +1,13 @@
+lemma: pill
+ipa_us: /pɪl/
+cefr: B1
+oxford3000: false
+forms: [pills]
+senses:
+  - key: pill
+    pos: noun
+    vi: viên thuốc
+    en: a small, hard piece of medicine that you swallow
+    collocations: [take a pill, a sleeping pill]
+    example: Take one pill after dinner.
+status: draft

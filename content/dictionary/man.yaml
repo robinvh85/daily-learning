@@ -1,0 +1,13 @@
+lemma: man
+ipa_us: /mæn/
+cefr: A1
+oxford3000: true
+forms: [men]
+senses:
+  - key: man
+    pos: noun
+    vi: người đàn ông
+    en: an adult male person
+    collocations: [an old man, a young man]
+    example: That man is my teacher.
+status: draft

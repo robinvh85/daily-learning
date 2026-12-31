@@ -1,0 +1,12 @@
+lemma: blue
+ipa_us: /bluː/
+cefr: A1
+oxford3000: true
+senses:
+  - key: blue
+    pos: adjective
+    vi: (màu) xanh dương
+    en: having the color of a clear sky
+    collocations: [dark blue, a blue shirt]
+    example: His new bike is blue.
+status: draft

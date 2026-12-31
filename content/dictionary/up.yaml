@@ -1,0 +1,12 @@
+lemma: up
+ipa_us: /ʌp/
+cefr: A1
+oxford3000: true
+senses:
+  - key: up
+    pos: adverb
+    vi: lên, lên trên; (fold up) gấp gọn lại
+    en: to or in a higher place; into a smaller or finished form
+    collocations: [look up, fold up]
+    example: Look up! There’s a bird on the roof.
+status: draft

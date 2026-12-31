@@ -1,0 +1,13 @@
+lemma: angry
+ipa_us: /ˈæŋɡri/
+cefr: A1
+oxford3000: true
+forms: [angrier, angriest]
+senses:
+  - key: angry
+    pos: adjective
+    vi: tức giận, bực
+    en: feeling that you want to shout because something is wrong
+    collocations: [get angry, angry about something]
+    example: My boss was angry because I was late.
+status: draft

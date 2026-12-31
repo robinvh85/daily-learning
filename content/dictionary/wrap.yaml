@@ -1,0 +1,13 @@
+lemma: wrap
+ipa_us: /ræp/
+cefr: B1
+oxford3000: true
+forms: [wraps, wrapped, wrapping]
+senses:
+  - key: wrap
+    pos: verb
+    vi: gói (quà)
+    en: to cover something with paper or cloth
+    collocations: [wrap a gift, wrap in paper]
+    example: I wrapped the book in red paper.
+status: draft

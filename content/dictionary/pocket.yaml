@@ -1,0 +1,13 @@
+lemma: pocket
+ipa_us: /ˈpɑːkɪt/
+cefr: A2
+oxford3000: true
+forms: [pockets]
+senses:
+  - key: pocket
+    pos: noun
+    vi: túi (quần, áo)
+    en: a small part like a bag in your clothes
+    collocations: [in my pocket, an empty pocket]
+    example: My keys are in my pocket.
+status: draft

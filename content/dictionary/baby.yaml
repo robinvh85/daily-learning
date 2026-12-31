@@ -1,0 +1,13 @@
+lemma: baby
+ipa_us: /ˈbeɪbi/
+cefr: A1
+oxford3000: true
+forms: [babies]
+senses:
+  - key: baby
+    pos: noun
+    vi: em bé
+    en: a very young child
+    collocations: [a new baby, have a baby]
+    example: The baby is sleeping in the bedroom.
+status: draft

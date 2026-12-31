@@ -1,0 +1,181 @@
+# Reading lesson (day 29). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: B1
+topic: work
+title: What My First Boss Told Me
+order: 29
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: My first job was at a small restaurant, and my boss was a serious woman named Mrs. Diaz.
+    text_vi: Công việc đầu tiên của tôi là ở một nhà hàng nhỏ, và sếp tôi là một người phụ nữ nghiêm khắc tên Diaz.
+  - id: p1s2
+    paragraph: 1
+    text_en: On my first day, she told me that the job was simple, but it wasn’t easy.
+    text_vi: Ngày đầu tiên, bà nói với tôi rằng công việc này đơn giản nhưng không dễ.
+  - id: p1s3
+    paragraph: 1
+    text_en: I didn’t understand her then.
+    text_vi: Lúc đó tôi không hiểu ý bà.
+  - id: p2s1
+    paragraph: 2
+    text_en: In my second week, I dropped a tray with twelve glasses on it.
+    text_vi: Tuần thứ hai, tôi làm rơi một khay có mười hai cái ly.
+  - id: p2s2
+    paragraph: 2
+    text_en: The whole restaurant became quiet.
+    text_vi: Cả nhà hàng im phăng phắc.
+  - id: p2s3
+    paragraph: 2
+    text_en: I told Mrs. Diaz that I was sorry, and I said that I would pay for the glasses.
+    text_vi: Tôi nói với bà Diaz rằng tôi xin lỗi, và nói tôi sẽ đền tiền ly.
+  - id: p2s4
+    paragraph: 2
+    text_en: She said that she didn’t want my money.
+    text_vi: Bà nói bà không cần tiền của tôi.
+  - id: p2s5
+    paragraph: 2
+    text_en: She asked me to bring a broom.
+    text_vi: Bà bảo tôi mang chổi lại.
+  - id: p3s1
+    paragraph: 3
+    text_en: While we were cleaning the floor, she told me a story.
+    text_vi: Trong lúc hai người dọn sàn, bà kể cho tôi một câu chuyện.
+  - id: p3s2
+    paragraph: 3
+    text_en: She said that she had a bad first month, too, many years ago.
+    text_vi: Bà nói ngày xưa tháng đầu đi làm của bà cũng rất tệ.
+  - id: p3s3
+    paragraph: 3
+    text_en: Her boss shouted at her every day, and she cried at home.
+    text_vi: Ngày nào sếp cũng quát bà, và về nhà bà khóc.
+  - id: p3s4
+    paragraph: 3
+    text_en: “I decided to be a different kind of boss,” she told me.
+    text_vi: “Tôi quyết định sẽ làm một người sếp khác,” bà nói với tôi.
+  - id: p4s1
+    paragraph: 4
+    text_en: Now I have my own team of eight people.
+    text_vi: Giờ tôi có đội của riêng mình với tám người.
+  - id: p4s2
+    paragraph: 4
+    text_en: Last Friday, a new worker told me that he couldn’t finish a report on time.
+    text_vi: Thứ Sáu tuần trước, một nhân viên mới nói với tôi rằng em ấy không làm xong báo cáo kịp hạn.
+  - id: p4s3
+    paragraph: 4
+    text_en: He looked very nervous.
+    text_vi: Em ấy trông rất lo lắng.
+  - id: p4s4
+    paragraph: 4
+    text_en: I told him not to worry, and I said that we could fix it together.
+    text_vi: Tôi bảo em ấy đừng lo, và nói chúng ta có thể cùng nhau sửa.
+  - id: p4s5
+    paragraph: 4
+    text_en: Then I told him about the twelve glasses.
+    text_vi: Rồi tôi kể cho em ấy nghe chuyện mười hai cái ly.
+
+focus_words: [serious, drop, tray, glass, broom, shout, cry, nervous, kind]
+
+senses:
+  first: first
+  be: linking
+  'be#1': location # "job was at a"
+  'be#5': auxiliary # "we were cleaning the"
+  at: place
+  serious: not_joking
+  on: day
+  'on#2': place # "glasses on it."
+  that: conjunction
+  her: object
+  'her#2': her # "Her boss shouted"
+  then: at_that_time
+  'then#2': then # "Then I told"
+  in: time
+  second: second
+  for: purpose
+  to: infinitive
+  clean: verb
+  floor: ground
+  have: own
+  too: also
+  kind: type
+  last: previous
+  could: ability
+  about: topic
+
+ignore: [Diaz]
+
+questions:
+  - prompt: What happened in the writer’s second week?
+    options:
+      - The writer lost some money
+      - The writer dropped a tray of glasses
+      - The writer came late
+    correct: 1
+    feedback_ok: 'Đúng: “I dropped a tray with twelve glasses on it.”'
+    feedback_wrong: Chưa đúng. Đọc câu đầu của đoạn 2.
+    evidence: p2s1
+  - prompt: What did Mrs. Diaz do after the accident?
+    options:
+      - She shouted at the writer
+      - She asked for money
+      - She cleaned the floor with the writer
+    correct: 2
+    feedback_ok: 'Đúng: “While we were cleaning the floor, she told me a story.”'
+    feedback_wrong: Chưa đúng. Đọc câu cuối đoạn 2 và câu đầu đoạn 3.
+    evidence: p3s1
+  - prompt: Why did Mrs. Diaz become a kind boss?
+    options:
+      - Her own first boss was unkind
+      - She read it in a book
+      - Her workers asked her to
+    correct: 0
+    feedback_ok: 'Đúng: sếp cũ quát bà mỗi ngày, nên bà quyết định làm khác.'
+    feedback_wrong: Chưa đúng. Đọc câu thứ ba và thứ tư của đoạn 3.
+    evidence: p3s4
+  - prompt: What was the new worker’s problem?
+    options:
+      - He broke some glasses
+      - He couldn’t finish a report on time
+      - He didn’t like his team
+    correct: 1
+    feedback_ok: 'Đúng: “He couldn’t finish a report on time.”'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 4.
+    evidence: p4s2
+  - prompt: Why did the writer tell him about the twelve glasses?
+    options:
+      - To make him work faster
+      - To sell him some glasses
+      - To show that everyone makes mistakes
+    correct: 2
+    feedback_ok: 'Đúng: người viết muốn giúp nhân viên mới bớt lo, giống bà Diaz từng làm.'
+    feedback_wrong: Chưa đúng. Nghĩ xem câu chuyện đó đã giúp chính người viết như thế nào.
+    evidence: p4s5
+
+grammar:
+  - point: reported-speech
+    segment: p1s2
+    match: told me that … was
+    note: 'Lời gốc: “The job is simple.” → tường thuật: is → was.'
+  - point: reported-speech
+    segment: p2s3
+    match: told … that I was … said that I would
+    note: told + người; said không có người đi ngay sau. will → would.
+  - point: reported-speech
+    segment: p2s4
+    match: said that she didn't want
+    note: "Lời gốc: “I don't want your money.”"
+  - point: reported-speech
+    segment: p2s5
+    match: asked me to bring
+    note: 'Lời yêu cầu: ask + người + to V.'
+  - point: reported-speech
+    segment: p4s2
+    match: told me that he couldn't
+    note: "Lời gốc: “I can't finish…” → can → could."
+  - point: reported-speech
+    segment: p4s4
+    match: told him not to worry
+    note: "Lời gốc: “Don't worry.” → tell + người + not to V."

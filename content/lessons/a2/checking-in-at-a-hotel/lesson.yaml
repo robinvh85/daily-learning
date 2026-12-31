@@ -88,6 +88,7 @@ senses:
   leave: put
   keep: store
   much: thanks # "Thank you so/very much"
+  free: no_cost
 
 ignore: [Harbor, Minh, Tran]
 

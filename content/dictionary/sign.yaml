@@ -10,4 +10,10 @@ senses:
     en: to write your name on a document in your own special way
     collocations: [sign a form, sign here]
     example: Please sign your name here.
+  - key: board
+    pos: noun
+    vi: tấm biển, bảng thông báo
+    en: a board or paper with information for people
+    collocations: [a sign on the door, a road sign]
+    example: The sign says “No parking.”
 status: reviewed

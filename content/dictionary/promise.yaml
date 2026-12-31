@@ -1,0 +1,13 @@
+lemma: promise
+ipa_us: /ˈprɑːmɪs/
+cefr: A2
+oxford3000: true
+forms: [promises]
+senses:
+  - key: noun
+    pos: noun
+    vi: lời hứa
+    en: words that say you will certainly do something
+    collocations: [make a promise, keep a promise]
+    example: She always keeps her promises.
+status: draft

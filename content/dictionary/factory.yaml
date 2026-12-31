@@ -1,0 +1,13 @@
+lemma: factory
+ipa_us: /ˈfæktəri/
+cefr: A2
+oxford3000: true
+forms: [factories]
+senses:
+  - key: factory
+    pos: noun
+    vi: nhà máy, xưởng
+    en: a building where things are made with machines
+    collocations: [work in a factory, a car factory]
+    example: The factory makes shoes.
+status: draft

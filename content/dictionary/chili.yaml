@@ -1,0 +1,13 @@
+lemma: chili
+ipa_us: /ˈtʃɪli/
+cefr: B1
+oxford3000: false
+forms: [chilies]
+senses:
+  - key: chili
+    pos: noun
+    vi: ớt
+    en: a small, very hot red or green vegetable
+    collocations: [red chili, chili sauce]
+    example: I don’t like chili in my soup.
+status: draft

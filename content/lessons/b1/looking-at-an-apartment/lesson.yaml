@@ -1,0 +1,170 @@
+# Listening lesson (day 25). Original dialogue, en-US voices A/B.
+# A = Jenny. B = Mark, her husband. They have just looked at an apartment.
+kind: listening
+level: B1
+topic: home
+title: Looking at an Apartment
+order: 25
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: So, what do you think of the apartment?
+    text_vi: Anh thấy căn hộ thế nào?
+  - id: l2
+    speaker: B
+    text_en: I like the living room. It’s big enough for our sofa.
+    text_vi: Anh thích phòng khách. Đủ rộng cho bộ sofa nhà mình.
+  - id: l3
+    speaker: A
+    text_en: True, but the kitchen is too small to cook in.
+    text_vi: Đúng, nhưng bếp nhỏ quá, không nấu nướng gì được.
+  - id: l4
+    speaker: B
+    text_en: It isn’t so bad. There’s enough space for the fridge and a small table.
+    text_vi: Cũng không tệ lắm. Đủ chỗ cho tủ lạnh và một cái bàn nhỏ.
+  - id: l5
+    speaker: A
+    text_en: Maybe. But there aren’t enough windows. It’s too dark.
+    text_vi: Có thể. Nhưng không đủ cửa sổ. Tối quá.
+  - id: l6
+    speaker: B
+    text_en: We can buy some lamps. What about the bedrooms?
+    text_vi: Mình mua thêm vài cái đèn cũng được. Còn phòng ngủ thì sao?
+  - id: l7
+    speaker: A
+    text_en: They’re fine. The second one is large enough for the baby.
+    text_vi: Ổn. Phòng thứ hai đủ rộng cho em bé.
+  - id: l8
+    speaker: B
+    text_en: And it’s close enough to walk to work.
+    text_vi: Mà nhà cũng gần, đủ để đi bộ đi làm.
+  - id: l9
+    speaker: A
+    text_en: How much is the rent again?
+    text_vi: Tiền thuê bao nhiêu anh nhỉ?
+  - id: l10
+    speaker: B
+    text_en: Nine hundred a month.
+    text_vi: Chín trăm một tháng.
+  - id: l11
+    speaker: A
+    text_en: That’s too much for us right now. We won’t have enough money for the baby’s things.
+    text_vi: Lúc này như vậy là quá nhiều với mình. Mình sẽ không đủ tiền mua đồ cho em bé.
+  - id: l12
+    speaker: B
+    text_en: You’re right. Should we ask for a lower price?
+    text_vi: Em nói đúng. Mình có nên xin giảm giá không?
+  - id: l13
+    speaker: A
+    text_en: We can try. If they say no, we’ll keep looking.
+    text_vi: Mình thử xem. Nếu họ không chịu thì mình tìm tiếp.
+  - id: l14
+    speaker: B
+    text_en: OK. I’ll call the owner this afternoon.
+    text_vi: Được. Chiều nay anh sẽ gọi cho chủ nhà.
+  - id: l15
+    speaker: A
+    text_en: Great. We still have enough time before the baby comes.
+    text_vi: Tốt quá. Mình vẫn còn đủ thời gian trước khi em bé chào đời.
+
+focus_words: [space, fridge, lamp, baby, rent, owner, enough]
+
+senses:
+  so: so
+  'so#2': very # "isn’t so bad. There’s"
+  do: auxiliary
+  like: enjoy
+  for: purpose
+  'for#4': opinion # "much for us right"
+  be: linking
+  too: too
+  to: infinitive
+  'to#3': direction # "walk to work."
+  in: in
+  dark: no_light
+  about: topic
+  second: second
+  one: pronoun
+  close: near
+  walk: verb
+  work: workplace
+  rent: noun
+  much: amount
+  have: own
+  right: correct
+  keep: continue
+  call: phone
+  still: continuing
+  time: time
+
+ignore: []
+
+dictation:
+  - segment: l4
+    before: It isn’t so bad. There’s enough
+    answer: space
+    after: for the fridge and a small table.
+  - segment: l6
+    before: We can buy some
+    answer: lamps
+    after: . What about the bedrooms?
+  - segment: l12
+    before: You’re right. Should we ask for a lower
+    answer: price
+    after: '?'
+
+questions:
+  - prompt: What does Jenny say about the kitchen?
+    options:
+      - It is big enough
+      - It is too small
+      - It is too dark
+    correct: 1
+    feedback_ok: 'Đúng: “The kitchen is too small to cook in.”'
+    feedback_wrong: Chưa đúng. Nghe lại câu thứ hai của Jenny.
+    evidence: l3
+  - prompt: What is good about the place?
+    options:
+      - It has many windows
+      - It is cheap
+      - They can walk to work
+    correct: 2
+    feedback_ok: 'Đúng: “It’s close enough to walk to work.”'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn sau khi nói về phòng ngủ.
+    evidence: l8
+  - prompt: What will Mark do this afternoon?
+    options:
+      - Call the owner
+      - Buy some lamps
+      - Look at another apartment
+    correct: 0
+    feedback_ok: 'Đúng: “I’ll call the owner this afternoon.”'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn cuối.
+    evidence: l14
+
+grammar:
+  - point: enough-too
+    segment: l2
+    match: big enough for
+    note: Tính từ + enough + for.
+  - point: enough-too
+    segment: l3
+    match: too small to cook
+    note: too + tính từ + to V.
+  - point: enough-too
+    segment: l4
+    match: enough space
+    note: enough đứng trước danh từ.
+  - point: enough-too
+    segment: l5
+    match: aren't enough windows
+    note: not enough + danh từ số nhiều.
+  - point: enough-too
+    segment: l8
+    match: close enough to walk
+    note: Tính từ + enough + to V.
+  - point: enough-too
+    segment: l11
+    match: too much … enough money
+    note: too much (tiền thuê), enough + danh từ không đếm được.

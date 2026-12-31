@@ -1,0 +1,13 @@
+lemma: blanket
+ipa_us: /ˈblæŋkɪt/
+cefr: B1
+oxford3000: false
+forms: [blankets]
+senses:
+  - key: blanket
+    pos: noun
+    vi: cái chăn, cái mền
+    en: a thick cover that keeps you warm in bed
+    collocations: [a warm blanket, an extra blanket]
+    example: Can I have an extra blanket, please?
+status: draft

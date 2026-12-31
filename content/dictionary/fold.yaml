@@ -1,0 +1,13 @@
+lemma: fold
+ipa_us: /foʊld/
+cefr: B1
+oxford3000: true
+forms: [folds, folded, folding]
+senses:
+  - key: fold
+    pos: verb
+    vi: gấp, gập lại
+    en: to bend something so that it becomes smaller
+    collocations: [fold a shirt, fold the paper]
+    example: Fold the letter and put it in the box.
+status: draft

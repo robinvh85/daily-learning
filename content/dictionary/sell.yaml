@@ -1,0 +1,13 @@
+lemma: sell
+ipa_us: /sel/
+cefr: A1
+oxford3000: true
+forms: [sells, sold, selling]
+senses:
+  - key: sell
+    pos: verb
+    vi: bán
+    en: to give something to someone for money
+    collocations: [sell a house, sell clothes]
+    example: This shop sells fresh fruit.
+status: draft

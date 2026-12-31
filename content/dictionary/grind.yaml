@@ -1,0 +1,13 @@
+lemma: grind
+ipa_us: /ɡraɪnd/
+cefr: B2
+oxford3000: false
+forms: [grinds, ground, grinding]
+senses:
+  - key: grind
+    pos: verb
+    vi: xay, nghiền
+    en: to break something into very small pieces or powder
+    collocations: [grind coffee, freshly ground coffee]
+    example: He grinds the coffee every morning.
+status: draft

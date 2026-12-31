@@ -1,0 +1,13 @@
+lemma: hospital
+ipa_us: /ˈhɑːspɪtl/
+cefr: A1
+oxford3000: true
+forms: [hospitals]
+senses:
+  - key: hospital
+    pos: noun
+    vi: bệnh viện
+    en: a place where doctors and nurses take care of sick people
+    collocations: [go to the hospital, in the hospital]
+    example: His mother is in the hospital.
+status: draft

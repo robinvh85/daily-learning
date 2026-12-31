@@ -1,0 +1,12 @@
+lemma: camping
+ipa_us: /ˈkæmpɪŋ/
+cefr: A2
+oxford3000: true
+senses:
+  - key: camping
+    pos: noun
+    vi: (việc) cắm trại; go camping = đi cắm trại
+    en: the activity of sleeping outside in a tent on vacation
+    collocations: [go camping, a camping trip]
+    example: We go camping every summer.
+status: draft

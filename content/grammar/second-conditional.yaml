@@ -1,0 +1,104 @@
+slug: second-conditional
+title: Câu điều kiện loại 2
+title_en: Second conditional
+level: B1
+group: sentence
+summary: Dùng để tưởng tượng điều không có thật ở hiện tại hoặc rất khó xảy ra, và kết quả của nó.
+discover:
+  question: Người viết có một năm rảnh thật không? Động từ trong vế if ở thì nào, và vế kia dùng từ gì?
+  answer: Không có thật, chỉ tưởng tượng. Vế if dùng quá khứ đơn (had, lived, didn't have to) nhưng
+    nói về hiện tại; vế chính dùng would + V.
+form:
+  - label: Khẳng định
+    pattern: If + S + quá khứ đơn, S + would + V
+    example: If I had more time, I would learn French.
+  - label: Phủ định
+    pattern: If + S + didn't + V, S + wouldn't + V
+    example: If I didn't work, I would be bored.
+  - label: Với be
+    pattern: If + S + were ..., S + would + V
+    example: If I were rich, I would live on a farm.
+  - label: Nghi vấn
+    pattern: What would + S + do if + S + quá khứ đơn?
+    example: What would you do if you won a million dollars?
+  - label: Khuyên nhẹ nhàng
+    pattern: If I were you, I would + V
+    example: If I were you, I would talk to the boss.
+usage:
+  - Điều không có thật bây giờ - If I had a car, I would drive to work (thực tế không có xe).
+  - Điều rất khó xảy ra - If I won a million dollars, I would travel.
+  - Loại 1 (If I have time, I'll ...) là việc có thể xảy ra thật; loại 2 (If I had time, I would
+    ...) là tưởng tượng.
+  - Với be, dùng were cho mọi chủ ngữ. Khi nói thân mật có thể gặp If I was.
+signals:
+  - If I were you
+  - would / 'd / wouldn't
+  - What would you do
+common_mistakes:
+  - wrong: If I would have time, I would help you.
+    right: If I had time, I would help you.
+    why: Vế if dùng quá khứ đơn, không dùng would.
+  - wrong: If I had a car, I will drive to work.
+    right: If I had a car, I would drive to work.
+    why: Tưởng tượng → vế chính dùng would, không dùng will.
+  - wrong: If I am you, I would call her.
+    right: If I were you, I would call her.
+    why: Tôi không thể là bạn → không có thật → were.
+exercises:
+  - type: choice
+    prompt: If I ___ a million dollars, I would buy a house by the sea.
+    options:
+      - have
+      - had
+      - would have
+    correct: 1
+    explain: 'Tưởng tượng → vế if dùng quá khứ đơn: had.'
+  - type: choice
+    prompt: If she lived near the office, she ___ to work.
+    options:
+      - will walk
+      - walked
+      - would walk
+    correct: 2
+    explain: 'Vế chính loại 2: would + V.'
+  - type: choice
+    prompt: If I ___ you, I would see a doctor.
+    options:
+      - am
+      - were
+      - will be
+    correct: 1
+    explain: 'Lời khuyên: If I were you.'
+  - type: gap
+    prompt: What ___ you do if you lost your passport?
+    answer: would
+    explain: 'Câu hỏi loại 2: What would you do if ...?'
+  - type: gap
+    prompt: If he ___ (not / work) at night, he would sleep better.
+    answer: didn't work
+    accept:
+      - did not work
+    explain: "Phủ định trong vế if: didn't + V."
+  - type: order
+    words:
+      - won
+      - do
+      - you
+      - what
+      - you
+      - if
+      - would
+    answer: What would you do if you won?
+    explain: 'Vế chính: would + S + V. Vế if: quá khứ đơn (won).'
+  - type: find_error
+    sentence: If I had more space, I will have a dog.
+    wrong: will
+    right: would
+    explain: Tưởng tượng → would have.
+  - type: find_error
+    sentence: If we would live by the sea, we would swim every day.
+    wrong: would live
+    right: lived
+    explain: Không dùng would trong vế if → lived.
+detect: \b(would|wouldn['’]t|['’]d)\b
+status: draft

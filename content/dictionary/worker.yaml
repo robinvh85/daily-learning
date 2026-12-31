@@ -1,0 +1,13 @@
+lemma: worker
+ipa_us: /ˈwɝːkər/
+cefr: A1
+oxford3000: true
+forms: [workers]
+senses:
+  - key: worker
+    pos: noun
+    vi: nhân viên, công nhân
+    en: a person who works
+    collocations: [a new worker, a factory worker]
+    example: The workers start at seven.
+status: draft

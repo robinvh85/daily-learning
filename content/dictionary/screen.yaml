@@ -1,0 +1,13 @@
+lemma: screen
+ipa_us: /skriːn/
+cefr: A2
+oxford3000: true
+forms: [screens]
+senses:
+  - key: screen
+    pos: noun
+    vi: màn hình
+    en: the flat part of a phone, computer, or TV where you see pictures and words
+    collocations: [a phone screen, on the screen]
+    example: Don’t look at the screen for too long.
+status: draft

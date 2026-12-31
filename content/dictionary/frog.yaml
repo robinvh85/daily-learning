@@ -1,0 +1,13 @@
+lemma: frog
+ipa_us: /frɑːɡ/
+cefr: B1
+oxford3000: false
+forms: [frogs]
+senses:
+  - key: frog
+    pos: noun
+    vi: con ếch
+    en: a small green animal that jumps and lives near water
+    collocations: [a green frog, the sound of frogs]
+    example: We can hear frogs after the rain.
+status: draft

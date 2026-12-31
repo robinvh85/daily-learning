@@ -1,0 +1,13 @@
+lemma: thank goodness
+ipa_us: /ˌθæŋk ˈɡʊdnəs/
+cefr: B1
+oxford3000: false
+is_phrase: true
+senses:
+  - key: thank_goodness
+    pos: phrase
+    vi: may quá, ơn trời
+    en: used to say that you are happy because something bad did not happen
+    collocations: [oh, thank goodness]
+    example: Thank goodness you’re OK!
+status: draft

@@ -1,0 +1,13 @@
+lemma: TV
+ipa_us: /ˌtiːˈviː/
+cefr: A1
+oxford3000: true
+forms: [TVs]
+senses:
+  - key: tv
+    pos: noun
+    vi: ti vi
+    en: television
+    collocations: [watch TV, on TV]
+    example: We don’t watch TV at dinner.
+status: draft

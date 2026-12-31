@@ -1,0 +1,12 @@
+lemma: waste
+ipa_us: /weɪst/
+cefr: B1
+oxford3000: true
+senses:
+  - key: noun
+    pos: noun
+    vi: sự lãng phí (a waste of money = phí tiền)
+    en: a bad use of time, money, or things
+    collocations: [a waste of time, a waste of money]
+    example: That meeting was a waste of time.
+status: draft

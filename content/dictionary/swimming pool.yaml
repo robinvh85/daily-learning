@@ -1,0 +1,14 @@
+lemma: swimming pool
+ipa_us: /ˈswɪmɪŋ puːl/
+cefr: A1
+oxford3000: false
+is_phrase: true
+forms: [swimming pools]
+senses:
+  - key: swimming_pool
+    pos: noun
+    vi: hồ bơi, bể bơi
+    en: a place that is built for people to swim in
+    collocations: [a hotel swimming pool, an outdoor swimming pool]
+    example: The hotel has a swimming pool.
+status: draft

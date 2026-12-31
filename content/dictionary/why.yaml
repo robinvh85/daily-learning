@@ -1,0 +1,12 @@
+lemma: why
+ipa_us: /waɪ/
+cefr: A1
+oxford3000: true
+senses:
+  - key: why
+    pos: adverb
+    vi: tại sao, vì sao
+    en: for what reason
+    collocations: [why not?, that’s why]
+    example: Why are you late?
+status: draft

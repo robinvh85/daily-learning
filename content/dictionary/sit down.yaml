@@ -1,0 +1,14 @@
+lemma: sit down
+ipa_us: /ˌsɪt ˈdaʊn/
+cefr: A1
+oxford3000: false
+is_phrase: true
+forms: [sits down, sat down, sitting down]
+senses:
+  - key: sit_down
+    pos: phrasal verb
+    vi: ngồi xuống
+    en: to move from standing to sitting
+    collocations: [please sit down, sit down at the table]
+    example: Come in and sit down.
+status: draft

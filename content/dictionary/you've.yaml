@@ -1,0 +1,11 @@
+lemma: you've
+ipa_us: /juːv/
+cefr: A1
+oxford3000: false
+senses:
+  - key: you_have
+    pos: contraction
+    vi: bạn đã… (viết tắt của you have)
+    en: short form of “you have”
+    example: You’ve done a great job!
+status: draft

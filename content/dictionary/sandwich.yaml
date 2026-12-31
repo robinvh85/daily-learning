@@ -1,0 +1,13 @@
+lemma: sandwich
+ipa_us: /ˈsænwɪtʃ/
+cefr: A1
+oxford3000: true
+forms: [sandwiches]
+senses:
+  - key: sandwich
+    pos: noun
+    vi: bánh mì kẹp
+    en: two pieces of bread with food between them
+    collocations: [make a sandwich, a chicken sandwich]
+    example: I had a sandwich for lunch.
+status: draft

@@ -1,0 +1,13 @@
+lemma: snack
+ipa_us: /snæk/
+cefr: A2
+oxford3000: false
+forms: [snacks]
+senses:
+  - key: snack
+    pos: noun
+    vi: đồ ăn vặt
+    en: a small amount of food that you eat between meals
+    collocations: [have a snack, buy some snacks]
+    example: I usually have a snack at three o’clock.
+status: draft

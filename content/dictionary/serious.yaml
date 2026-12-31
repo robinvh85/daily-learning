@@ -1,0 +1,18 @@
+lemma: serious
+ipa_us: /ˈsɪriəs/
+cefr: A2
+oxford3000: true
+senses:
+  - key: bad
+    pos: adjective
+    vi: nghiêm trọng, nặng
+    en: bad or dangerous
+    collocations: [a serious problem, not serious]
+    example: It’s only a small cut. It isn’t serious.
+  - key: not_joking
+    pos: adjective
+    vi: nghiêm nghị, nghiêm túc
+    en: (of a person) not laughing or joking much
+    collocations: [a serious person, look serious]
+    example: Our teacher is serious, but she is kind.
+status: draft

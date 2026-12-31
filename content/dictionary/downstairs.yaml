@@ -1,0 +1,12 @@
+lemma: downstairs
+ipa_us: /ˌdaʊnˈsterz/
+cefr: A1
+oxford3000: true
+senses:
+  - key: downstairs
+    pos: adverb
+    vi: xuống dưới nhà, ở tầng dưới
+    en: to or on a lower floor
+    collocations: [go downstairs, wait downstairs]
+    example: I’ll meet you downstairs in five minutes.
+status: draft

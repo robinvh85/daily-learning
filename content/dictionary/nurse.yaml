@@ -1,0 +1,13 @@
+lemma: nurse
+ipa_us: /nɝːs/
+cefr: A1
+oxford3000: true
+forms: [nurses]
+senses:
+  - key: nurse
+    pos: noun
+    vi: y tá, điều dưỡng
+    en: a person who takes care of sick people
+    collocations: [a night nurse, work as a nurse]
+    example: The nurse gave me some water.
+status: draft

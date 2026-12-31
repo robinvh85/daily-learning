@@ -1,0 +1,13 @@
+lemma: boss
+ipa_us: /bɑːs/
+cefr: A2
+oxford3000: true
+forms: [bosses]
+senses:
+  - key: boss
+    pos: noun
+    vi: sếp
+    en: the person who is in charge of you at work
+    collocations: [my boss, a kind boss]
+    example: My boss is on vacation this week.
+status: draft

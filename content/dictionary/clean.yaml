@@ -2,7 +2,7 @@ lemma: clean
 ipa_us: /kliːn/
 cefr: A1
 oxford3000: true
-forms: [cleans, cleaned, cleaning]
+forms: [cleans, cleaned, cleaning, cleaner, cleanest]
 senses:
   - key: verb
     pos: verb
@@ -10,4 +10,10 @@ senses:
     en: to remove dirt from something
     collocations: [clean the house, clean the kitchen]
     example: We clean the house every Saturday morning.
+  - key: adjective
+    pos: adjective
+    vi: sạch, sạch sẽ
+    en: not dirty
+    collocations: [clean water, a clean room]
+    example: The kitchen is very clean.
 status: reviewed

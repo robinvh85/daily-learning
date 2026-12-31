@@ -1,0 +1,13 @@
+lemma: flashlight
+ipa_us: /ˈflæʃlaɪt/
+cefr: B1
+oxford3000: false
+forms: [flashlights]
+senses:
+  - key: flashlight
+    pos: noun
+    vi: đèn pin
+    en: a small electric light that you carry in your hand
+    collocations: [turn on a flashlight, a small flashlight]
+    example: Take a flashlight. It’s dark outside.
+status: draft

@@ -1,0 +1,12 @@
+lemma: terrible
+ipa_us: /ˈterəbl/
+cefr: A1
+oxford3000: true
+senses:
+  - key: terrible
+    pos: adjective
+    vi: kinh khủng, rất tệ
+    en: very bad
+    collocations: [a terrible headache, terrible weather]
+    example: The traffic was terrible this morning.
+status: draft

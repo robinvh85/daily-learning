@@ -1,0 +1,19 @@
+lemma: rich
+ipa_us: /rɪtʃ/
+cefr: A1
+oxford3000: true
+forms: [richer, richest]
+senses:
+  - key: money
+    pos: adjective
+    vi: giàu
+    en: having a lot of money
+    collocations: [a rich man, get rich]
+    example: He isn’t rich, but he is happy.
+  - key: soil
+    pos: adjective
+    vi: (đất) màu mỡ
+    en: (of soil) good for growing plants
+    collocations: [rich soil]
+    example: Vegetables grow well in rich soil.
+status: draft

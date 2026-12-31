@@ -1,0 +1,12 @@
+lemma: empty
+ipa_us: /ˈempti/
+cefr: A2
+oxford3000: true
+senses:
+  - key: empty
+    pos: adjective
+    vi: trống, rỗng; on an empty stomach = lúc bụng đói
+    en: with nothing inside
+    collocations: [an empty box, an empty stomach]
+    example: The fridge is empty.
+status: draft

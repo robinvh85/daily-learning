@@ -1,0 +1,13 @@
+lemma: hate
+ipa_us: /heɪt/
+cefr: A1
+oxford3000: true
+forms: [hates, hated, hating]
+senses:
+  - key: hate
+    pos: verb
+    vi: ghét, rất không thích
+    en: to dislike someone or something very much
+    collocations: [hate shopping, hate the cold]
+    example: I hate getting up early.
+status: draft

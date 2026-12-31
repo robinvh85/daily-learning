@@ -1,0 +1,13 @@
+lemma: eye
+ipa_us: /aɪ/
+cefr: A1
+oxford3000: true
+forms: [eyes]
+senses:
+  - key: eye
+    pos: noun
+    vi: mắt
+    en: one of the two parts of your face that you see with
+    collocations: [close your eyes, brown eyes]
+    example: My eyes feel tired after work.
+status: draft

@@ -10,4 +10,10 @@ senses:
     en: to take liquid into your mouth and swallow it
     collocations: [drink coffee, drink water]
     example: You should drink more water when it’s hot.
+  - key: noun
+    pos: noun
+    vi: đồ uống, thức uống
+    en: something that you drink
+    collocations: [cold drinks, food and drinks]
+    example: Would you like a drink?
 status: reviewed

@@ -1,0 +1,13 @@
+lemma: hurry
+ipa_us: /ˈhɝːi/
+cefr: A2
+oxford3000: true
+forms: [hurries, hurried, hurrying]
+senses:
+  - key: hurry
+    pos: verb
+    vi: vội, làm nhanh lên
+    en: to do something or go somewhere quickly
+    collocations: [hurry up, hurry home]
+    example: We have to hurry, or we’ll miss the bus.
+status: draft

@@ -1,0 +1,13 @@
+lemma: rule
+ipa_us: /ruːl/
+cefr: A1
+oxford3000: true
+forms: [rules]
+senses:
+  - key: rule
+    pos: noun
+    vi: quy tắc, luật lệ
+    en: something that says what you must or must not do
+    collocations: [make a rule, follow the rules]
+    example: 'We have one rule: no phones at dinner.'
+status: draft

@@ -1,0 +1,13 @@
+lemma: filter
+ipa_us: /ˈfɪltər/
+cefr: B2
+oxford3000: false
+forms: [filters]
+senses:
+  - key: filter
+    pos: noun
+    vi: cái lọc; coffee filter = phin cà phê
+    en: a thing with small holes that a liquid goes through
+    collocations: [a coffee filter, a water filter]
+    example: Put the coffee in the filter first.
+status: draft

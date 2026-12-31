@@ -9,4 +9,10 @@ senses:
     en: 'used to ask for something or to ask if you can do something, politely'
     collocations: [could you…?, could I…?]
     example: 'Could you close the door, please?'
+  - key: ability
+    pos: modal verb
+    vi: đã có thể, đã biết (làm gì, trong quá khứ)
+    en: used to say that someone was able to do something in the past
+    collocations: [could swim, could read]
+    example: She could read when she was four.
 status: reviewed

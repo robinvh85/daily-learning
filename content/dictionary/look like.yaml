@@ -1,0 +1,14 @@
+lemma: look like
+ipa_us: /ˈlʊk laɪk/
+cefr: A1
+oxford3000: false
+is_phrase: true
+forms: [looks like, looked like, looking like]
+senses:
+  - key: look_like
+    pos: phrase
+    vi: trông như, trông giống
+    en: to have an appearance similar to; used to ask about appearance
+    collocations: [what does it look like?, look like your mother]
+    example: What does your new house look like?
+status: draft

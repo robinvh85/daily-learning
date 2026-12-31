@@ -1,0 +1,14 @@
+lemma: fall off
+ipa_us: /ˌfɔːl ˈɔːf/
+cefr: B1
+oxford3000: false
+is_phrase: true
+forms: [falls off, fell off, fallen off, falling off]
+senses:
+  - key: fall_off
+    pos: phrasal verb
+    vi: ngã khỏi, rơi khỏi (xe, ghế…)
+    en: to drop to the ground from something
+    collocations: [fall off a bike, fall off a chair]
+    example: She fell off her chair because she was laughing so much.
+status: draft

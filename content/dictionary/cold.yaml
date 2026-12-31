@@ -1,0 +1,13 @@
+lemma: cold
+ipa_us: /koʊld/
+cefr: A1
+oxford3000: true
+forms: [colder, coldest]
+senses:
+  - key: low_temperature
+    pos: adjective
+    vi: lạnh
+    en: having a low temperature
+    collocations: [cold water, get cold]
+    example: It’s very cold this morning.
+status: draft

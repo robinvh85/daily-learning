@@ -1,0 +1,168 @@
+# Listening lesson (day 17). Original dialogue, en-US voices A/B.
+# A = Mai. B = Ben, a friend.
+kind: listening
+level: A2+
+topic: hobbies
+title: Planning a Picnic
+order: 17
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: Ben, are you free on Sunday? Let’s have a picnic by the lake.
+    text_vi: Ben ơi, Chủ nhật cậu rảnh không? Mình đi dã ngoại bên hồ đi.
+  - id: l2
+    speaker: B
+    text_en: Sounds good! But what will we do if it rains?
+    text_vi: Nghe hay đó! Nhưng nếu trời mưa thì mình làm gì?
+  - id: l3
+    speaker: A
+    text_en: If it rains, we’ll go to my place and watch a movie.
+    text_vi: Nếu trời mưa, mình sẽ về nhà tớ xem phim.
+  - id: l4
+    speaker: B
+    text_en: Perfect. Who else is coming?
+    text_vi: Tuyệt. Còn ai đi nữa không?
+  - id: l5
+    speaker: A
+    text_en: I asked Linh and her brother. If they finish work early, they’ll join us.
+    text_vi: Tớ có rủ Linh và anh trai cậu ấy. Nếu họ xong việc sớm, họ sẽ đi cùng mình.
+  - id: l6
+    speaker: B
+    text_en: OK, so maybe four people. What should I bring?
+    text_vi: Được, vậy chắc là bốn người. Tớ nên mang gì?
+  - id: l7
+    speaker: A
+    text_en: Can you make your famous sandwiches?
+    text_vi: Cậu làm món bánh mì kẹp nổi tiếng của cậu được không?
+  - id: l8
+    speaker: B
+    text_en: Sure. If I have time, I’ll bake some cookies, too.
+    text_vi: Được chứ. Nếu có thời gian, tớ sẽ nướng thêm ít bánh quy.
+  - id: l9
+    speaker: A
+    text_en: Great! I’ll bring fruit and cold drinks.
+    text_vi: Tuyệt! Tớ sẽ mang trái cây và nước lạnh.
+  - id: l10
+    speaker: B
+    text_en: How will we get there? By bus?
+    text_vi: Mình đi bằng gì? Xe buýt à?
+  - id: l11
+    speaker: A
+    text_en: If we take the bus, it’ll take an hour. My sister can drive us.
+    text_vi: Nếu đi xe buýt thì mất một tiếng. Chị tớ chở mình đi được.
+  - id: l12
+    speaker: B
+    text_en: That’s nice of her. What time should we meet?
+    text_vi: Chị ấy tốt quá. Mấy giờ mình gặp nhau?
+  - id: l13
+    speaker: A
+    text_en: At nine. If we leave later, we won’t find a good spot under the trees.
+    text_vi: Chín giờ. Nếu đi muộn hơn, mình sẽ không tìm được chỗ đẹp dưới bóng cây.
+  - id: l14
+    speaker: B
+    text_en: You’re right. If I’m late, call me!
+    text_vi: Đúng rồi. Nếu tớ trễ thì gọi tớ nhé!
+  - id: l15
+    speaker: A
+    text_en: Don’t worry, I will.
+    text_vi: Yên tâm, tớ sẽ gọi.
+
+focus_words: [picnic, lake, sandwich, bake, cookie, fruit, spot, famous]
+
+senses:
+  be: linking
+  'be#2': auxiliary # "else is coming?"
+  free: available
+  on: day
+  have: hold
+  'have#2': own # "I have time, I’ll"
+  by: near
+  'by#2': means # "there? By bus?"
+  do: action
+  go: go
+  to: direction
+  watch: look
+  who: question
+  her: her
+  'her#2': object # "of her . What"
+  work: job
+  so: so
+  make: cook
+  time: time
+  too: also
+  drink: noun
+  get: arrive
+  take: transport
+  'take#2': time # "it’ll take an hour."
+  at: time
+  leave: leave
+  right: correct
+  call: phone
+
+ignore: [Ben, Linh]
+
+dictation:
+  - segment: l3
+    before: If it rains, we’ll go to my place and watch a
+    answer: movie
+    after: .
+  - segment: l8
+    before: Sure. If I have time, I’ll bake some
+    answer: cookies
+    after: ', too.'
+  - segment: l13
+    before: At nine. If we leave later, we won’t find a good
+    answer: spot
+    after: under the trees.
+
+questions:
+  - prompt: What will they do if it rains?
+    options:
+      - Meet on another day
+      - Watch a movie at Mai’s place
+      - Go to a café
+    correct: 1
+    feedback_ok: 'Đúng: “If it rains, we’ll go to my place and watch a movie.”'
+    feedback_wrong: Chưa đúng. Nghe lại câu trả lời của Mai về trời mưa.
+    evidence: l3
+  - prompt: How will they get to the lake?
+    options:
+      - By bus
+      - On foot
+      - Mai’s sister will drive them
+    correct: 2
+    feedback_ok: 'Đúng: “My sister can drive us.”'
+    feedback_wrong: Chưa đúng. Đi xe buýt mất một tiếng nên Mai có cách khác. Nghe lại đoạn đó.
+    evidence: l11
+  - prompt: Why do they want to leave at nine?
+    options:
+      - To find a good place under the trees
+      - To meet Linh after work
+      - To buy cold drinks
+    correct: 0
+    feedback_ok: 'Đúng: đi muộn hơn thì không tìm được chỗ đẹp dưới bóng cây.'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn Mai nói về giờ gặp nhau.
+    evidence: l13
+
+grammar:
+  - point: conditionals-zero-first
+    segment: l3
+    match: If it rains … we'll go
+    note: 'Loại 1: If + hiện tại đơn, will + V. Không nói “if it will rain”.'
+  - point: conditionals-zero-first
+    segment: l5
+    match: If they finish … they'll join
+    note: Việc có thể xảy ra vào Chủ nhật.
+  - point: conditionals-zero-first
+    segment: l8
+    match: If I have … I'll bake
+    note: Vế If dùng hiện tại đơn dù nói về tương lai.
+  - point: conditionals-zero-first
+    segment: l11
+    match: If we take … it'll take
+    note: Kết quả nếu chọn đi xe buýt.
+  - point: conditionals-zero-first
+    segment: l13
+    match: If we leave … won't find
+    note: "Phủ định ở vế chính: won't + V."

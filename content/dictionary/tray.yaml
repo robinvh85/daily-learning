@@ -1,0 +1,13 @@
+lemma: tray
+ipa_us: /treɪ/
+cefr: B1
+oxford3000: false
+forms: [trays]
+senses:
+  - key: tray
+    pos: noun
+    vi: cái khay, cái mâm
+    en: a flat thing that you use to carry food and drinks
+    collocations: [carry a tray, a tray of drinks]
+    example: He brought us tea on a tray.
+status: draft

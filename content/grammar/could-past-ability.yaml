@@ -1,0 +1,109 @@
+slug: could-past-ability
+title: could / couldn't – khả năng trong quá khứ
+title_en: could / couldn't for past ability
+level: A2+
+group: modals
+summary: could là quá khứ của can. Dùng could để nói ngày trước biết làm hoặc làm được gì, couldn't
+  để nói không làm được.
+discover:
+  question: Các câu tô đậm nói về bây giờ hay ngày trước? could và couldn't cho biết điều gì về khả
+    năng của người đó?
+  answer: Nói về ngày trước. could + V = đã biết làm, làm được; couldn't + V = không biết làm, không
+    làm được.
+  pinned:
+    - learning-to-swim#p3s4
+    - small-habits-for-better-sleep#p1s3
+    - how-i-learn-english#p1s2
+form:
+  - label: Khẳng định
+    pattern: S + could + V (nguyên mẫu)
+    example: I could swim when I was six.
+  - label: Phủ định
+    pattern: S + couldn't + V
+    example: She couldn't find her keys.
+  - label: Nghi vấn
+    pattern: Could + S + V? - Yes, I could. / No, I couldn't.
+    example: Could you speak English at that age?
+  - label: So với hiện tại
+    pattern: can (bây giờ) · could (ngày trước)
+    example: I couldn't cook then, but I can now.
+usage:
+  - Khả năng chung trong quá khứ - I could draw when I was a child.
+  - couldn't dùng được cho cả khả năng chung lẫn một lần cụ thể - I couldn't open the door.
+  - Làm được một việc trong một lần cụ thể thì thường dùng was able to hoặc quá khứ đơn, ít dùng
+    could - I found my keys, không nói I could find my keys yesterday.
+  - Đừng nhầm với Could you...? để nhờ lịch sự (ngày 7) - câu nhờ nói về hiện tại, không phải quá
+    khứ.
+signals:
+  - when I was a child
+  - at that age
+  - in the past
+  - After three months
+common_mistakes:
+  - wrong: I could to ride a bike.
+    right: I could ride a bike.
+    why: Sau could là động từ nguyên mẫu, không có to.
+  - wrong: I can't sleep last night.
+    right: I couldn't sleep last night.
+    why: last night là quá khứ → couldn't.
+  - wrong: She couldn't found her phone.
+    right: She couldn't find her phone.
+    why: "Sau couldn't là nguyên mẫu: find, không phải found."
+exercises:
+  - type: choice
+    prompt: When I was five, I ___ read, but I couldn't write.
+    options:
+      - can
+      - could
+      - could to
+    correct: 1
+    explain: 'When I was five → quá khứ: could.'
+  - type: choice
+    prompt: It was very noisy, so we ___ hear the teacher.
+    options:
+      - can't
+      - could
+      - couldn't
+    correct: 2
+    explain: Ồn nên không nghe được, chuyện quá khứ → couldn't.
+  - type: gap
+    prompt: My grandfather ___ (speak) three languages when he was young.
+    answer: could speak
+    explain: 'Khả năng trong quá khứ: could + speak.'
+  - type: gap
+    prompt: I ___ (not / sleep) last night because of the heat.
+    answer: couldn't sleep
+    accept:
+      - could not sleep
+    explain: last night → couldn't + V nguyên mẫu.
+  - type: order
+    words:
+      - swim
+      - at
+      - you
+      - age
+      - that
+      - could
+    answer: Could you swim at that age?
+    explain: 'Câu hỏi: Could + chủ ngữ + V.'
+  - type: order
+    words:
+      - bike
+      - ride
+      - a
+      - he
+      - couldn't
+    answer: He couldn't ride a bike.
+    explain: S + couldn't + V.
+  - type: find_error
+    sentence: She could played the piano when she was six.
+    wrong: could played
+    right: could play
+    explain: 'Sau could là động từ nguyên mẫu: play.'
+  - type: find_error
+    sentence: Yesterday I can't open the door.
+    wrong: can't
+    right: couldn't
+    explain: Yesterday → couldn't.
+detect: \b(could|couldn['’]t)\b
+status: draft

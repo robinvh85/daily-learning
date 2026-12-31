@@ -1,0 +1,13 @@
+lemma: sick
+ipa_us: /sɪk/
+cefr: A1
+oxford3000: true
+forms: [sicker, sickest]
+senses:
+  - key: sick
+    pos: adjective
+    vi: ốm, bệnh
+    en: not well
+    collocations: [feel sick, a sick child]
+    example: I was sick, so I stayed in bed.
+status: draft

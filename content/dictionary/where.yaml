@@ -8,4 +8,10 @@ senses:
     vi: 'ở đâu, đâu'
     en: in or to what place
     example: Where can I buy a ticket?
+  - key: relative
+    pos: adverb
+    vi: nơi mà
+    en: used to give more information about a place
+    collocations: [the place where we met, the town where I live]
+    example: This is the house where I grew up.
 status: reviewed

@@ -1,0 +1,13 @@
+lemma: top
+ipa_us: /tɑːp/
+cefr: A2
+oxford3000: true
+forms: [tops]
+senses:
+  - key: highest_part
+    pos: noun
+    vi: đỉnh, mép trên, phần trên cùng
+    en: the highest part of something
+    collocations: [the top of the page, at the top]
+    example: Write your name at the top of the page.
+status: draft

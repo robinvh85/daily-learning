@@ -1,0 +1,156 @@
+# Reading lesson (day 17). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: A2+
+topic: environment
+title: Using Less Plastic
+order: 17
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: Every week, I took out a big bag of trash, and most of it was plastic.
+    text_vi: Tuần nào tôi cũng đem đi đổ một túi rác to, và phần lớn là nhựa.
+  - id: p1s2
+    paragraph: 1
+    text_en: There were water bottles, coffee cups, and a lot of small bags.
+    text_vi: Trong đó có chai nước, ly cà phê và rất nhiều túi nhỏ.
+  - id: p1s3
+    paragraph: 1
+    text_en: Two months ago, I decided to make some changes.
+    text_vi: Hai tháng trước, tôi quyết định thay đổi vài thứ.
+  - id: p2s1
+    paragraph: 2
+    text_en: Now I always carry a water bottle and a cloth bag.
+    text_vi: Giờ tôi luôn mang theo một bình nước và một túi vải.
+  - id: p2s2
+    paragraph: 2
+    text_en: If I go to the market, I put my vegetables in my own bag.
+    text_vi: Nếu đi chợ, tôi bỏ rau vào túi của mình.
+  - id: p2s3
+    paragraph: 2
+    text_en: If I buy coffee, I bring my own cup.
+    text_vi: Nếu mua cà phê, tôi mang theo ly của mình.
+  - id: p2s4
+    paragraph: 2
+    text_en: The coffee shop near my office even gives a small discount if you do this.
+    text_vi: Quán cà phê gần văn phòng tôi còn giảm giá một chút nếu bạn làm vậy.
+  - id: p3s1
+    paragraph: 3
+    text_en: It isn’t always easy.
+    text_vi: Việc này không phải lúc nào cũng dễ.
+  - id: p3s2
+    paragraph: 3
+    text_en: If I forget my bag, I have to carry everything in my hands!
+    text_vi: Nếu quên túi, tôi phải ôm hết mọi thứ trên tay!
+  - id: p3s3
+    paragraph: 3
+    text_en: And when I order food online, it usually comes in plastic boxes.
+    text_vi: Và khi tôi đặt đồ ăn trên mạng, đồ ăn thường được đựng trong hộp nhựa.
+  - id: p4s1
+    paragraph: 4
+    text_en: Still, my trash bag is much smaller now.
+    text_vi: Dù vậy, túi rác của tôi giờ nhỏ hơn nhiều.
+  - id: p4s2
+    paragraph: 4
+    text_en: Next month, I’ll talk to my neighbors about my plan.
+    text_vi: Tháng sau, tôi sẽ nói chuyện với hàng xóm về kế hoạch của mình.
+  - id: p4s3
+    paragraph: 4
+    text_en: If ten families use less plastic, our street will be much cleaner.
+    text_vi: Nếu mười gia đình dùng ít nhựa hơn, con đường chỗ chúng tôi sẽ sạch hơn nhiều.
+  - id: p4s4
+    paragraph: 4
+    text_en: If we start with small things, we won’t feel tired, and we won’t give up.
+    text_vi: Nếu bắt đầu từ những việc nhỏ, chúng tôi sẽ không thấy mệt và sẽ không bỏ cuộc.
+
+focus_words: [trash, plastic, bottle, cloth, neighbor, give up, hand, own]
+
+senses:
+  be: linking
+  to: infinitive
+  'to#2': direction # "go to the market,"
+  'to#3': recipient # "talk to my neighbors"
+  make: create
+  change: noun
+  go: go
+  in: in
+  do: action
+  order: order
+  still: however
+  much: far
+  next: following
+  about: topic
+  plan: noun
+  clean: adjective
+
+ignore: []
+
+questions:
+  - prompt: What was in the writer’s trash bag?
+    options:
+      - Mostly food
+      - Mostly plastic
+      - Mostly paper
+    correct: 1
+    feedback_ok: 'Đúng: “most of it was plastic” (phần lớn là nhựa).'
+    feedback_wrong: Chưa đúng. Đọc câu đầu của đoạn 1.
+    evidence: p1s1
+  - prompt: What happens if you bring your own cup to the coffee shop?
+    options:
+      - You get a free coffee
+      - You pay a little less
+      - You wait longer
+    correct: 1
+    feedback_ok: 'Đúng: quán giảm giá một chút (a small discount).'
+    feedback_wrong: Chưa đúng. Đọc câu cuối của đoạn 2.
+    evidence: p2s4
+  - prompt: When does the writer still get plastic boxes?
+    options:
+      - When ordering food online
+      - When going to the market
+      - When buying coffee
+    correct: 0
+    feedback_ok: 'Đúng: “When I order food online, it usually comes in plastic boxes.”'
+    feedback_wrong: Chưa đúng. Đọc câu cuối của đoạn 3.
+    evidence: p3s3
+  - prompt: In paragraph 4, “give up” means…
+    options:
+      - start something new
+      - pay for something
+      - stop trying
+    correct: 2
+    feedback_ok: 'Đúng: “give up” = bỏ cuộc, không cố nữa.'
+    feedback_wrong: Chưa đúng. Người viết muốn bắt đầu từ việc nhỏ để không thấy mệt và không…
+    evidence: p4s4
+  - prompt: What will the writer do next month?
+    options:
+      - Move to a cleaner street
+      - Talk to the neighbors
+      - Buy a bigger bag
+    correct: 1
+    feedback_ok: 'Đúng: “Next month, I’ll talk to my neighbors about my plan.”'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 4.
+    evidence: p4s2
+
+grammar:
+  - point: conditionals-zero-first
+    segment: p2s2
+    match: If … go … put
+    note: 'Thói quen, lần nào cũng vậy: cả hai vế đều hiện tại đơn (loại 0).'
+  - point: conditionals-zero-first
+    segment: p2s3
+    match: If … buy … bring
+    note: 'Loại 0: If + hiện tại đơn, hiện tại đơn.'
+  - point: conditionals-zero-first
+    segment: p3s2
+    match: If … forget … have to
+    note: Điều luôn xảy ra khi quên túi (loại 0).
+  - point: conditionals-zero-first
+    segment: p4s3
+    match: If … use … will be
+    note: 'Kết quả có thể xảy ra trong tương lai: If + hiện tại đơn, will + V (loại 1).'
+  - point: conditionals-zero-first
+    segment: p4s4
+    match: If … start … won't feel
+    note: "Loại 1 với phủ định: won't + V."

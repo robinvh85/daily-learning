@@ -1,0 +1,13 @@
+lemma: stand
+ipa_us: /stænd/
+cefr: A1
+oxford3000: true
+forms: [stands, stood, standing]
+senses:
+  - key: stand
+    pos: verb
+    vi: đứng
+    en: to be on your feet
+    collocations: [stand at the door, stand in line]
+    example: He was standing near the window.
+status: draft

@@ -1,0 +1,165 @@
+# Listening lesson (day 16). Original dialogue, en-US voices A/B.
+# A = a customer. B = a pharmacist.
+kind: listening
+level: A2+
+topic: health
+title: At the Pharmacy
+order: 16
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: Hi. Can you help me? I have a terrible headache.
+    text_vi: Chào anh. Anh giúp tôi được không? Tôi đau đầu kinh khủng.
+  - id: l2
+    speaker: B
+    text_en: I’m sorry to hear that. When did it start?
+    text_vi: Rất tiếc khi nghe vậy. Chị bắt đầu đau từ lúc nào?
+  - id: l3
+    speaker: A
+    text_en: Yesterday afternoon. I didn’t sleep well last night.
+    text_vi: Chiều hôm qua. Đêm qua tôi ngủ không ngon.
+  - id: l4
+    speaker: B
+    text_en: And do you have a fever?
+    text_vi: Chị có bị sốt nữa không?
+  - id: l5
+    speaker: A
+    text_en: No, I don’t think so. I’m just tired.
+    text_vi: Không, tôi nghĩ là không. Tôi chỉ mệt thôi.
+  - id: l6
+    speaker: B
+    text_en: You can try these pills. You should take one after breakfast and one after dinner.
+    text_vi: Chị có thể thử thuốc này. Chị nên uống một viên sau bữa sáng và một viên sau bữa tối.
+  - id: l7
+    speaker: A
+    text_en: Can I take them before I eat?
+    text_vi: Tôi uống trước khi ăn được không?
+  - id: l8
+    speaker: B
+    text_en: No, you shouldn’t take them on an empty stomach.
+    text_vi: Không, chị không nên uống lúc bụng đói.
+  - id: l9
+    speaker: A
+    text_en: OK. Should I stay home from work tomorrow?
+    text_vi: Vâng. Ngày mai tôi có nên nghỉ làm ở nhà không?
+  - id: l10
+    speaker: B
+    text_en: If you still feel bad, yes. You should rest and drink a lot of water.
+    text_vi: Nếu chị vẫn thấy mệt thì nên. Chị nên nghỉ ngơi và uống nhiều nước.
+  - id: l11
+    speaker: A
+    text_en: What about coffee?
+    text_vi: Còn cà phê thì sao ạ?
+  - id: l12
+    speaker: B
+    text_en: One cup is fine, but you shouldn’t drink it in the evening.
+    text_vi: Một ly thì không sao, nhưng chị không nên uống vào buổi tối.
+  - id: l13
+    speaker: A
+    text_en: I see. And if the headache doesn’t go away?
+    text_vi: Tôi hiểu rồi. Còn nếu vẫn không hết đau đầu thì sao?
+  - id: l14
+    speaker: B
+    text_en: Then you should see a doctor. Don’t wait more than three days.
+    text_vi: Vậy thì chị nên đi khám bác sĩ. Đừng chờ quá ba ngày.
+  - id: l15
+    speaker: A
+    text_en: All right. How much are the pills?
+    text_vi: Được rồi. Thuốc này bao nhiêu tiền?
+  - id: l16
+    speaker: B
+    text_en: They’re six dollars. I hope you feel better soon.
+    text_vi: Sáu đô la. Chúc chị mau khỏe.
+
+focus_words: [headache, pill, empty, stomach, rest, go away, terrible]
+
+senses:
+  have: illness
+  to: infinitive
+  that: that
+  do: auxiliary
+  well: well
+  last: previous
+  so: that
+  take: medicine
+  one: pronoun
+  'one#3': number # "One cup is"
+  on: place
+  stay: remain
+  work: workplace
+  still: continuing
+  drink: drink
+  about: topic
+  be: linking
+  in: time
+  see: understand
+  'see#2': examine # "should see a doctor."
+  then: in_that_case
+
+ignore: []
+
+dictation:
+  - segment: l6
+    before: You can try these pills. You should take one after
+    answer: breakfast
+    after: and one after dinner.
+  - segment: l8
+    before: No, you shouldn’t take them on an empty
+    answer: stomach
+    after: .
+  - segment: l10
+    before: If you still feel bad, yes. You should
+    answer: rest
+    after: and drink a lot of water.
+
+questions:
+  - prompt: When should the customer take the pills?
+    options:
+      - Before meals
+      - After breakfast and after dinner
+      - Only at night
+    correct: 1
+    feedback_ok: 'Đúng: “You should take one after breakfast and one after dinner.”'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn dược sĩ nói về các viên thuốc.
+    evidence: l6
+  - prompt: What does the pharmacist say about coffee?
+    options:
+      - The customer shouldn’t drink any
+      - One cup is fine, but not in the evening
+      - It is good for a headache
+    correct: 1
+    feedback_ok: 'Đúng: “One cup is fine, but you shouldn’t drink it in the evening.”'
+    feedback_wrong: Chưa đúng. Nghe lại câu trả lời sau câu hỏi “What about coffee?”.
+    evidence: l12
+  - prompt: What should the customer do if the headache doesn’t go away?
+    options:
+      - Take more pills
+      - Come back to the pharmacy
+      - See a doctor
+    correct: 2
+    feedback_ok: 'Đúng: “Then you should see a doctor.”'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn cuối.
+    evidence: l14
+
+grammar:
+  - point: should-advice
+    segment: l6
+    match: should take
+    note: 'Lời khuyên: nên uống thuốc lúc nào.'
+  - point: should-advice
+    segment: l8
+    match: shouldn't take
+    note: shouldn't = không nên.
+  - point: should-advice
+    segment: l9
+    match: Should I stay
+    note: 'Câu hỏi: đưa Should lên trước chủ ngữ.'
+  - point: should-advice
+    segment: l12
+    match: shouldn't drink
+    note: Khuyên không nên uống cà phê buổi tối.
+  - point: should-advice
+    segment: l14
+    match: should see
+    note: Lời khuyên cho trường hợp không hết đau.

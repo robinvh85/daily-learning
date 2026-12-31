@@ -1,0 +1,13 @@
+lemma: lonely
+ipa_us: /ˈloʊnli/
+cefr: B1
+oxford3000: true
+forms: [lonelier, loneliest]
+senses:
+  - key: lonely
+    pos: adjective
+    vi: cô đơn
+    en: sad because you have no one to talk to
+    collocations: [feel lonely, a lonely person]
+    example: He felt lonely in the new city.
+status: draft

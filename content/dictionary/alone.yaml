@@ -1,0 +1,12 @@
+lemma: alone
+ipa_us: /əˈloʊn/
+cefr: A2
+oxford3000: true
+senses:
+  - key: alone
+    pos: adverb
+    vi: một mình
+    en: without other people
+    collocations: [live alone, eat alone]
+    example: He lives alone in a small apartment.
+status: draft

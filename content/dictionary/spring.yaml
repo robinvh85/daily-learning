@@ -1,0 +1,12 @@
+lemma: spring
+ipa_us: /sprɪŋ/
+cefr: A1
+oxford3000: true
+senses:
+  - key: season
+    pos: noun
+    vi: mùa xuân
+    en: the season between winter and summer
+    collocations: [in spring, this spring]
+    example: The garden is beautiful in spring.
+status: draft

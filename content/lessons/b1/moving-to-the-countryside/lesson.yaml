@@ -1,0 +1,168 @@
+# Listening lesson (day 23). Original dialogue, en-US voices A/B.
+# A = Julia. B = Peter, an old coworker who moved to the countryside.
+kind: listening
+level: B1
+topic: daily-life
+title: Moving to the Countryside
+order: 23
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: Peter! I almost didn’t recognize you. You look so relaxed.
+    text_vi: Peter! Suýt nữa tôi không nhận ra anh. Trông anh thư thái quá.
+  - id: l2
+    speaker: B
+    text_en: Thanks! I moved to the countryside last year.
+    text_vi: Cảm ơn! Năm ngoái tôi chuyển về quê sống.
+  - id: l3
+    speaker: A
+    text_en: Really? But you used to love the city!
+    text_vi: Thật à? Nhưng anh từng mê thành phố lắm mà!
+  - id: l4
+    speaker: B
+    text_en: I did. I used to go out every night. But I was always tired.
+    text_vi: Đúng vậy. Hồi đó tối nào tôi cũng đi chơi. Nhưng lúc nào tôi cũng mệt.
+  - id: l5
+    speaker: A
+    text_en: I remember. You used to drink five coffees a day.
+    text_vi: Tôi nhớ. Anh từng uống năm ly cà phê một ngày.
+  - id: l6
+    speaker: B
+    text_en: Now I only have one, in my garden, with the birds.
+    text_vi: Giờ tôi chỉ uống một ly, trong vườn, cùng với lũ chim.
+  - id: l7
+    speaker: A
+    text_en: That sounds lovely. What about your job?
+    text_vi: Nghe thích thật. Còn công việc của anh?
+  - id: l8
+    speaker: B
+    text_en: I work from home three days a week. The other days, I grow vegetables.
+    text_vi: Tôi làm ở nhà ba ngày một tuần. Những ngày khác tôi trồng rau.
+  - id: l9
+    speaker: A
+    text_en: You? You didn’t use to like cooking or gardening!
+    text_vi: Anh á? Trước đây anh đâu có thích nấu ăn hay làm vườn!
+  - id: l10
+    speaker: B
+    text_en: I know. My tomatoes died the first time. But I’ve learned a lot.
+    text_vi: Tôi biết. Lần đầu cà chua của tôi chết hết. Nhưng tôi đã học được nhiều.
+  - id: l11
+    speaker: A
+    text_en: Did you use to feel lonely at first?
+    text_vi: Lúc đầu anh có hay thấy cô đơn không?
+  - id: l12
+    speaker: B
+    text_en: Yes, in the first few months. Then I joined a local football team.
+    text_vi: Có, trong mấy tháng đầu. Rồi tôi tham gia một đội bóng địa phương.
+  - id: l13
+    speaker: A
+    text_en: Is there anything you miss?
+    text_vi: Có gì khiến anh nhớ không?
+  - id: l14
+    speaker: B
+    text_en: The street food! I used to eat noodles at midnight.
+    text_vi: Đồ ăn đường phố! Tôi từng ăn mì lúc nửa đêm.
+  - id: l15
+    speaker: A
+    text_en: Well, come and visit. The noodle shop is still open!
+    text_vi: Vậy thì ghé chơi nhé. Tiệm mì vẫn còn mở đó!
+
+focus_words: [recognize, relax, countryside, bird, tomato, lonely, football, die]
+
+senses:
+  so: very
+  to: direction
+  last: previous
+  do: auxiliary
+  be: linking
+  drink: drink
+  have: eat_drink
+  one: pronoun
+  in: in
+  'in#2': time # "Yes, in the first"
+  that: that
+  sound: seem
+  about: topic
+  work: work
+  like: enjoy
+  first: first
+  time: occasion
+  then: then
+  miss: long_for
+  at: time
+  well: interjection
+  visit: verb
+  still: continuing
+  open: business
+
+ignore: [Peter]
+
+dictation:
+  - segment: l1
+    before: Peter! I almost didn’t
+    answer: recognize
+    after: you. You look so relaxed.
+  - segment: l8
+    before: I work from home three days a week. The other days, I grow
+    answer: vegetables
+    after: .
+  - segment: l11
+    before: Did you use to feel
+    answer: lonely
+    after: at first?
+
+questions:
+  - prompt: Why did Peter leave the city?
+    options:
+      - He lost his job
+      - He was always tired
+      - He wanted to play football
+    correct: 1
+    feedback_ok: 'Đúng: tối nào cũng đi chơi và lúc nào cũng mệt.'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn Peter kể về cuộc sống ở thành phố.
+    evidence: l4
+  - prompt: What does Peter do on the days he doesn’t work?
+    options:
+      - He goes back to the city
+      - He cooks for a restaurant
+      - He grows vegetables
+    correct: 2
+    feedback_ok: 'Đúng: “The other days, I grow vegetables.”'
+    feedback_wrong: Chưa đúng. Nghe lại câu trả lời cho “What about your job?”.
+    evidence: l8
+  - prompt: How did Peter stop feeling lonely?
+    options:
+      - He joined a football team
+      - He bought some birds
+      - He visited Julia
+    correct: 0
+    feedback_ok: 'Đúng: “Then I joined a local football team.”'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn Peter nói về mấy tháng đầu.
+    evidence: l12
+
+grammar:
+  - point: used-to
+    segment: l3
+    match: used to love
+    note: Trước đây thích, bây giờ thì khác.
+  - point: used-to
+    segment: l4
+    match: used to go out
+    note: Thói quen trong quá khứ.
+  - point: used-to
+    segment: l5
+    match: used to drink
+    note: Thói quen ngày xưa, bây giờ không còn.
+  - point: used-to
+    segment: l9
+    match: didn't use to like
+    note: "Phủ định: didn't + use to."
+  - point: used-to
+    segment: l11
+    match: Did you use to feel
+    note: 'Câu hỏi: Did + chủ ngữ + use to + V?'
+  - point: used-to
+    segment: l14
+    match: used to eat
+    note: Việc hay làm trước đây.

@@ -1,0 +1,13 @@
+lemma: receive
+ipa_us: /rɪˈsiːv/
+cefr: A2
+oxford3000: true
+forms: [receives, received, receiving]
+senses:
+  - key: receive
+    pos: verb
+    vi: nhận được
+    en: to get something that someone gives or sends you
+    collocations: [receive a letter, receive a gift]
+    example: I received your email this morning.
+status: draft

@@ -1,0 +1,179 @@
+# Reading lesson (day 20). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: A2+
+topic: hobbies
+title: My List of First Times
+order: 20
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: Last year, on my birthday, I made a list with two parts.
+    text_vi: Năm ngoái, vào ngày sinh nhật, tôi lập một danh sách gồm hai phần.
+  - id: p1s2
+    paragraph: 1
+    text_en: The first part was “Things I have done,” and the second was “Things I have never done.”
+    text_vi: Phần đầu là “Những việc tôi đã làm”, phần thứ hai là “Những việc tôi chưa bao giờ làm”.
+  - id: p2s1
+    paragraph: 2
+    text_en: The first part made me happy.
+    text_vi: Phần đầu làm tôi vui.
+  - id: p2s2
+    paragraph: 2
+    text_en: I have visited twelve cities, and I have worked in two countries.
+    text_vi: Tôi đã đến thăm mười hai thành phố, và đã làm việc ở hai nước.
+  - id: p2s3
+    paragraph: 2
+    text_en: I have run a half marathon, and I have cooked dinner for thirty people.
+    text_vi: Tôi đã chạy một cuộc bán marathon, và đã nấu bữa tối cho ba mươi người.
+  - id: p2s4
+    paragraph: 2
+    text_en: I have met a famous singer, too, but she didn’t want to take a photo!
+    text_vi: Tôi còn từng gặp một ca sĩ nổi tiếng, nhưng cô ấy không muốn chụp ảnh!
+  - id: p3s1
+    paragraph: 3
+    text_en: The second part was much longer.
+    text_vi: Phần thứ hai dài hơn nhiều.
+  - id: p3s2
+    paragraph: 3
+    text_en: I have never stayed in a tent, and I have never seen snow.
+    text_vi: Tôi chưa bao giờ ở lều, và chưa bao giờ nhìn thấy tuyết.
+  - id: p3s3
+    paragraph: 3
+    text_en: I have never eaten alone in a nice restaurant.
+    text_vi: Tôi chưa bao giờ đi ăn một mình ở một nhà hàng sang trọng.
+  - id: p3s4
+    paragraph: 3
+    text_en: And I have never sung in front of other people.
+    text_vi: Và tôi chưa bao giờ hát trước mặt người khác.
+  - id: p4s1
+    paragraph: 4
+    text_en: 'So I made a rule: one new thing every month.'
+    text_vi: 'Vì vậy tôi đặt ra một quy tắc: mỗi tháng một điều mới.'
+  - id: p4s2
+    paragraph: 4
+    text_en: In March, I had dinner alone, and it was surprisingly nice.
+    text_vi: Tháng Ba, tôi đi ăn tối một mình, và thật bất ngờ là rất dễ chịu.
+  - id: p4s3
+    paragraph: 4
+    text_en: In April, I sang two songs at a friend’s party.
+    text_vi: Tháng Tư, tôi hát hai bài ở bữa tiệc của một người bạn.
+  - id: p4s4
+    paragraph: 4
+    text_en: My voice was terrible, but everybody clapped.
+    text_vi: Giọng tôi dở tệ, nhưng ai cũng vỗ tay.
+  - id: p5s1
+    paragraph: 5
+    text_en: Have you ever made a list like this?
+    text_vi: Bạn đã bao giờ lập một danh sách như vậy chưa?
+  - id: p5s2
+    paragraph: 5
+    text_en: Try it, and start with something small.
+    text_vi: Hãy thử đi, và bắt đầu từ một việc nhỏ.
+
+focus_words: [list, famous, singer, tent, snow, alone, rule, voice, clap]
+
+senses:
+  last: previous
+  on: day
+  make: create
+  'make#2': cause # "part made me happy."
+  first: first
+  be: linking
+  have: auxiliary
+  'have#12': eat_drink # "I had dinner alone,"
+  do: action
+  second: second
+  visit: verb
+  work: work
+  in: in
+  'in#4': time # "In March, I"
+  'in#5': time # "In April, I"
+  run: move
+  for: purpose
+  too: also
+  to: infinitive
+  take: photo
+  much: far
+  stay: lodge
+  see: see
+  so: so
+  one: number
+  at: place
+  like: similar
+
+ignore: []
+
+questions:
+  - prompt: What is in the second part of the list?
+    options:
+      - Things the writer has done
+      - Things the writer has never done
+      - Things the writer doesn’t like
+    correct: 1
+    feedback_ok: 'Đúng: phần thứ hai là “Things I have never done”.'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 1.
+    evidence: p1s2
+  - prompt: Which of these has the writer done?
+    options:
+      - Stayed in a tent
+      - Seen snow
+      - Worked in two countries
+    correct: 2
+    feedback_ok: 'Đúng: “I have worked in two countries.”'
+    feedback_wrong: Chưa đúng. Đọc lại đoạn 2; đoạn 3 là những việc chưa làm.
+    evidence: p2s2
+  - prompt: What is the writer’s rule?
+    options:
+      - One new thing every month
+      - One new country every year
+      - One party every month
+    correct: 0
+    feedback_ok: 'Đúng: “one new thing every month”.'
+    feedback_wrong: Chưa đúng. Đọc câu đầu của đoạn 4.
+    evidence: p4s1
+  - prompt: How was dinner alone in March?
+    options:
+      - Boring
+      - Too expensive
+      - Better than the writer expected
+    correct: 2
+    feedback_ok: 'Đúng: “surprisingly nice” = dễ chịu hơn mình nghĩ.'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 4, chú ý từ “surprisingly”.
+    evidence: p4s2
+  - prompt: What did people do when the writer sang?
+    options:
+      - They left the party
+      - They clapped
+      - They sang too
+    correct: 1
+    feedback_ok: 'Đúng: “My voice was terrible, but everybody clapped.”'
+    feedback_wrong: Chưa đúng. Đọc câu cuối của đoạn 4.
+    evidence: p4s4
+
+grammar:
+  - point: present-perfect-experience
+    segment: p2s2
+    match: have visited … have worked
+    note: 'Kể trải nghiệm, không nói lúc nào: have + V3.'
+  - point: present-perfect-experience
+    segment: p2s3
+    match: have run … have cooked
+    note: run → run, cook → cooked (V3).
+  - point: present-perfect-experience
+    segment: p3s2
+    match: have never stayed … have never seen
+    note: never đứng giữa have và V3 = chưa bao giờ.
+  - point: present-perfect-experience
+    segment: p3s3
+    match: have never eaten
+    note: eat → eaten.
+  - point: present-perfect-experience
+    segment: p3s4
+    match: have never sung
+    note: sing → sung.
+  - point: present-perfect-experience
+    segment: p5s1
+    match: Have you ever made
+    note: 'Hỏi trải nghiệm: Have you ever + V3?'

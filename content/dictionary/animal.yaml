@@ -1,0 +1,13 @@
+lemma: animal
+ipa_us: /ˈænəməl/
+cefr: A1
+oxford3000: true
+forms: [animals]
+senses:
+  - key: animal
+    pos: noun
+    vi: con vật, động vật
+    en: a living thing such as a dog, a bird, or a fish
+    collocations: [a farm animal, love animals]
+    example: What is your favorite animal?
+status: draft

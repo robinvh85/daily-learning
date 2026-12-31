@@ -86,6 +86,9 @@ senses:
   get: become
   spend: time
   time: time
+  around: approximately
+  drink: drink
+  miss: miss
 
 ignore: []
 

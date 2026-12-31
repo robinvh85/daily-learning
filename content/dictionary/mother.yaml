@@ -1,0 +1,13 @@
+lemma: mother
+ipa_us: /ˈmʌðər/
+cefr: A1
+oxford3000: true
+forms: [mothers]
+senses:
+  - key: mother
+    pos: noun
+    vi: mẹ
+    en: a female parent
+    collocations: [my mother, a new mother]
+    example: My mother makes the best soup.
+status: draft

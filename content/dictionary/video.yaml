@@ -1,0 +1,13 @@
+lemma: video
+ipa_us: /ˈvɪdioʊ/
+cefr: A1
+oxford3000: true
+forms: [videos]
+senses:
+  - key: video
+    pos: noun
+    vi: video, đoạn phim
+    en: moving pictures that you watch on a screen
+    collocations: [watch a video, a short video]
+    example: I learned this recipe from a video.
+status: draft

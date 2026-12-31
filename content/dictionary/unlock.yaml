@@ -1,0 +1,13 @@
+lemma: unlock
+ipa_us: /ʌnˈlɑːk/
+cefr: B1
+oxford3000: false
+forms: [unlocks, unlocked, unlocking]
+senses:
+  - key: unlock
+    pos: verb
+    vi: mở khóa
+    en: to open something with a key or a password
+    collocations: [unlock the door, unlock a phone]
+    example: I forgot how to unlock this phone.
+status: draft

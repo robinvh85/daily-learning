@@ -1,0 +1,13 @@
+lemma: wear
+ipa_us: /wer/
+cefr: A1
+oxford3000: true
+forms: [wears, wore, worn, wearing]
+senses:
+  - key: wear
+    pos: verb
+    vi: mặc, đội, mang (quần áo, mũ, giày)
+    en: to have clothes, shoes, or a hat on your body
+    collocations: [wear a hat, wear shoes]
+    example: He is wearing a black jacket.
+status: draft

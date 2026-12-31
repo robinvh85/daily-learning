@@ -1,0 +1,12 @@
+lemma: damaged
+ipa_us: /ˈdæmɪdʒd/
+cefr: B1
+oxford3000: false
+senses:
+  - key: damaged
+    pos: adjective
+    vi: bị hỏng, bị hư hại
+    en: broken or harmed
+    collocations: [a damaged box, badly damaged]
+    example: The package was damaged, so I sent it back.
+status: draft

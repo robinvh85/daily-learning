@@ -1,0 +1,12 @@
+lemma: black
+ipa_us: /blæk/
+cefr: A1
+oxford3000: true
+senses:
+  - key: black
+    pos: adjective
+    vi: (màu) đen
+    en: having the color of the sky at night
+    collocations: [a black shirt, black coffee]
+    example: She has a black bag.
+status: draft

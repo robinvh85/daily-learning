@@ -1,0 +1,13 @@
+lemma: lake
+ipa_us: /leɪk/
+cefr: A2
+oxford3000: true
+forms: [lakes]
+senses:
+  - key: lake
+    pos: noun
+    vi: hồ
+    en: a large area of water with land around it
+    collocations: [by the lake, swim in the lake]
+    example: We walked around the lake.
+status: draft

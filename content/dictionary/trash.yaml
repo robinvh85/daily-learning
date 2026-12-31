@@ -1,0 +1,12 @@
+lemma: trash
+ipa_us: /træʃ/
+cefr: B1
+oxford3000: false
+senses:
+  - key: trash
+    pos: noun
+    vi: rác
+    en: things that you throw away
+    collocations: [take out the trash, a trash bag]
+    example: Please put your trash in the box.
+status: draft

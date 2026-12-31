@@ -90,6 +90,8 @@ senses:
   then#3: in_that_case # "Then I’ll walk"
   so#3: very # "Thank you so much"
   much: thanks # "Thank you so/very much"
+  could: request
+  close: stop_open
 
 ignore: []
 

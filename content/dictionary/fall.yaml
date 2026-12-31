@@ -1,0 +1,13 @@
+lemma: fall
+ipa_us: /fɔːl/
+cefr: A2
+oxford3000: true
+forms: [falls, fell, fallen, falling]
+senses:
+  - key: go_down
+    pos: verb
+    vi: ngã, rơi
+    en: to go down to the ground suddenly
+    collocations: [fall down, fall on the floor]
+    example: Be careful, or you will fall.
+status: draft

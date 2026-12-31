@@ -1,0 +1,13 @@
+lemma: coat
+ipa_us: /koʊt/
+cefr: A1
+oxford3000: true
+forms: [coats]
+senses:
+  - key: coat
+    pos: noun
+    vi: áo khoác dài, áo choàng ấm
+    en: a warm piece of clothing that you wear over other clothes
+    collocations: [a warm coat, a winter coat]
+    example: Take your coat. It’s cold outside.
+status: draft

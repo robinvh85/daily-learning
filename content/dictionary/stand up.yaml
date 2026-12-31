@@ -1,0 +1,14 @@
+lemma: stand up
+ipa_us: /ˌstænd ˈʌp/
+cefr: A1
+oxford3000: false
+is_phrase: true
+forms: [stands up, stood up, standing up]
+senses:
+  - key: stand_up
+    pos: phrasal verb
+    vi: đứng dậy, đứng lên
+    en: to move from sitting to standing
+    collocations: [stand up slowly, help someone stand up]
+    example: Everyone stood up when she came in.
+status: draft

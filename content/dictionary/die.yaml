@@ -1,0 +1,13 @@
+lemma: die
+ipa_us: /daɪ/
+cefr: A1
+oxford3000: true
+forms: [dies, died, dying]
+senses:
+  - key: die
+    pos: verb
+    vi: chết
+    en: to stop living
+    collocations: [the plant died, die of something]
+    example: My plants died because I forgot to water them.
+status: draft

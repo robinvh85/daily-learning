@@ -1,0 +1,12 @@
+lemma: gardening
+ipa_us: /ˈɡɑːrdnɪŋ/
+cefr: B1
+oxford3000: false
+senses:
+  - key: gardening
+    pos: noun
+    vi: (việc) làm vườn
+    en: the activity of growing plants in a garden
+    collocations: [enjoy gardening, do some gardening]
+    example: Gardening helps me relax.
+status: draft

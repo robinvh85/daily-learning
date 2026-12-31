@@ -1,0 +1,13 @@
+lemma: onion
+ipa_us: /ˈʌnjən/
+cefr: A2
+oxford3000: false
+forms: [onions]
+senses:
+  - key: onion
+    pos: noun
+    vi: hành, củ hành
+    en: a round vegetable with a strong smell and taste
+    collocations: [extra onions, cut an onion]
+    example: I always cry when I cut onions.
+status: draft

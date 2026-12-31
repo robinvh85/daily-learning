@@ -1,0 +1,13 @@
+lemma: good at
+ipa_us: /ˈɡʊd ət/
+cefr: A1
+oxford3000: false
+is_phrase: true
+senses:
+  - key: good_at
+    pos: phrase
+    vi: giỏi (môn gì, việc gì)
+    en: able to do something well
+    collocations: [good at math, good at cooking]
+    example: She is very good at drawing.
+status: draft

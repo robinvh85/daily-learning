@@ -1,0 +1,13 @@
+lemma: tourist
+ipa_us: /ˈtʊrɪst/
+cefr: A1
+oxford3000: true
+forms: [tourists]
+senses:
+  - key: tourist
+    pos: noun
+    vi: khách du lịch, du khách
+    en: a person who visits a place on vacation
+    collocations: [a foreign tourist, tourist area]
+    example: Many tourists visit the old town.
+status: draft

@@ -1,0 +1,173 @@
+# Reading lesson (day 28). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: B1
+topic: travel
+title: If I Had One Free Year
+order: 28
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: When I am on the bus for a long time, I like to play a game in my head.
+    text_vi: Khi ngồi xe buýt lâu, tôi thích chơi một trò trong đầu.
+  - id: p1s2
+    paragraph: 1
+    text_en: 'I ask myself: “What would I do if I had one free year and enough money?”'
+    text_vi: 'Tôi tự hỏi: “Mình sẽ làm gì nếu có một năm rảnh và đủ tiền?”'
+  - id: p2s1
+    paragraph: 2
+    text_en: If I didn’t have to work, I would travel slowly.
+    text_vi: Nếu không phải đi làm, tôi sẽ đi du lịch thật chậm.
+  - id: p2s2
+    paragraph: 2
+    text_en: I wouldn’t visit ten countries in ten days.
+    text_vi: Tôi sẽ không đi mười nước trong mười ngày.
+  - id: p2s3
+    paragraph: 2
+    text_en: I would choose one small town by the sea, and I would stay there for three months.
+    text_vi: Tôi sẽ chọn một thị trấn nhỏ ven biển và ở đó ba tháng.
+  - id: p2s4
+    paragraph: 2
+    text_en: If I lived there, I would learn the names of the fish at the market.
+    text_vi: Nếu sống ở đó, tôi sẽ học tên các loại cá ở chợ.
+  - id: p3s1
+    paragraph: 3
+    text_en: After that, I would go home to my parents.
+    text_vi: Sau đó, tôi sẽ về nhà với bố mẹ.
+  - id: p3s2
+    paragraph: 3
+    text_en: If I were at home every day, I would help my father in the garden.
+    text_vi: Nếu ngày nào cũng ở nhà, tôi sẽ giúp bố làm vườn.
+  - id: p3s3
+    paragraph: 3
+    text_en: I would also write down my grandmother’s recipes, because nobody has done it yet.
+    text_vi: Tôi cũng sẽ ghi lại các công thức nấu ăn của bà, vì chưa ai làm việc đó.
+  - id: p4s1
+    paragraph: 4
+    text_en: Of course, I don’t have a free year.
+    text_vi: Tất nhiên, tôi không có một năm rảnh.
+  - id: p4s2
+    paragraph: 4
+    text_en: I have a job, two cats, and a lot of bills.
+    text_vi: Tôi có công việc, hai con mèo và một đống hóa đơn.
+  - id: p4s3
+    paragraph: 4
+    text_en: But yesterday I noticed something.
+    text_vi: Nhưng hôm qua tôi nhận ra một điều.
+  - id: p4s4
+    paragraph: 4
+    text_en: Some of these dreams don’t need a year.
+    text_vi: Vài ước mơ trong số này không cần đến một năm.
+  - id: p4s5
+    paragraph: 4
+    text_en: I could call my grandmother tonight and ask for one recipe.
+    text_vi: Tối nay tôi có thể gọi cho bà và hỏi một công thức.
+  - id: p5s1
+    paragraph: 5
+    text_en: What would you do if you had one free year?
+    text_vi: Bạn sẽ làm gì nếu có một năm rảnh?
+  - id: p5s2
+    paragraph: 5
+    text_en: And which small part of it could you do this week?
+    text_vi: Và phần nhỏ nào trong đó bạn có thể làm ngay tuần này?
+
+focus_words: [choose, recipe, bill, notice, dream, myself, part, sea]
+
+senses:
+  be: location
+  on: place
+  for: duration
+  time: time
+  like: enjoy
+  to: infinitive
+  'to#2': direction # "home to my parents."
+  in: in
+  'in#2': time # "countries in ten days."
+  do: action
+  have: own
+  'have#2': auxiliary # "nobody has done it"
+  one: number
+  free: available
+  work: work
+  travel: verb
+  visit: verb
+  by: near
+  stay: lodge
+  at: place
+  go: go
+  dream: noun
+  could: ability
+  call: phone
+  which: which
+
+ignore: []
+
+questions:
+  - prompt: When does the writer play this game?
+    options:
+      - Before going to sleep
+      - On the bus
+      - At work
+    correct: 1
+    feedback_ok: 'Đúng: “When I am on the bus for a long time, I like to play a game in my head.”'
+    feedback_wrong: Chưa đúng. Đọc câu đầu của bài.
+    evidence: p1s1
+  - prompt: How would the writer like to travel?
+    options:
+      - Slowly, staying in one place
+      - Quickly, visiting many countries
+      - With a big group
+    correct: 0
+    feedback_ok: 'Đúng: chọn một thị trấn nhỏ và ở đó ba tháng.'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai và thứ ba của đoạn 2.
+    evidence: p2s3
+  - prompt: Why does the writer want to write down the recipes?
+    options:
+      - To sell them
+      - To open a restaurant
+      - Nobody has done it yet
+    correct: 2
+    feedback_ok: 'Đúng: “because nobody has done it yet”.'
+    feedback_wrong: Chưa đúng. Đọc câu cuối của đoạn 3.
+    evidence: p3s3
+  - prompt: Which sentence is true about the writer now?
+    options:
+      - The writer lives by the sea
+      - The writer has a job and two cats
+      - The writer has a free year
+    correct: 1
+    feedback_ok: 'Đúng: đoạn 4 nói về cuộc sống thật của người viết.'
+    feedback_wrong: Chưa đúng. Những câu có “would” chỉ là tưởng tượng. Đọc đoạn 4.
+    evidence: p4s2
+  - prompt: What idea does the writer have at the end?
+    options:
+      - Everyone should stop working
+      - Dreams are a waste of time
+      - We can do small parts of our dreams now
+    correct: 2
+    feedback_ok: 'Đúng: vài ước mơ không cần đến một năm.'
+    feedback_wrong: Chưa đúng. Đọc lại câu “Some of these dreams don’t need a year”.
+    evidence: p4s4
+
+grammar:
+  - point: second-conditional
+    segment: p1s2
+    match: would I do if I had
+    note: 'Tưởng tượng, không có thật ở hiện tại: if + quá khứ đơn, would + V.'
+  - point: second-conditional
+    segment: p2s1
+    match: If I didn't have to … would travel
+    note: 'Thực tế: tôi vẫn phải đi làm.'
+  - point: second-conditional
+    segment: p2s4
+    match: If I lived … would learn
+    note: lived là dạng quá khứ nhưng nói về hiện tại tưởng tượng.
+  - point: second-conditional
+    segment: p3s2
+    match: If I were … would help
+    note: Loại 2 thường dùng were cho mọi chủ ngữ.
+  - point: second-conditional
+    segment: p5s1
+    match: would you do if you had
+    note: 'Câu hỏi: would + chủ ngữ + V.'

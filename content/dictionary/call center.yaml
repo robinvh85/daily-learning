@@ -1,0 +1,14 @@
+lemma: call center
+ipa_us: /ˈkɔːl ˌsentər/
+cefr: B1
+oxford3000: false
+is_phrase: true
+forms: [call centers]
+senses:
+  - key: call_center
+    pos: noun
+    vi: tổng đài (chăm sóc khách hàng)
+    en: an office where people answer calls from customers
+    collocations: [work at a call center]
+    example: She answers the phone at a call center.
+status: draft

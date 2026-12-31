@@ -1,0 +1,12 @@
+lemma: away
+ipa_us: /əˈweɪ/
+cefr: A1
+oxford3000: true
+senses:
+  - key: away
+    pos: adverb
+    vi: xa, cách xa; ra chỗ khác
+    en: at or to a distance from someone or something
+    collocations: [far away, away from home]
+    example: The beach is ten minutes away from here.
+status: draft

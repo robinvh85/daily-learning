@@ -1,0 +1,12 @@
+lemma: snow
+ipa_us: /snoʊ/
+cefr: A1
+oxford3000: true
+senses:
+  - key: noun
+    pos: noun
+    vi: tuyết
+    en: soft white pieces of ice that fall from the sky
+    collocations: [heavy snow, play in the snow]
+    example: There was a lot of snow last winter.
+status: draft

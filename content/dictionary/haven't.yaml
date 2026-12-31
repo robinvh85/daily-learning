@@ -1,0 +1,11 @@
+lemma: haven't
+ipa_us: /ˈhævnt/
+cefr: A1
+oxford3000: false
+senses:
+  - key: have_not
+    pos: contraction
+    vi: chưa, không (viết tắt của have not)
+    en: short form of “have not”
+    example: I haven’t finished my homework yet.
+status: draft

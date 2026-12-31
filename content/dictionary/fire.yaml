@@ -1,0 +1,13 @@
+lemma: fire
+ipa_us: /ˈfaɪər/
+cefr: A1
+oxford3000: true
+forms: [fires]
+senses:
+  - key: fire
+    pos: noun
+    vi: lửa, đống lửa
+    en: the heat and light from something that is burning
+    collocations: [make a fire, sit around the fire]
+    example: We cooked fish on the fire.
+status: draft

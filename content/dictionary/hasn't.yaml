@@ -1,0 +1,11 @@
+lemma: hasn't
+ipa_us: /ˈhæznt/
+cefr: A1
+oxford3000: false
+senses:
+  - key: has_not
+    pos: contraction
+    vi: chưa, không (viết tắt của has not)
+    en: short form of “has not”
+    example: He hasn’t called me yet.
+status: draft

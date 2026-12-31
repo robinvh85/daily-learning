@@ -1,0 +1,13 @@
+lemma: field
+ipa_us: /fiːld/
+cefr: A2
+oxford3000: true
+forms: [fields]
+senses:
+  - key: land
+    pos: noun
+    vi: cánh đồng
+    en: an area of land where plants are grown
+    collocations: [a green field, work in the fields]
+    example: There are cows in the field.
+status: draft

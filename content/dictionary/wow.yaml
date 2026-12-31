@@ -1,0 +1,11 @@
+lemma: wow
+ipa_us: /waʊ/
+cefr: A1
+oxford3000: true
+senses:
+  - key: wow
+    pos: exclamation
+    vi: chà, ồ (thể hiện ngạc nhiên, thích thú)
+    en: used to show that you are surprised or pleased
+    example: Wow! This cake is amazing!
+status: draft

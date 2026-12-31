@@ -1,0 +1,13 @@
+lemma: fruit
+ipa_us: /fruːt/
+cefr: A1
+oxford3000: true
+forms: [fruits]
+senses:
+  - key: fruit
+    pos: noun
+    vi: trái cây, quả
+    en: food such as apples, bananas, and oranges
+    collocations: [fresh fruit, a piece of fruit]
+    example: I eat fruit after every meal.
+status: draft

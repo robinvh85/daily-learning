@@ -1,0 +1,13 @@
+lemma: pour
+ipa_us: /pɔːr/
+cefr: B1
+oxford3000: true
+forms: [pours, poured, pouring]
+senses:
+  - key: pour
+    pos: verb
+    vi: rót, đổ (nước)
+    en: to make a liquid flow out of a container
+    collocations: [pour water, pour some tea]
+    example: He poured the tea into two cups.
+status: draft

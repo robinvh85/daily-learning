@@ -88,6 +88,8 @@ senses:
   get: obtain
   by: means
   too: also
+  sign: write_name
+  free: no_cost
 
 ignore: [Vietnam]
 
@@ -145,3 +147,7 @@ grammar:
     segment: l5
     match: need to see
     note: 'need to + động từ nguyên mẫu: việc cần làm để mở tài khoản.'
+  - point: conditionals-zero-first
+    segment: l9
+    match: free if you keep
+    note: 'Quy định, luôn đúng: loại 0, vế if đứng sau.'

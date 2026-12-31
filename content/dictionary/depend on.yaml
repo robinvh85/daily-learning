@@ -1,0 +1,14 @@
+lemma: depend on
+ipa_us: /dɪˈpend ɑːn/
+cefr: A2
+oxford3000: false
+is_phrase: true
+forms: [depends on, depended on, depending on]
+senses:
+  - key: depend_on
+    pos: phrasal verb
+    vi: tùy thuộc vào, còn tùy
+    en: to change because of something else
+    collocations: [it depends on the weather]
+    example: The price depends on the size.
+status: draft

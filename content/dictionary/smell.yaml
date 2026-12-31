@@ -1,0 +1,13 @@
+lemma: smell
+ipa_us: /smel/
+cefr: A2
+oxford3000: true
+forms: [smells]
+senses:
+  - key: noun
+    pos: noun
+    vi: mùi
+    en: something that you notice with your nose
+    collocations: [a nice smell, the smell of coffee]
+    example: I love the smell of fresh bread.
+status: draft

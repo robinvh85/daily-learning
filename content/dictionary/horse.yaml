@@ -1,0 +1,13 @@
+lemma: horse
+ipa_us: /hɔːrs/
+cefr: A1
+oxford3000: true
+forms: [horses]
+senses:
+  - key: horse
+    pos: noun
+    vi: con ngựa
+    en: a large animal that people can ride
+    collocations: [ride a horse, a white horse]
+    example: She rides her horse every weekend.
+status: draft

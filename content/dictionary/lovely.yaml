@@ -1,0 +1,12 @@
+lemma: lovely
+ipa_us: /ˈlʌvli/
+cefr: A2
+oxford3000: true
+senses:
+  - key: lovely
+    pos: adjective
+    vi: dễ chịu, đẹp, đáng yêu
+    en: very nice or beautiful
+    collocations: [a lovely day, sound lovely]
+    example: What a lovely garden!
+status: draft

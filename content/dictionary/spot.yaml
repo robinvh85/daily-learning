@@ -1,0 +1,13 @@
+lemma: spot
+ipa_us: /spɑːt/
+cefr: B1
+oxford3000: true
+forms: [spots]
+senses:
+  - key: place
+    pos: noun
+    vi: chỗ, địa điểm
+    en: a particular place
+    collocations: [a good spot, a quiet spot]
+    example: This is my favorite spot in the park.
+status: draft

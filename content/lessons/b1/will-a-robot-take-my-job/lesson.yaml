@@ -1,0 +1,177 @@
+# Reading lesson (day 27). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: B1
+topic: technology
+title: Will a Robot Take My Job?
+order: 27
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: I work at a call center, and I answer questions from customers all day.
+    text_vi: Tôi làm ở tổng đài, cả ngày trả lời câu hỏi của khách hàng.
+  - id: p1s2
+    paragraph: 1
+    text_en: Last month, our company started to use a computer program that can answer simple questions.
+    text_vi: Tháng trước, công ty tôi bắt đầu dùng một chương trình máy tính có thể trả lời các câu hỏi đơn giản.
+  - id: p1s3
+    paragraph: 1
+    text_en: Some of my coworkers are worried.
+    text_vi: Một số đồng nghiệp của tôi lo lắng.
+  - id: p1s4
+    paragraph: 1
+    text_en: “We might lose our jobs next year,” one of them said.
+    text_vi: “Sang năm có thể mình sẽ mất việc,” một người nói.
+  - id: p2s1
+    paragraph: 2
+    text_en: They may be right.
+    text_vi: Có thể họ đúng.
+  - id: p2s2
+    paragraph: 2
+    text_en: Computers are fast, they never get tired, and they might become even smarter.
+    text_vi: Máy tính nhanh, không bao giờ mệt, và có thể còn thông minh hơn nữa.
+  - id: p2s3
+    paragraph: 2
+    text_en: But I have also noticed something else.
+    text_vi: Nhưng tôi cũng nhận ra một điều khác.
+  - id: p2s4
+    paragraph: 2
+    text_en: When customers are angry or sad, they don’t want to talk to a machine.
+    text_vi: Khi khách hàng tức giận hay buồn, họ không muốn nói chuyện với máy.
+  - id: p3s1
+    paragraph: 3
+    text_en: So I think that my job may change, but it may not disappear.
+    text_vi: Vì vậy tôi nghĩ công việc của mình có thể sẽ thay đổi, nhưng chưa chắc đã biến mất.
+  - id: p3s2
+    paragraph: 3
+    text_en: The computer might answer the easy questions, and I might have more time for the difficult ones.
+    text_vi: Máy có thể trả lời các câu dễ, còn tôi có thể có nhiều thời gian hơn cho những câu khó.
+  - id: p4s1
+    paragraph: 4
+    text_en: I don’t want to just wait and see.
+    text_vi: Tôi không muốn chỉ ngồi chờ xem sao.
+  - id: p4s2
+    paragraph: 4
+    text_en: This spring, I am taking an evening course about computers.
+    text_vi: Mùa xuân này, tôi đang học một khóa buổi tối về máy tính.
+  - id: p4s3
+    paragraph: 4
+    text_en: It might not be easy, because I was never good at math.
+    text_vi: Có thể sẽ không dễ, vì tôi chưa bao giờ giỏi toán.
+  - id: p4s4
+    paragraph: 4
+    text_en: But if I understand these new tools, I may find an even better job.
+    text_vi: Nhưng nếu hiểu những công cụ mới này, có thể tôi sẽ tìm được một công việc còn tốt hơn.
+  - id: p4s5
+    paragraph: 4
+    text_en: Nobody knows the future, but we can prepare for it.
+    text_vi: Không ai biết trước tương lai, nhưng ta có thể chuẩn bị cho nó.
+
+focus_words: [coworker, notice, machine, disappear, tool, future, prepare, smart]
+
+senses:
+  work: work
+  at: place
+  last: previous
+  to: infinitive
+  'to#3': recipient # "talk to a machine."
+  that: relative
+  'that#2': conjunction # "think that my job"
+  be: linking
+  'be#5': auxiliary # "I am taking an"
+  lose: not_have
+  next: following
+  one: pronoun
+  may: possibility
+  right: correct
+  fast: quick
+  get: become
+  have: auxiliary
+  'have#2': own # "might have more time"
+  so: so
+  change: verb
+  time: time
+  for: purpose
+  see: see
+  take: test
+  about: topic
+
+ignore: []
+
+questions:
+  - prompt: What does the new computer program do?
+    options:
+      - Calls new customers
+      - Answers simple questions
+      - Checks the workers
+    correct: 1
+    feedback_ok: 'Đúng: “a computer program that can answer simple questions”.'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 1.
+    evidence: p1s2
+  - prompt: What has the writer noticed?
+    options:
+      - Computers get tired
+      - Customers never get angry
+      - Sad or angry customers want to talk to a person
+    correct: 2
+    feedback_ok: 'Đúng: “They don’t want to talk to a machine.”'
+    feedback_wrong: Chưa đúng. Đọc câu cuối của đoạn 2.
+    evidence: p2s4
+  - prompt: What does the writer think about the future of this job?
+    options:
+      - It will certainly disappear
+      - It may be different
+      - It will stay the same
+    correct: 1
+    feedback_ok: 'Đúng: “My job may change, but it may not disappear.”'
+    feedback_wrong: Chưa đúng. Đọc câu đầu của đoạn 3.
+    evidence: p3s1
+  - prompt: What is the writer doing this spring?
+    options:
+      - Taking a computer course
+      - Looking for a new company
+      - Teaching math
+    correct: 0
+    feedback_ok: 'Đúng: “I am taking an evening course about computers.”'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 4.
+    evidence: p4s2
+  - prompt: Why might the course be difficult?
+    options:
+      - It is too expensive
+      - It is too far away
+      - The writer was never good at math
+    correct: 2
+    feedback_ok: 'Đúng: “I was never good at math.”'
+    feedback_wrong: Chưa đúng. Đọc câu thứ ba của đoạn 4.
+    evidence: p4s3
+
+grammar:
+  - point: may-might-possibility
+    segment: p1s4
+    match: might lose
+    note: 'might + động từ nguyên mẫu: có thể sẽ (không chắc).'
+  - point: may-might-possibility
+    segment: p2s1
+    match: may be
+    note: may be (hai chữ) = có thể là; khác maybe (một chữ, trạng từ).
+  - point: may-might-possibility
+    segment: p2s2
+    match: might become
+    note: Dự đoán không chắc chắn.
+  - point: may-might-possibility
+    segment: p3s1
+    match: may change … may not disappear
+    note: 'Phủ định: may not + V.'
+  - point: may-might-possibility
+    segment: p3s2
+    match: might answer … might have
+    note: Sau might không có to, không thêm -s.
+  - point: may-might-possibility
+    segment: p4s3
+    match: might not be
+    note: might not = có thể không.
+  - point: may-might-possibility
+    segment: p4s4
+    match: may find
+    note: Khả năng nếu điều kiện xảy ra.

@@ -1,0 +1,13 @@
+lemma: million
+ipa_us: /ˈmɪljən/
+cefr: A1
+oxford3000: true
+forms: [millions]
+senses:
+  - key: million
+    pos: number
+    vi: triệu; millions of = hàng triệu
+    en: the number 1,000,000
+    collocations: [a million dollars, millions of people]
+    example: More than nine million people live in this city.
+status: draft

@@ -1,0 +1,13 @@
+lemma: guest
+ipa_us: /ɡest/
+cefr: A2
+oxford3000: true
+forms: [guests]
+senses:
+  - key: guest
+    pos: noun
+    vi: khách (khách sạn, khách mời)
+    en: a person who stays at a hotel or is invited somewhere
+    collocations: [a hotel guest, invite guests]
+    example: Breakfast is free for guests.
+status: draft

@@ -1,0 +1,13 @@
+lemma: space
+ipa_us: /speɪs/
+cefr: A2
+oxford3000: true
+forms: [spaces]
+senses:
+  - key: room
+    pos: noun
+    vi: chỗ trống, không gian
+    en: an empty area that you can use
+    collocations: [enough space, save space]
+    example: There isn’t much space in my kitchen.
+status: draft

@@ -1,0 +1,13 @@
+lemma: bubble tea
+ipa_us: /ˈbʌbl tiː/
+cefr: B1
+oxford3000: false
+is_phrase: true
+senses:
+  - key: bubble_tea
+    pos: noun
+    vi: trà sữa trân châu
+    en: a sweet milk tea with small soft balls in it
+    collocations: [a cup of bubble tea, a bubble tea shop]
+    example: My sister drinks bubble tea every weekend.
+status: draft

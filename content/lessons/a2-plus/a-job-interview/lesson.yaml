@@ -1,0 +1,160 @@
+# Listening lesson (day 21). Original dialogue, en-US voices A/B.
+# A = Ms. Carter, a hotel manager. B = Tuan, who wants the job.
+kind: listening
+level: A2+
+topic: work
+title: A Job Interview
+order: 21
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: Good morning, Tuan. Please have a seat.
+    text_vi: Chào buổi sáng, Tuấn. Mời em ngồi.
+  - id: l2
+    speaker: B
+    text_en: Good morning. Thank you for your time.
+    text_vi: Chào chị. Cảm ơn chị đã dành thời gian cho em.
+  - id: l3
+    speaker: A
+    text_en: So, how long have you worked in hotels?
+    text_vi: Vậy em làm trong ngành khách sạn bao lâu rồi?
+  - id: l4
+    speaker: B
+    text_en: For four years. I’ve worked at the Green Hotel since 2022.
+    text_vi: Bốn năm ạ. Em làm ở khách sạn Green từ năm 2022.
+  - id: l5
+    speaker: A
+    text_en: And what do you do there?
+    text_vi: Ở đó em làm gì?
+  - id: l6
+    speaker: B
+    text_en: I work at the front desk. I check guests in and answer their questions.
+    text_vi: Em làm ở quầy lễ tân. Em làm thủ tục nhận phòng cho khách và trả lời câu hỏi của họ.
+  - id: l7
+    speaker: A
+    text_en: Your English is very good. How long have you studied it?
+    text_vi: Tiếng Anh của em tốt lắm. Em học bao lâu rồi?
+  - id: l8
+    speaker: B
+    text_en: Since I was ten. I also use it with guests every day.
+    text_vi: Từ lúc em mười tuổi ạ. Em cũng dùng tiếng Anh với khách mỗi ngày.
+  - id: l9
+    speaker: A
+    text_en: Why do you want to leave your job?
+    text_vi: Vì sao em muốn nghỉ công việc hiện tại?
+  - id: l10
+    speaker: B
+    text_en: I like it, but I’ve had the same position for four years. I’m ready to learn more.
+    text_vi: Em thích việc đó, nhưng em làm cùng một vị trí bốn năm rồi. Em sẵn sàng học thêm.
+  - id: l11
+    speaker: A
+    text_en: I understand. Can you work at night?
+    text_vi: Chị hiểu. Em làm ca đêm được không?
+  - id: l12
+    speaker: B
+    text_en: Yes, that’s no problem.
+    text_vi: Dạ được, không vấn đề gì ạ.
+  - id: l13
+    speaker: A
+    text_en: Good. Do you have any questions for me?
+    text_vi: Tốt. Em có câu hỏi nào cho chị không?
+  - id: l14
+    speaker: B
+    text_en: Yes. How long have you been the manager here?
+    text_vi: Dạ có. Chị làm quản lý ở đây bao lâu rồi ạ?
+  - id: l15
+    speaker: A
+    text_en: For eight years. And I started at the front desk, too!
+    text_vi: Tám năm rồi. Và chị cũng bắt đầu từ quầy lễ tân đấy!
+
+focus_words: [guest, front desk, position, ready, manager, how long]
+
+senses:
+  for: duration
+  'for#1': reason # "you for your time."
+  'for#4': purpose # "questions for me?"
+  time: time
+  so: so
+  have: auxiliary
+  'have#3': own # "I’ve had the same"
+  'have#4': own # "you have any questions"
+  work: work
+  in: in
+  at: place
+  'at#3': time # "work at night?"
+  do: auxiliary
+  'do#2': action # "you do there?"
+  be: linking
+  'be#3': location # "you been the manager"
+  to: infinitive
+  leave: quit
+  like: enjoy
+  too: also
+
+ignore: [Tuan, Green Hotel]
+
+dictation:
+  - segment: l6
+    before: I work at the front desk. I check
+    answer: guests
+    after: in and answer their questions.
+  - segment: l10
+    before: I like it, but I’ve had the same
+    answer: position
+    after: for four years. I’m ready to learn more.
+  - segment: l14
+    before: Yes. How long have you been the
+    answer: manager
+    after: here?
+
+questions:
+  - prompt: How long has Tuan worked in hotels?
+    options:
+      - For four years
+      - For eight years
+      - For ten years
+    correct: 0
+    feedback_ok: 'Đúng: “For four years. I’ve worked at the Green Hotel since 2022.”'
+    feedback_wrong: Chưa đúng. Tám năm là của người quản lý. Nghe lại câu trả lời đầu tiên về công việc.
+    evidence: l4
+  - prompt: Why does Tuan want a new job?
+    options:
+      - He doesn’t like the guests
+      - He can’t work at night
+      - He wants to learn more
+    correct: 2
+    feedback_ok: 'Đúng: “I’m ready to learn more.”'
+    feedback_wrong: Chưa đúng. Nghe lại câu trả lời cho “Why do you want to leave your job?”.
+    evidence: l10
+  - prompt: What was the manager’s first job at this hotel?
+    options:
+      - Teaching English
+      - Working at the front desk
+      - Working in the kitchen
+    correct: 1
+    feedback_ok: 'Đúng: “I started at the front desk, too!”'
+    feedback_wrong: Chưa đúng. Nghe lại câu cuối.
+    evidence: l15
+
+grammar:
+  - point: present-perfect-for-since
+    segment: l3
+    match: how long have you worked
+    note: How long + have + chủ ngữ + V3?
+  - point: present-perfect-for-since
+    segment: l4
+    match: I've worked … since 2022
+    note: since + năm bắt đầu.
+  - point: present-perfect-for-since
+    segment: l7
+    match: How long have you studied
+    note: Hỏi khoảng thời gian tính đến bây giờ.
+  - point: present-perfect-for-since
+    segment: l10
+    match: I've had … for four years
+    note: have → had (V3); for + khoảng thời gian.
+  - point: present-perfect-for-since
+    segment: l14
+    match: How long have you been
+    note: be → been.
