@@ -32,6 +32,8 @@ import type {
   SourceLessonDto,
   TodayResponse,
   TodayStepDto,
+  UpdateWordBody,
+  UpdateWordResponse,
   VocabListQuery,
   VocabListResponse,
   VocabStatsResponse,
@@ -60,7 +62,7 @@ import {
 } from './logic/srs';
 import { computeStreak, weekMinutes } from './logic/streak';
 import type { Synthesize } from './tts';
-import type { ProgressDoc, SavedWordDoc, UserStore } from './userStore';
+import type { CustomWord, ProgressDoc, SavedWordDoc, UserStore } from './userStore';
 
 export interface BackendContext {
   content: ContentStore;
@@ -407,30 +409,53 @@ function optionalIpa(value: unknown): string {
   return ipa && `/${requiredText(ipa, 'phiên âm', CUSTOM_WORD_LIMITS.ipaUs)}/`;
 }
 
-/** Add the learner's own word. A dictionary word keeps its IPA and pronunciation. */
-export async function addWord(ctx: BackendContext, body: AddWordBody): Promise<AddWordResponse> {
+/** The meaning keeps its line breaks, unlike the other texts. */
+function requiredMeaning(value: unknown): string {
+  const text = typeof value === 'string' ? value.replace(/\r\n?/g, '\n').trim() : '';
+  const max = CUSTOM_WORD_LIMITS.meaningVi;
+  if (!text) throw badRequest('Hãy nhập nghĩa.');
+  if (text.length > max) throw badRequest(`Rút gọn nghĩa còn tối đa ${max} ký tự.`);
+  return text;
+}
+
+/**
+ * Check a typed word and find the lemma to save it under: the dictionary spelling, else the
+ * spelling of a word already in the book, else as typed. `current` is the lemma being edited.
+ */
+function readCustomWord(
+  index: ContentIndex,
+  store: UserStore,
+  body: AddWordBody,
+  current: string | null,
+): { lemma: string; custom: CustomWord } {
   const typed = requiredText(body.word, 'từ', CUSTOM_WORD_LIMITS.word).replace(/’/g, "'");
   const custom = {
     pos: optionalPos(body.pos),
     ipaUs: optionalIpa(body.ipaUs),
-    meaningVi: requiredText(body.meaningVi, 'nghĩa', CUSTOM_WORD_LIMITS.meaningVi),
+    meaningVi: requiredMeaning(body.meaningVi),
     example: requiredText(body.example, 'câu ví dụ', CUSTOM_WORD_LIMITS.example),
   };
-  const index = await ctx.content.catalog();
   const same = (lemma: string) => lemma.toLowerCase() === typed.toLowerCase();
   const lemma =
     index.wordByLemma.get(typed)?.lemma ??
     index.catalog.words.find((w) => same(w.lemma))?.lemma ??
-    [...ctx.store.words.keys()].find(same) ??
+    [...store.words.keys()].find((l) => l !== current && same(l)) ??
     typed;
-  const existing = ctx.store.words.get(lemma);
+  const existing = lemma === current ? undefined : store.words.get(lemma);
   if (existing && joinSaved(index, existing)) {
     throw new ApiRequestError(409, 'word_exists', `"${lemma}" đã có trong sổ từ.`);
   }
+  return { lemma, custom };
+}
+
+/** Add the learner's own word. A dictionary word keeps its IPA and pronunciation. */
+export async function addWord(ctx: BackendContext, body: AddWordBody): Promise<AddWordResponse> {
+  const index = await ctx.content.catalog();
+  const { lemma, custom } = readCustomWord(index, ctx.store, body, null);
   const t = ctx.now();
   const doc: SavedWordDoc = {
     // A word that left the dictionary keeps its review history.
-    ...(existing ?? { ...newCardColumns(t), createdAt: t }),
+    ...(ctx.store.words.get(lemma) ?? { ...newCardColumns(t), createdAt: t }),
     lemma,
     sense: null,
     sourceLesson: null,
@@ -438,6 +463,22 @@ export async function addWord(ctx: BackendContext, body: AddWordBody): Promise<A
   };
   await ctx.store.saveWord(doc);
   return { wordId: joinSaved(index, doc)!.word.id, lemma };
+}
+
+/** Change a word the learner added, keeping its review history. */
+export async function updateWord(
+  ctx: BackendContext,
+  wordId: number,
+  body: UpdateWordBody,
+): Promise<UpdateWordResponse> {
+  const index = await ctx.content.catalog();
+  const { doc } = savedById(index, ctx.store, wordId);
+  if (!doc.custom) throw badRequest(`Word ${wordId} was not added by the learner`);
+  const { lemma, custom } = readCustomWord(index, ctx.store, body, doc.lemma);
+  const next: SavedWordDoc = { ...doc, lemma, custom };
+  if (lemma === doc.lemma) await ctx.store.saveWord(next);
+  else await ctx.store.renameWord(doc.lemma, next);
+  return { wordId: joinSaved(index, next)!.word.id, lemma };
 }
 
 /** Generate the audio of an added word: its example, and the word unless the dictionary has it. */
@@ -521,6 +562,7 @@ export async function listVocab(
       ipaUs: s.word.ipaUs,
       pos: s.sense?.pos ?? '',
       meaningVi: s.sense?.meaningVi ?? '',
+      custom: s.doc.custom && { ...s.doc.custom },
       status: st,
       sourceLesson: sourceLessonDto(s.sourceLesson),
       due: s.doc.due.toISOString(),

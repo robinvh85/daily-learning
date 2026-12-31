@@ -61,6 +61,7 @@ const book: VocabListResponse = {
       ipaUs: '/x/',
       pos: 'noun',
       meaningVi: 'điều hành',
+      custom: null,
       status: 'learning',
       sourceLesson: null,
       due: '',
@@ -72,6 +73,7 @@ const book: VocabListResponse = {
       ipaUs: '/x/',
       pos: 'noun',
       meaningVi: 'sân ga',
+      custom: null,
       status: 'new',
       sourceLesson: null,
       due: '',
@@ -83,6 +85,7 @@ const book: VocabListResponse = {
       ipaUs: '/x/',
       pos: 'noun',
       meaningVi: 'chủ',
+      custom: null,
       status: 'known',
       sourceLesson: null,
       due: '',
@@ -94,9 +97,10 @@ const book: VocabListResponse = {
 interface Setup {
   due: DueReviewsResponse;
   audioFails?: boolean;
+  words?: VocabListResponse['items'];
 }
 
-function renderPage({ due, audioFails = false }: Setup) {
+function renderPage({ due, audioFails = false, words = book.items }: Setup) {
   const calls: { method: string; url: string; body: unknown }[] = [];
   let current = due;
   const fetchMock = vi.fn((url: string, init?: RequestInit) => {
@@ -108,7 +112,7 @@ function renderPage({ due, audioFails = false }: Setup) {
     if (url.startsWith('/api/vocab?')) {
       const status = new URL(url, 'http://x').searchParams.get('status');
       return json({
-        items: book.items.filter((i) => status === 'all' || i.status === status),
+        items: words.filter((i) => status === 'all' || i.status === status),
       });
     }
     const picked = url.match(/^\/api\/reviews\/card\/(\d+)$/);
@@ -168,6 +172,7 @@ function renderPage({ due, audioFails = false }: Setup) {
           )
         : json({ wordId: 9 });
     }
+    if (url === '/api/vocab/9' && method === 'PUT') return json({ wordId: 9, lemma: body.word });
     if (url.startsWith('/api/vocab/') && method === 'DELETE')
       return json({ wordId: 1, senseId: null, saved: false });
     return Promise.resolve(new Response('{}', { status: 404 }));
@@ -525,6 +530,25 @@ describe('VocabPage accessibility', () => {
 });
 
 describe('adding a word', () => {
+  const custom = {
+    pos: 'adjective',
+    ipaUs: '/rɪˈlʌktənt/',
+    meaningVi: 'miễn cưỡng\nkhông muốn',
+    example: 'She was reluctant to leave.',
+  };
+  const own: VocabListResponse['items'][number] = {
+    wordId: 9,
+    lemma: 'reluctant',
+    ipaUs: custom.ipaUs,
+    pos: custom.pos,
+    meaningVi: custom.meaningVi,
+    custom,
+    status: 'new',
+    sourceLesson: null,
+    due: '',
+    savedAt: '',
+  };
+
   async function addWord() {
     const user = userEvent.setup();
     await user.click(await screen.findByRole('button', { name: 'Thêm từ' }));
@@ -534,7 +558,7 @@ describe('adding a word', () => {
     await user.type(within(form).getByLabelText('Từ'), 'reluctant');
     await user.selectOptions(within(form).getByLabelText(/^Loại từ/), 'adjective');
     await user.type(within(form).getByLabelText(/^Phiên âm/), 'rɪˈlʌktənt');
-    await user.type(within(form).getByLabelText('Nghĩa'), 'miễn cưỡng');
+    await user.type(within(form).getByLabelText('Nghĩa'), 'miễn cưỡng{Enter}không muốn');
     await user.type(within(form).getByLabelText('Câu ví dụ'), 'She was reluctant to leave.');
     await user.click(save);
     return form;
@@ -552,7 +576,7 @@ describe('adding a word', () => {
           word: 'reluctant',
           pos: 'adjective',
           ipaUs: 'rɪˈlʌktənt',
-          meaningVi: 'miễn cưỡng',
+          meaningVi: 'miễn cưỡng\nkhông muốn',
           example: 'She was reluctant to leave.',
         },
       },
@@ -574,5 +598,46 @@ describe('adding a word', () => {
     await waitFor(() =>
       expect(calls.filter((c) => c.url === '/api/vocab/9/audio')).toHaveLength(2),
     );
+  });
+
+  it('opens in a modal that closes, and ignores the card shortcuts meanwhile', async () => {
+    const user = userEvent.setup();
+    renderPage({ due: twoCards });
+    await screen.findByRole('heading', { name: 'run' });
+    await user.click(screen.getByRole('button', { name: 'Thêm từ' }));
+    const dialog = screen.getByRole('dialog', { name: 'Thêm từ' });
+    (document.activeElement as HTMLElement).blur();
+    await user.keyboard(' ');
+    expect(screen.queryByText('nghĩa của run')).toBeNull();
+    await user.click(within(dialog).getByRole('button', { name: 'Đóng' }));
+    expect(screen.queryByRole('dialog')).toBeNull();
+  });
+
+  it('edits only added words, and generates audio only when the word or example changed', async () => {
+    const user = userEvent.setup();
+    const { calls } = renderPage({ due: twoCards, words: [...book.items, own] });
+    const edit = await screen.findByRole('button', { name: 'Sửa reluctant' });
+    expect(screen.queryByRole('button', { name: 'Sửa run' })).toBeNull();
+
+    await user.click(edit);
+    const form = screen.getByRole('form', { name: 'Sửa từ' });
+    expect(within(form).getByLabelText('Từ')).toHaveValue('reluctant');
+    const meaning = within(form).getByLabelText('Nghĩa');
+    expect(meaning).toHaveValue(custom.meaningVi);
+    await user.type(meaning, '{Enter}ngại');
+    await user.click(within(form).getByRole('button', { name: 'Lưu' }));
+    await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull());
+    expect(calls.filter((c) => c.method !== 'GET')).toEqual([
+      {
+        method: 'PUT',
+        url: '/api/vocab/9',
+        body: { word: 'reluctant', ...custom, meaningVi: 'miễn cưỡng\nkhông muốn\nngại' },
+      },
+    ]);
+
+    await user.click(screen.getByRole('button', { name: 'Sửa reluctant' }));
+    await user.type(screen.getByLabelText('Câu ví dụ'), ' Really.');
+    await user.click(screen.getByRole('button', { name: 'Lưu' }));
+    await waitFor(() => expect(calls.some((c) => c.url === '/api/vocab/9/audio')).toBe(true));
   });
 });

@@ -426,15 +426,29 @@ export class UserStore {
     });
   }
 
-  async saveWord(w: SavedWordDoc): Promise<void> {
-    await setDoc(this.ref('words', wordDocId(w.lemma)), {
+  private wordFields(w: SavedWordDoc) {
+    return {
       lemma: w.lemma,
       sense: w.sense,
       sourceLesson: w.sourceLesson,
       ...(w.custom ? { custom: { ...w.custom } } : {}),
       ...cardFields(w),
       createdAt: Timestamp.fromDate(w.createdAt),
-    });
+    };
+  }
+
+  async saveWord(w: SavedWordDoc): Promise<void> {
+    await setDoc(this.ref('words', wordDocId(w.lemma)), this.wordFields(w));
+  }
+
+  /** Save an added word under its new lemma; the audio of the old one goes with it. */
+  async renameWord(oldLemma: string, w: SavedWordDoc): Promise<void> {
+    const batch = writeBatch(this.db);
+    batch.set(this.ref('words', wordDocId(w.lemma)), this.wordFields(w));
+    batch.delete(this.ref('words', wordDocId(oldLemma)));
+    batch.delete(this.ref('wordAudio', wordDocId(oldLemma)));
+    this.forgetAudio(oldLemma);
+    await batch.commit();
   }
 
   async removeWord(lemma: string): Promise<void> {

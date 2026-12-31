@@ -390,6 +390,49 @@ describe('words added by the learner', () => {
     });
   });
 
+  it('edits an added word: line breaks, new audio, and history kept through a rename', async () => {
+    const l = await learner(T0);
+    const texts = withTts(l);
+    const { wordId } = await h.addWord(l.ctx, body);
+    await h.generateWordAudio(l.ctx, wordId);
+    await h.submitReview(l.ctx, wordId, 3);
+    const meaningVi = '1. sự tình cờ\n\n2. may mắn';
+
+    // Same word, other case: not a conflict with itself.
+    const same = await h.updateWord(l.ctx, wordId, {
+      ...body,
+      word: 'Serendipity',
+      meaningVi: ` ${meaningVi.replace(/\n/g, '\r\n')}\n`,
+    });
+    expect(same).toEqual({ wordId, lemma: 'Serendipity' });
+    expect((await h.getReviewCard(l.ctx, wordId)).card).toMatchObject({
+      meaningVi,
+      audioMissing: false,
+    });
+
+    const renamed = await h.updateWord(l.ctx, wordId, { ...body, word: 'serendipity', meaningVi });
+    expect(renamed.lemma).toBe('serendipity');
+    expect(renamed.wordId).not.toBe(wordId);
+    const store = await reopen(l);
+    const { items } = await h.listVocab({ ...l.ctx, store }, {});
+    expect(items).toHaveLength(1);
+    expect(items[0]).toMatchObject({
+      ...renamed,
+      status: 'learning',
+      custom: { pos: '', ipaUs: '', meaningVi, example: body.example },
+    });
+    store.dispose();
+    expect((await h.getReviewCard(l.ctx, renamed.wordId)).card.audioMissing).toBe(true);
+    await h.generateWordAudio(l.ctx, renamed.wordId);
+    expect(texts.slice(2)).toEqual(['serendipity', body.example]);
+
+    // Another word of the book, and a word that was not added by the learner.
+    await h.saveWord(l.ctx, wordOf('account').id, {});
+    await expectStatus(h.updateWord(l.ctx, renamed.wordId, { ...body, word: 'Account' }), 409);
+    await expectStatus(h.updateWord(l.ctx, wordOf('account').id, body), 400);
+    await expectStatus(h.updateWord(l.ctx, wordId, body), 404);
+  });
+
   it('keeps the word when audio fails, and rejects missing texts', async () => {
     const l = await learner(T0);
     await expectStatus(h.addWord(l.ctx, { ...body, example: '  ' }), 400);

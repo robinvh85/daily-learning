@@ -140,6 +140,8 @@ export function VocabPage() {
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.repeat) return;
+      // A modal is open: the card behind it must not react.
+      if (document.querySelector('dialog[open]')) return;
       const target = e.target instanceof Element ? e.target : null;
       if (isEditable(target) || target?.closest('[data-card-keys="off"]')) return;
       const k = keys.current;
@@ -357,7 +359,8 @@ export function VocabPage() {
           <WordBook
             currentId={card?.wordId ?? null}
             onPick={pick}
-            onAdded={(wordId) => audio.mutate(wordId)}
+            onAudioNeeded={(wordId) => audio.mutate(wordId)}
+            onEdited={(oldId, wordId) => setPickedId((id) => (id === oldId ? wordId : id))}
             audio={{ wordId: audio.variables, status: audio.status, error: audio.error }}
             onRemoved={(wordId) => setPickedId((id) => (id === wordId ? null : id))}
           />

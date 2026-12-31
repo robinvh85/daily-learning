@@ -104,6 +104,10 @@
 }
 
 .meaning {
+  /* Line breaks as typed, lines aligned like in the form. */
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  text-align: start;
   font-size: 22px;
   font-weight: 700;
 }

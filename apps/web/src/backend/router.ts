@@ -9,6 +9,7 @@ import type {
   ProgressBody,
   ReviewBody,
   SaveWordBody,
+  UpdateWordBody,
   VocabListQuery,
 } from '@daily-learning/shared/api';
 import type { LessonKind, LessonLevel } from '@daily-learning/shared';
@@ -98,6 +99,11 @@ const routes: [method: string, pattern: RegExp, handler: Handler][] = [
     'POST',
     /^\/vocab\/(\d+)$/,
     async (m, _q, b, d) => h.saveWord(await d.context(), id(m[1]), (b ?? {}) as SaveWordBody),
+  ],
+  [
+    'PUT',
+    /^\/vocab\/(\d+)$/,
+    async (m, _q, b, d) => h.updateWord(await d.context(), id(m[1]), body<UpdateWordBody>(b)),
   ],
   ['DELETE', /^\/vocab\/(\d+)$/, async (m, _q, _b, d) => h.removeWord(await d.context(), id(m[1]))],
 

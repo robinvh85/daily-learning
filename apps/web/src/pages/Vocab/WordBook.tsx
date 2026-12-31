@@ -1,6 +1,6 @@
 /**
  * "Sổ từ của tôi": saved words filtered by source and status, with remove + confirm. Clicking a
- * word puts it on the review card, due or not.
+ * word puts it on the review card, due or not. Words the learner added can be edited.
  */
 import {
   VOCAB_STATUS_LABELS,
@@ -8,10 +8,12 @@ import {
   type VocabSource,
   type VocabStatus,
 } from '@daily-learning/shared';
+import type { VocabItemDto } from '@daily-learning/shared/api';
 import { useState } from 'react';
 import { useRemoveWord, useVocabList } from '../../api/hooks';
+import { PenIcon } from '../../components/Icons';
 import { PosTag } from '../../components/PosTag/PosTag';
-import { AddWordForm, type AddWordFormProps } from './AddWordForm';
+import { WordDialog, type WordDialogProps } from './WordDialog';
 import styles from './VocabPage.module.css';
 
 const SOURCES: { value: VocabSource | 'all'; label: string }[] = [
@@ -26,16 +28,28 @@ export interface WordBookProps {
   /** Review this word now. */
   onPick: (wordId: number) => void;
   onRemoved: (wordId: number) => void;
-  /** A word was added: generate its audio. */
-  onAdded: AddWordFormProps['onAdded'];
-  audio: AddWordFormProps['audio'];
+  /** A word was edited; its id changes with the word itself. */
+  onEdited: (oldId: number, wordId: number) => void;
+  /** A word was added, or its word or example changed: generate its audio. */
+  onAudioNeeded: (wordId: number) => void;
+  audio: WordDialogProps['audio'];
 }
 
-export function WordBook({ currentId, onPick, onRemoved, onAdded, audio }: WordBookProps) {
+export function WordBook({
+  currentId,
+  onPick,
+  onRemoved,
+  onEdited,
+  onAudioNeeded,
+  audio,
+}: WordBookProps) {
   const [source, setSource] = useState<VocabSource | 'all'>('all');
   const [status, setStatus] = useState<VocabStatus | 'all'>('all');
   const [confirmId, setConfirmId] = useState<number | null>(null);
-  const [adding, setAdding] = useState(false);
+  /** The open dialog: a new word, or the word being edited. */
+  const [dialog, setDialog] = useState<'add' | VocabItemDto | null>(null);
+  /** Last edited word whose audio is generated again. */
+  const [editedId, setEditedId] = useState<number | null>(null);
   const list = useVocabList({ source, status });
   const remove = useRemoveWord();
 
@@ -48,13 +62,31 @@ export function WordBook({ currentId, onPick, onRemoved, onAdded, audio }: WordB
         <button
           type="button"
           className={styles.textButton}
-          aria-expanded={adding}
-          onClick={() => setAdding(!adding)}
+          aria-haspopup="dialog"
+          onClick={() => setDialog('add')}
         >
-          {adding ? 'Đóng' : 'Thêm từ'}
+          Thêm từ
         </button>
       </div>
-      {adding && <AddWordForm onAdded={onAdded} audio={audio} />}
+      {dialog && (
+        <WordDialog
+          item={dialog === 'add' ? null : dialog}
+          audio={audio}
+          onClose={() => setDialog(null)}
+          onSaved={(wordId, audioChanged) => {
+            if (dialog !== 'add') {
+              onEdited(dialog.wordId, wordId);
+              setEditedId(wordId);
+            }
+            if (audioChanged) onAudioNeeded(wordId);
+          }}
+        />
+      )}
+      {!dialog && audio.status === 'error' && audio.wordId === editedId && (
+        <p role="alert" className={styles.error}>
+          {audio.error?.message}
+        </p>
+      )}
       <div role="group" aria-label="Lọc theo nguồn" className={styles.chips}>
         {SOURCES.map((s) => (
           <button
@@ -156,6 +188,17 @@ export function WordBook({ currentId, onPick, onRemoved, onAdded, audio }: WordB
                   <span className={styles.badge} data-status={it.status}>
                     {VOCAB_STATUS_LABELS[it.status]}
                   </span>
+                  {it.custom && (
+                    <button
+                      type="button"
+                      className={styles.edit}
+                      aria-label={`Sửa ${it.lemma}`}
+                      aria-haspopup="dialog"
+                      onClick={() => setDialog(it)}
+                    >
+                      <PenIcon size={18} />
+                    </button>
+                  )}
                   <button
                     type="button"
                     className={styles.remove}

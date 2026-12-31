@@ -33,6 +33,8 @@ import type {
   VocabListQuery,
   VocabListResponse,
   VocabStatsResponse,
+  UpdateWordBody,
+  UpdateWordResponse,
 } from '@daily-learning/shared/api';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { api } from './client';
@@ -200,6 +202,16 @@ export function useAddWord() {
   const qc = useQueryClient();
   return useMutation({
     mutationFn: (body: AddWordBody) => api<AddWordResponse>('/vocab', { method: 'POST', body }),
+    onSettled: () => invalidateVocab(qc),
+  });
+}
+
+/** Change a word the learner added. */
+export function useUpdateWord() {
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: ({ wordId, body }: { wordId: number; body: UpdateWordBody }) =>
+      api<UpdateWordResponse>(`/vocab/${wordId}`, { method: 'PUT', body }),
     onSettled: () => invalidateVocab(qc),
   });
 }

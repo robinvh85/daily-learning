@@ -238,6 +238,7 @@ export interface AddWordBody {
   pos?: string;
   /** With or without slashes; empty or missing when unknown. A dictionary word keeps its own. */
   ipaUs?: string;
+  /** May have several lines. */
   meaningVi: string;
   example: string;
 }
@@ -247,6 +248,13 @@ export interface AddWordResponse {
   /** The word as saved (dictionary spelling when it is a dictionary word). */
   lemma: string;
 }
+
+/**
+ * `PUT /api/vocab/:wordId`: change a word the learner added. The review history stays, also when
+ * the word itself changes; `wordId` in the response is then a new one.
+ */
+export type UpdateWordBody = AddWordBody;
+export type UpdateWordResponse = AddWordResponse;
 
 /** `POST /api/vocab/:wordId/audio`: generate the audio of a word added with `POST /api/vocab`. */
 export interface GenerateAudioResponse {
@@ -282,6 +290,8 @@ export interface VocabItemDto {
   pos: string;
   /** Vietnamese meaning of the saved sense (first sense when none was saved). */
   meaningVi: string;
+  /** What the learner typed, for a word they added (only these can be edited); else null. */
+  custom: { pos: string; ipaUs: string; meaningVi: string; example: string } | null;
   status: VocabStatus;
   sourceLesson: SourceLessonDto | null;
   /** Next review (ISO 8601). */
