@@ -16,4 +16,10 @@ senses:
     en: to stop something bad from happening to someone or something
     collocations: [save a life, save the day]
     example: The doctor saved his life.
+  - key: keep_for
+    pos: verb
+    vi: chừa, để dành (cho ai)
+    en: to keep something for someone to use later
+    collocations: [save me a seat, save some cake]
+    example: Save me a piece of cake!
 status: reviewed

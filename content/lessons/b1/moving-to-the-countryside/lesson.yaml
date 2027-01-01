@@ -95,6 +95,7 @@ senses:
   visit: verb
   still: continuing
   open: business
+  die: die
 
 ignore: [Peter]
 

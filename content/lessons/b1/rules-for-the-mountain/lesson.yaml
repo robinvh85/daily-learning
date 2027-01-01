@@ -1,0 +1,175 @@
+# Reading lesson (day 42). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: B1
+topic: travel
+title: Rules for the Mountain
+order: 42
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: Every October, my uncle takes a group of beginners up a mountain in the north.
+    text_vi: Cứ tháng Mười, chú tôi lại dẫn một nhóm người mới leo lên một ngọn núi ở miền Bắc.
+  - id: p1s2
+    paragraph: 1
+    text_en: He has done it for twenty years, and he has never lost anyone.
+    text_vi: Chú làm việc này hai mươi năm rồi, và chưa từng để lạc ai.
+  - id: p1s3
+    paragraph: 1
+    text_en: “The mountain is kind as long as you respect it,” he always says.
+    text_vi: “Núi hiền miễn là mình tôn trọng nó,” chú luôn nói.
+  - id: p2s1
+    paragraph: 2
+    text_en: Before the trip, he checks every backpack.
+    text_vi: Trước chuyến đi, chú kiểm tra từng chiếc ba lô.
+  - id: p2s2
+    paragraph: 2
+    text_en: You must bring a raincoat in case it rains, and a whistle in case you get lost.
+    text_vi: Phải mang áo mưa phòng khi trời mưa, và còi phòng khi bị lạc.
+  - id: p2s3
+    paragraph: 2
+    text_en: He also carries dry socks in case someone falls into a river.
+    text_vi: Chú còn mang tất khô phòng khi có người ngã xuống suối.
+  - id: p2s4
+    paragraph: 2
+    text_en: Someone always does.
+    text_vi: Mà lúc nào cũng có người ngã.
+  - id: p3s1
+    paragraph: 3
+    text_en: On the path, his rules are strict.
+    text_vi: Trên đường đi, quy tắc của chú rất nghiêm.
+  - id: p3s2
+    paragraph: 3
+    text_en: Nobody leaves the path unless he says it is safe.
+    text_vi: Không ai rời lối mòn trừ khi chú nói là an toàn.
+  - id: p3s3
+    paragraph: 3
+    text_en: You can take photos as long as you don’t stand near the edge.
+    text_vi: Được chụp ảnh miễn là không đứng gần mép vực.
+  - id: p4s1
+    paragraph: 4
+    text_en: Last year, a young man didn’t want to listen.
+    text_vi: Năm ngoái, có một cậu thanh niên không chịu nghe.
+  - id: p4s2
+    paragraph: 4
+    text_en: “I won’t need a jacket unless there is snow,” he said.
+    text_vi: “Cháu không cần áo khoác trừ khi có tuyết,” cậu nói.
+  - id: p4s3
+    paragraph: 4
+    text_en: At the top, the wind was so cold that he couldn’t feel his hands.
+    text_vi: Lên đến đỉnh, gió lạnh đến mức cậu không còn cảm giác ở tay.
+  - id: p4s4
+    paragraph: 4
+    text_en: My uncle smiled, opened his backpack, and gave him a second jacket.
+    text_vi: Chú tôi mỉm cười, mở ba lô, và đưa cho cậu chiếc áo khoác thứ hai.
+  - id: p5s1
+    paragraph: 5
+    text_en: “I always carry one in case someone doesn’t believe me,” he said.
+    text_vi: “Chú luôn mang thêm một cái phòng khi có người không tin chú,” chú nói.
+
+focus_words: [beginner, respect, in case, whistle, path, strict, unless, edge, wind, jacket]
+
+senses:
+  take: transport
+  'take#2': photo
+  in: in
+  have: auxiliary
+  do: action
+  'do#2': auxiliary
+  for: duration
+  lose: lost
+  'lose#1': not_have
+  be: linking
+  kind: kind
+  'as long as': condition
+  must: obligation
+  get: become
+  dry: not_wet
+  into: inside
+  on: place
+  leave: leave
+  last: previous
+  to: infinitive
+  at: place
+  so: degree
+  that: conjunction
+  open: thing
+  second: second
+  one: pronoun
+
+ignore: []
+
+questions:
+  - prompt: What does the writer’s uncle do every October?
+    options:
+      - He climbs alone
+      - He takes new climbers up a mountain
+      - He sells backpacks
+    correct: 1
+    feedback_ok: 'Đúng: chú dẫn một nhóm người mới leo núi.'
+    feedback_wrong: Chưa đúng. Đọc câu đầu tiên.
+    evidence: p1s1
+  - prompt: Why must people bring a whistle?
+    options:
+      - To play music
+      - To start the trip
+      - To use if they get lost
+    correct: 2
+    feedback_ok: 'Đúng: “a whistle in case you get lost”.'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 2.
+    evidence: p2s2
+  - prompt: When can people leave the path?
+    options:
+      - Only when the uncle says it is safe
+      - When they are tired
+      - When they want to take photos
+    correct: 0
+    feedback_ok: 'Đúng: “Nobody leaves the path unless he says it is safe.”'
+    feedback_wrong: Chưa đúng. Đọc đoạn 3.
+    evidence: p3s2
+  - prompt: What mistake did the young man make?
+    options:
+      - He lost his backpack
+      - He didn’t bring a jacket
+      - He stood near the edge
+    correct: 1
+    feedback_ok: 'Đúng: cậu nghĩ không có tuyết thì không cần áo khoác.'
+    feedback_wrong: Chưa đúng. Đọc đoạn 4.
+    evidence: p4s2
+  - prompt: What does the last sentence tell us about the uncle?
+    options:
+      - He is angry
+      - He is always cold
+      - He is ready for people who don’t listen
+    correct: 2
+    feedback_ok: 'Đúng: chú luôn mang thêm áo vì biết sẽ có người không tin.'
+    feedback_wrong: Chưa đúng. Đọc lại câu cuối.
+    evidence: p5s1
+
+grammar:
+  - point: unless-as-long-as-in-case
+    segment: p1s3
+    match: as long as you respect
+    note: 'as long as + hiện tại đơn: miễn là.'
+  - point: unless-as-long-as-in-case
+    segment: p2s2
+    match: in case it rains … in case you get
+    note: in case + hiện tại đơn, không dùng will.
+  - point: unless-as-long-as-in-case
+    segment: p2s3
+    match: in case someone falls
+  - point: unless-as-long-as-in-case
+    segment: p3s2
+    match: unless he says
+    note: unless = if he doesn't say.
+  - point: unless-as-long-as-in-case
+    segment: p3s3
+    match: as long as you don't
+  - point: unless-as-long-as-in-case
+    segment: p4s2
+    match: unless there is
+    note: unless there is snow = if there isn't any snow.
+  - point: unless-as-long-as-in-case
+    segment: p5s1
+    match: in case someone doesn't

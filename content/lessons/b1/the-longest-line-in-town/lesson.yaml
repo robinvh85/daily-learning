@@ -1,0 +1,185 @@
+# Reading lesson (day 33). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: B1
+topic: food
+title: The Longest Line in Town
+order: 33
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: 'There is a tiny bakery on my street that sells only one thing: egg tarts.'
+    text_vi: 'Phố tôi có một tiệm bánh bé xíu chỉ bán đúng một món: bánh tart trứng.'
+  - id: p1s2
+    paragraph: 1
+    text_en: The shop is so small that only three people can stand inside.
+    text_vi: Tiệm nhỏ đến mức chỉ ba người đứng được bên trong.
+  - id: p1s3
+    paragraph: 1
+    text_en: But on Saturdays, the line is so long that it goes around the corner.
+    text_vi: Nhưng vào thứ Bảy, hàng người dài đến mức vòng qua cả góc phố.
+  - id: p2s1
+    paragraph: 2
+    text_en: Last month, I finally decided to try it.
+    text_vi: Tháng trước, cuối cùng tôi cũng quyết định ăn thử.
+  - id: p2s2
+    paragraph: 2
+    text_en: I got there at seven, and there were already forty people in front of me.
+    text_vi: Tôi đến lúc bảy giờ, và trước tôi đã có bốn mươi người.
+  - id: p2s3
+    paragraph: 2
+    text_en: It was such a cold morning that I could see my breath.
+    text_vi: Sáng hôm đó lạnh đến mức tôi nhìn thấy cả hơi thở của mình.
+  - id: p2s4
+    paragraph: 2
+    text_en: I almost went home.
+    text_vi: Tôi suýt bỏ về.
+  - id: p3s1
+    paragraph: 3
+    text_en: Then the woman behind me offered me some hot tea.
+    text_vi: Rồi người phụ nữ đứng sau mời tôi ít trà nóng.
+  - id: p3s2
+    paragraph: 3
+    text_en: Her name was Hoa, and she came every week.
+    text_vi: Chị tên Hoa, và tuần nào chị cũng đến.
+  - id: p3s3
+    paragraph: 3
+    text_en: She told such good stories that I forgot how cold it was.
+    text_vi: Chị kể chuyện hay đến mức tôi quên cả lạnh.
+  - id: p3s4
+    paragraph: 3
+    text_en: We talked so much that we didn’t notice the time.
+    text_vi: Chúng tôi nói chuyện nhiều đến mức không để ý giờ giấc.
+  - id: p4s1
+    paragraph: 4
+    text_en: An hour later, I had a warm box in my hands.
+    text_vi: Một tiếng sau, tôi cầm trên tay một hộp bánh ấm.
+  - id: p4s2
+    paragraph: 4
+    text_en: The tarts smelled so good that I opened the box on the street.
+    text_vi: Bánh thơm đến mức tôi mở hộp ngay trên phố.
+  - id: p4s3
+    paragraph: 4
+    text_en: They were sweet, soft, and still hot.
+    text_vi: Bánh ngọt, mềm và vẫn còn nóng.
+  - id: p5s1
+    paragraph: 5
+    text_en: Honestly, I have eaten better cakes.
+    text_vi: Thật lòng mà nói, tôi từng ăn bánh ngon hơn.
+  - id: p5s2
+    paragraph: 5
+    text_en: But it was such a nice hour that I went back the next Saturday.
+    text_vi: Nhưng một tiếng đó dễ chịu đến mức thứ Bảy tuần sau tôi lại đến.
+  - id: p5s3
+    paragraph: 5
+    text_en: This time, I brought the tea.
+    text_vi: Lần này, tôi là người mang trà.
+
+focus_words: [tiny, bakery, line, corner, breath, offer, notice, soft, honestly]
+
+senses:
+  on: place
+  'on#2': day
+  that: conjunction
+  'that#1': relative
+  one: number
+  be: linking
+  so: degree
+  go: go
+  around: surround
+  last: previous
+  finally: at_last
+  to: infinitive
+  get: arrive
+  at: time
+  could: ability
+  see: see
+  then: then
+  her: her
+  much: amount
+  time: time
+  'time#2': occasion
+  have: own
+  'have#2': auxiliary
+  in: in
+  smell: verb
+  open: thing
+  still: continuing
+  next: following
+
+ignore: [Hoa]
+
+questions:
+  - prompt: What is special about the bakery?
+    options:
+      - It is open all night
+      - It sells only one thing
+      - It has many tables
+    correct: 1
+    feedback_ok: 'Đúng: tiệm chỉ bán bánh tart trứng.'
+    feedback_wrong: Chưa đúng. Đọc câu đầu tiên.
+    evidence: p1s1
+  - prompt: Why did the writer almost go home?
+    options:
+      - The bakery was closed
+      - The cakes were too expensive
+      - It was cold, and the line was long
+    correct: 2
+    feedback_ok: 'Đúng: trời lạnh và phía trước có bốn mươi người.'
+    feedback_wrong: Chưa đúng. Đọc đoạn 2.
+    evidence: p2s3
+  - prompt: What made the wait easier?
+    options:
+      - Talking with Hoa
+      - Listening to music
+      - Reading a book
+    correct: 0
+    feedback_ok: 'Đúng: chị Hoa mời trà và kể chuyện rất hay.'
+    feedback_wrong: Chưa đúng. Đọc đoạn 3.
+    evidence: p3s3
+  - prompt: What does the writer think of the egg tarts?
+    options:
+      - They are the best cakes in the world
+      - They are good, but not the best
+      - They are terrible
+    correct: 1
+    feedback_ok: 'Đúng: “I have eaten better cakes.”'
+    feedback_wrong: Chưa đúng. Đọc câu đầu của đoạn 5.
+    evidence: p5s1
+  - prompt: Why did the writer go back?
+    options:
+      - To get a refund
+      - To work there
+      - To enjoy the time in line again
+    correct: 2
+    feedback_ok: 'Đúng: một tiếng chờ đó rất dễ chịu, nên người viết quay lại và mang theo trà.'
+    feedback_wrong: Chưa đúng. Đọc hai câu cuối.
+    evidence: p5s2
+
+grammar:
+  - point: so-such-that
+    segment: p1s2
+    match: so small that
+    note: so + tính từ + that.
+  - point: so-such-that
+    segment: p1s3
+    match: so long that
+  - point: so-such-that
+    segment: p2s3
+    match: such a cold morning that
+    note: such + a + tính từ + danh từ + that.
+  - point: so-such-that
+    segment: p3s3
+    match: such good stories that
+    note: 'Danh từ số nhiều: such, không có a.'
+  - point: so-such-that
+    segment: p3s4
+    match: so much that
+    note: 'so much + that: nhiều đến mức.'
+  - point: so-such-that
+    segment: p4s2
+    match: so good that
+  - point: so-such-that
+    segment: p5s2
+    match: such a nice hour that

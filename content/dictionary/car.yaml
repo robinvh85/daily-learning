@@ -1,0 +1,13 @@
+lemma: car
+ipa_us: /kɑːr/
+cefr: A1
+oxford3000: true
+forms: [cars]
+senses:
+  - key: car
+    pos: noun
+    vi: ô tô, xe hơi
+    en: a vehicle with four wheels for a few people
+    collocations: [drive a car, a new car]
+    example: He goes to work by car.
+status: draft

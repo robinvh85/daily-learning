@@ -1,0 +1,12 @@
+lemma: direct
+ipa_us: /dəˈrekt/
+cefr: A2
+oxford3000: true
+senses:
+  - key: direct
+    pos: adjective
+    vi: thẳng, trực tiếp
+    en: saying exactly what you mean
+    collocations: [a direct question, very direct]
+    example: He gave me a direct answer.
+status: draft

@@ -1,0 +1,13 @@
+lemma: cheer
+ipa_us: /tʃɪr/
+cefr: B1
+oxford3000: false
+forms: [cheers, cheered, cheering]
+senses:
+  - key: cheer
+    pos: verb
+    vi: reo hò, cổ vũ
+    en: to shout because you are happy or want to support someone
+    collocations: [cheer for a team, cheer loudly]
+    example: We cheered when our team won.
+status: draft

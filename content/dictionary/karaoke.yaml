@@ -1,0 +1,12 @@
+lemma: karaoke
+ipa_us: /ˌkæriˈoʊki/
+cefr: B1
+oxford3000: false
+senses:
+  - key: karaoke
+    pos: noun
+    vi: karaoke
+    en: singing to recorded music for fun
+    collocations: [sing karaoke, a karaoke bar]
+    example: We sang karaoke after dinner.
+status: draft

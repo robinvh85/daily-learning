@@ -1,0 +1,13 @@
+lemma: soft
+ipa_us: /sɔːft/
+cefr: A2
+oxford3000: true
+forms: [softer, softest]
+senses:
+  - key: soft
+    pos: adjective
+    vi: mềm
+    en: not hard
+    collocations: [a soft bed, soft bread]
+    example: This bread is soft and warm.
+status: draft

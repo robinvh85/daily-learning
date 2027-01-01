@@ -1,0 +1,13 @@
+lemma: "can't wait"
+ipa_us: /ˌkænt ˈweɪt/
+cefr: A2
+oxford3000: false
+is_phrase: true
+senses:
+  - key: cant_wait
+    pos: phrase
+    vi: háo hức, nóng lòng
+    en: used to say that you are very excited about something
+    collocations: ["I can't wait", "can't wait to see you"]
+    example: I can’t wait to see you!
+status: draft

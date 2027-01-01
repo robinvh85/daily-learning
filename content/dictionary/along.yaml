@@ -1,0 +1,12 @@
+lemma: along
+ipa_us: /əˈlɔːŋ/
+cefr: A2
+oxford3000: true
+senses:
+  - key: along
+    pos: preposition
+    vi: dọc theo
+    en: from one end of something to the other, or next to it
+    collocations: [along the river, walk along the street]
+    example: We walked along the beach.
+status: draft

@@ -1,0 +1,13 @@
+lemma: raise
+ipa_us: /reɪz/
+cefr: A2
+oxford3000: true
+forms: [raises, raised, raising]
+senses:
+  - key: raise
+    pos: verb
+    vi: giơ lên, nâng lên
+    en: to move something up
+    collocations: [raise your hand]
+    example: Raise your hand if you know the answer.
+status: draft

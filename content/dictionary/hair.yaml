@@ -1,0 +1,12 @@
+lemma: hair
+ipa_us: /her/
+cefr: A1
+oxford3000: true
+senses:
+  - key: hair
+    pos: noun
+    vi: tóc
+    en: the thin things that grow on your head
+    collocations: [long hair, wash my hair]
+    example: She has short black hair.
+status: draft

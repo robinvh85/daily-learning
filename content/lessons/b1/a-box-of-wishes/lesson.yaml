@@ -1,0 +1,177 @@
+# Reading lesson (day 43). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: B1
+topic: education
+title: A Box of Wishes
+order: 43
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: Our teacher, Ms. Kim, keeps a small wooden box on her desk.
+    text_vi: Cô giáo Kim của chúng tôi có một chiếc hộp gỗ nhỏ trên bàn.
+  - id: p1s2
+    paragraph: 1
+    text_en: Every Friday, each student writes one wish on a piece of paper.
+    text_vi: Mỗi thứ Sáu, từng học sinh viết một điều ước lên mẩu giấy.
+  - id: p1s3
+    paragraph: 1
+    text_en: We don’t write our names.
+    text_vi: Chúng tôi không ghi tên.
+  - id: p2s1
+    paragraph: 2
+    text_en: Last week, she read some of them to the class.
+    text_vi: Tuần trước, cô đọc vài tờ cho cả lớp nghe.
+  - id: p2s2
+    paragraph: 2
+    text_en: “I wish I were taller.”
+    text_vi: “Ước gì mình cao hơn.”
+  - id: p2s3
+    paragraph: 2
+    text_en: “I wish my parents didn’t work so much.”
+    text_vi: “Ước gì bố mẹ không phải làm việc nhiều đến thế.”
+  - id: p2s4
+    paragraph: 2
+    text_en: “I wish I had a brother or a sister.”
+    text_vi: “Ước gì mình có anh chị em.”
+  - id: p2s5
+    paragraph: 2
+    text_en: The room became very quiet.
+    text_vi: Cả phòng trở nên yên lặng.
+  - id: p3s1
+    paragraph: 3
+    text_en: Then she read one more.
+    text_vi: Rồi cô đọc thêm một tờ.
+  - id: p3s2
+    paragraph: 3
+    text_en: “I wish I could talk to people without feeling nervous.”
+    text_vi: “Ước gì mình nói chuyện với mọi người mà không thấy hồi hộp.”
+  - id: p3s3
+    paragraph: 3
+    text_en: I looked at the floor, because that one was mine.
+    text_vi: Tôi nhìn xuống sàn, vì tờ đó là của tôi.
+  - id: p4s1
+    paragraph: 4
+    text_en: Ms. Kim put the paper on her desk and asked a question.
+    text_vi: Cô Kim đặt tờ giấy lên bàn rồi hỏi một câu.
+  - id: p4s2
+    paragraph: 4
+    text_en: “Who feels the same?”
+    text_vi: “Ai cũng thấy như vậy?”
+  - id: p4s3
+    paragraph: 4
+    text_en: Slowly, one student raised her hand, then five, then almost everyone.
+    text_vi: Từ từ, một bạn giơ tay, rồi năm bạn, rồi gần như cả lớp.
+  - id: p5s1
+    paragraph: 5
+    text_en: I was so surprised that I forgot to be nervous.
+    text_vi: Tôi ngạc nhiên đến mức quên cả hồi hộp.
+  - id: p5s2
+    paragraph: 5
+    text_en: At lunch, a girl from my class sat down next to me.
+    text_vi: Giờ ăn trưa, một bạn gái cùng lớp ngồi xuống cạnh tôi.
+  - id: p5s3
+    paragraph: 5
+    text_en: “I wish we had a longer lunch break,” she said, and we both laughed.
+    text_vi: “Ước gì giờ nghỉ trưa dài hơn,” bạn ấy nói, và cả hai cùng cười.
+
+focus_words: [wooden, wish, raise, quiet, nervous, slowly, surprised, lunch break, both]
+
+senses:
+  keep: continue
+  on: place
+  'on#2': activity
+  her: her
+  one: number
+  'one#2': pronoun
+  'one#3': pronoun
+  wish: verb
+  'wish#1': noun
+  last: previous
+  to: infinitive
+  'to#1': recipient
+  be: linking
+  work: work
+  so: so
+  'so#1': very
+  'so#2': degree
+  much: amount
+  have: own
+  then: then
+  could: ability
+  floor: ground
+  that: that
+  'that#2': conjunction
+  who: question
+  at: time
+
+ignore: [Kim]
+
+questions:
+  - prompt: What do the students put on the paper?
+    options:
+      - Their names
+      - A wish
+      - A question for the teacher
+    correct: 1
+    feedback_ok: 'Đúng: mỗi học sinh viết một điều ước.'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 1.
+    evidence: p1s2
+  - prompt: Why does one student write about parents?
+    options:
+      - They are too strict
+      - They live far away
+      - They work too much
+    correct: 2
+    feedback_ok: 'Đúng: “I wish my parents didn’t work so much.”'
+    feedback_wrong: Chưa đúng. Đọc đoạn 2.
+    evidence: p2s3
+  - prompt: Which wish was the writer’s?
+    options:
+      - To talk to people without feeling nervous
+      - To be taller
+      - To have a sister
+    correct: 0
+    feedback_ok: 'Đúng: “That one was mine.”'
+    feedback_wrong: Chưa đúng. Đọc đoạn 3.
+    evidence: p3s2
+  - prompt: What did the writer learn from the other students?
+    options:
+      - They wanted to go home
+      - They felt the same way
+      - They didn’t like the box
+    correct: 1
+    feedback_ok: 'Đúng: gần như cả lớp đều giơ tay.'
+    feedback_wrong: Chưa đúng. Đọc đoạn 4.
+    evidence: p4s3
+  - prompt: What happened at lunch?
+    options:
+      - The teacher read more wishes
+      - The writer ate alone
+      - A classmate started talking to the writer
+    correct: 2
+    feedback_ok: 'Đúng: một bạn cùng lớp ngồi xuống bắt chuyện.'
+    feedback_wrong: Chưa đúng. Đọc đoạn 5.
+    evidence: p5s2
+
+grammar:
+  - point: wish-past
+    segment: p2s2
+    match: wish I were
+    note: "Sau wish dùng were cho mọi ngôi. Thực tế: I'm not tall."
+  - point: wish-past
+    segment: p2s3
+    match: wish my parents didn't work
+    note: 'Thực tế: bố mẹ làm việc rất nhiều.'
+  - point: wish-past
+    segment: p2s4
+    match: wish I had
+    note: "Thực tế: I don't have a brother or a sister."
+  - point: wish-past
+    segment: p3s2
+    match: wish I could talk
+    note: "Thực tế: I can't…"
+  - point: wish-past
+    segment: p5s3
+    match: wish we had

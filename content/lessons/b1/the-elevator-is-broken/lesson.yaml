@@ -1,0 +1,165 @@
+# Listening lesson (day 35). Original dialogue, en-US voices A/B.
+# A = Hannah, from the building office. B = Mr. Ford, who lives on the ninth floor.
+kind: listening
+level: B1
+topic: home
+title: The Elevator Is Broken
+order: 35
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: Good morning, building office. How can I help you?
+    text_vi: Văn phòng tòa nhà xin nghe. Tôi giúp gì được cho anh?
+  - id: l2
+    speaker: B
+    text_en: Hi, this is Mr. Ford on the ninth floor. The elevator is broken again.
+    text_vi: Chào cô, tôi là Ford ở tầng chín. Thang máy lại hỏng rồi.
+  - id: l3
+    speaker: A
+    text_en: Yes, I’m sorry. The problem has already been reported.
+    text_vi: Vâng, tôi xin lỗi. Sự cố đã được báo rồi ạ.
+  - id: l4
+    speaker: B
+    text_en: When will it be fixed?
+    text_vi: Khi nào nó được sửa?
+  - id: l5
+    speaker: A
+    text_en: One part must be replaced. It has been ordered from Japan.
+    text_vi: Phải thay một bộ phận. Nó đã được đặt từ Nhật rồi.
+  - id: l6
+    speaker: B
+    text_en: From Japan? How long will that take?
+    text_vi: Từ Nhật á? Mất bao lâu?
+  - id: l7
+    speaker: A
+    text_en: It will be delivered on Thursday, I hope.
+    text_vi: Tôi hy vọng thứ Năm sẽ được giao tới.
+  - id: l8
+    speaker: B
+    text_en: But my mother is eighty. She can’t climb nine floors.
+    text_vi: Nhưng mẹ tôi tám mươi tuổi rồi. Bà không leo nổi chín tầng.
+  - id: l9
+    speaker: A
+    text_en: I understand. The staff elevator can be used from today.
+    text_vi: Tôi hiểu. Từ hôm nay có thể dùng thang máy của nhân viên.
+  - id: l10
+    speaker: B
+    text_en: Really? The sign on the door says “Staff only.”
+    text_vi: Thật à? Biển trên cửa ghi “Chỉ dành cho nhân viên” mà.
+  - id: l11
+    speaker: A
+    text_en: That sign should be removed. I’ll do it now.
+    text_vi: Cái biển đó nên được gỡ đi. Tôi làm ngay đây.
+  - id: l12
+    speaker: B
+    text_en: Thank you. And can our groceries be left at the front desk?
+    text_vi: Cảm ơn cô. À, đồ đi chợ của nhà tôi có thể để ở quầy lễ tân không?
+  - id: l13
+    speaker: A
+    text_en: Of course. Your bags will be carried upstairs for you.
+    text_vi: Tất nhiên rồi. Túi đồ sẽ có người mang lên giúp anh.
+  - id: l14
+    speaker: B
+    text_en: That’s very kind.
+    text_vi: Cô chu đáo quá.
+
+focus_words: [elevator, report, replace, climb, sign, remove, groceries, upstairs]
+
+senses:
+  be: auxiliary
+  'be#1': linking
+  'be#2': linking
+  'be#8': linking
+  on: place
+  'on#2': day
+  floor: level
+  break: damage
+  have: auxiliary
+  report: verb
+  one: number
+  must: obligation
+  order: order
+  that: that
+  take: time
+  sign: board
+  do: action
+  leave: leave
+  at: place
+  for: purpose
+  kind: kind
+
+ignore: [Ford, Japan]
+
+dictation:
+  - segment: l5
+    before: One part must be
+    answer: replaced
+    after: . It has been ordered from Japan.
+  - segment: l8
+    before: But my mother is eighty. She can’t
+    answer: climb
+    after: nine floors.
+  - segment: l12
+    before: Thank you. And can our
+    answer: groceries
+    after: be left at the front desk?
+
+questions:
+  - prompt: Why will the repair take a few days?
+    options:
+      - The staff are on vacation
+      - A new part is coming from Japan
+      - The building is too old
+    correct: 1
+    feedback_ok: 'Đúng: bộ phận thay thế phải đặt từ Nhật.'
+    feedback_wrong: Chưa đúng. Nghe lại lý do phải chờ.
+    evidence: l5
+  - prompt: Why is Mr. Ford worried?
+    options:
+      - His mother can’t use the stairs
+      - He will miss a meeting
+      - His groceries are lost
+    correct: 0
+    feedback_ok: 'Đúng: mẹ anh tám mươi tuổi, không leo nổi chín tầng.'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn nói về mẹ anh Ford.
+    evidence: l8
+  - prompt: What can the Ford family use today?
+    options:
+      - The front desk phone
+      - A new elevator
+      - The staff elevator
+    correct: 2
+    feedback_ok: 'Đúng: “The staff elevator can be used from today.”'
+    feedback_wrong: Chưa đúng. Nghe lại giải pháp của Hannah.
+    evidence: l9
+
+grammar:
+  - point: passive-perfect-modals
+    segment: l3
+    match: has already been reported
+    note: already đứng sau has.
+  - point: passive-perfect-modals
+    segment: l4
+    match: will it be fixed
+    note: 'Câu hỏi: Will + S + be + V3?'
+  - point: passive-perfect-modals
+    segment: l5
+    match: must be replaced … has been ordered
+  - point: passive-perfect-modals
+    segment: l7
+    match: will be delivered
+  - point: passive-perfect-modals
+    segment: l9
+    match: can be used
+  - point: passive-perfect-modals
+    segment: l11
+    match: should be removed
+    note: 'should be + V3: nên được.'
+  - point: passive-perfect-modals
+    segment: l12
+    match: can … be left
+    note: 'Câu hỏi với can: Can + S + be + V3?'
+  - point: passive-perfect-modals
+    segment: l13
+    match: will be carried

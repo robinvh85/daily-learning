@@ -1,0 +1,161 @@
+# Listening lesson (day 44). Original dialogue, en-US voices A/B.
+# A = Mia, a hairdresser. B = Oliver, a customer.
+kind: listening
+level: B1
+topic: daily-life
+title: At the Hair Salon
+order: 44
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: Hi, welcome! What can I do for you today?
+    text_vi: Chào anh! Hôm nay em làm gì cho anh ạ?
+  - id: l2
+    speaker: B
+    text_en: I’d like to have my hair cut, please.
+    text_vi: Anh muốn cắt tóc.
+  - id: l3
+    speaker: A
+    text_en: Sure. How short would you like it?
+    text_vi: Vâng. Anh muốn cắt ngắn cỡ nào?
+  - id: l4
+    speaker: B
+    text_en: Not too short. I’m having my passport photo taken this afternoon.
+    text_vi: Đừng ngắn quá. Chiều nay anh đi chụp ảnh hộ chiếu.
+  - id: l5
+    speaker: A
+    text_en: OK. Would you like to have it washed first?
+    text_vi: Vâng. Anh có muốn gội trước không?
+  - id: l6
+    speaker: B
+    text_en: Yes, please. I had it colored last month, and now it’s very dry.
+    text_vi: Có. Tháng trước anh nhuộm, giờ tóc khô lắm.
+  - id: l7
+    speaker: A
+    text_en: I can see that. Where did you have it done?
+    text_vi: Em thấy rồi. Anh nhuộm ở đâu vậy?
+  - id: l8
+    speaker: B
+    text_en: At home. My sister did it.
+    text_vi: Ở nhà. Em gái anh nhuộm cho.
+  - id: l9
+    speaker: A
+    text_en: Ah. Now I understand the orange.
+    text_vi: À. Giờ thì em hiểu vì sao nó màu cam.
+  - id: l10
+    speaker: B
+    text_en: Is it that bad?
+    text_vi: Tệ đến thế à?
+  - id: l11
+    speaker: A
+    text_en: Don’t worry. You can have it colored again here.
+    text_vi: Anh đừng lo. Anh có thể nhuộm lại ở đây.
+  - id: l12
+    speaker: B
+    text_en: How long does that take?
+    text_vi: Mất bao lâu?
+  - id: l13
+    speaker: A
+    text_en: About two hours. But it’s better than having your photo taken twice!
+    text_vi: Khoảng hai tiếng. Nhưng vẫn hơn là phải chụp ảnh hai lần!
+  - id: l14
+    speaker: B
+    text_en: Good idea. Let’s do it.
+    text_vi: Ý hay đấy. Làm đi.
+
+focus_words: [hair, passport, wash, color, dry, orange, worry, twice]
+
+senses:
+  do: action
+  'do#2': auxiliary
+  'do#3': auxiliary
+  'do#5': auxiliary
+  for: purpose
+  to: infinitive
+  have: causative
+  like: would_like
+  'like#1': enjoy
+  too: too
+  take: photo
+  'take#2': time
+  first: adverb
+  color: dye
+  last: previous
+  dry: not_wet
+  see: see
+  that: that
+  where: where
+  be: linking
+  about: approximately
+
+ignore: []
+
+dictation:
+  - segment: l4
+    before: Not too short. I’m having my
+    answer: passport
+    after: photo taken this afternoon.
+  - segment: l6
+    before: Yes, please. I had it colored last month, and now it’s very
+    answer: dry
+    after: '.'
+  - segment: l9
+    before: Ah. Now I understand the
+    answer: orange
+    after: '.'
+
+questions:
+  - prompt: What is Oliver going to do this afternoon?
+    options:
+      - Go to the airport
+      - Have a passport photo taken
+      - Visit his sister
+    correct: 1
+    feedback_ok: 'Đúng: “I’m having my passport photo taken this afternoon.”'
+    feedback_wrong: Chưa đúng. Nghe lại lý do Oliver không muốn cắt quá ngắn.
+    evidence: l4
+  - prompt: Who colored Oliver’s hair last month?
+    options:
+      - Mia
+      - Another hairdresser
+      - His sister
+    correct: 2
+    feedback_ok: 'Đúng: “At home. My sister did it.”'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn hỏi nhuộm ở đâu.
+    evidence: l8
+  - prompt: What does Oliver decide to do?
+    options:
+      - Have his hair colored again
+      - Cut it very short
+      - Come back tomorrow
+    correct: 0
+    feedback_ok: 'Đúng: Oliver đồng ý nhuộm lại.'
+    feedback_wrong: Chưa đúng. Nghe lại phần cuối.
+    evidence: l14
+
+grammar:
+  - point: have-something-done
+    segment: l2
+    match: have my hair cut
+    note: I'd like to cut my hair = tôi tự cắt.
+  - point: have-something-done
+    segment: l4
+    match: having my passport photo taken
+    note: 'be having + O + V3: kế hoạch chiều nay.'
+  - point: have-something-done
+    segment: l5
+    match: have it washed
+  - point: have-something-done
+    segment: l6
+    match: had it colored
+  - point: have-something-done
+    segment: l7
+    match: did you have it done
+    note: 'Câu hỏi: did + S + have + O + V3?'
+  - point: have-something-done
+    segment: l11
+    match: have it colored
+  - point: have-something-done
+    segment: l13
+    match: having your photo taken

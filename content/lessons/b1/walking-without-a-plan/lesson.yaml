@@ -1,0 +1,187 @@
+# Reading lesson (day 38). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: B1
+topic: hobbies
+title: Walking Without a Plan
+order: 38
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: Walking is the cheapest hobby in the world.
+    text_vi: Đi bộ là sở thích rẻ nhất trên đời.
+  - id: p1s2
+    paragraph: 1
+    text_en: You don’t need a gym, a teacher, or special clothes.
+    text_vi: Bạn không cần phòng tập, giáo viên hay quần áo đặc biệt.
+  - id: p1s3
+    paragraph: 1
+    text_en: Last year, I was tired of sitting in front of a screen, so I started going for a walk after dinner.
+    text_vi: Năm ngoái, tôi chán cảnh ngồi trước màn hình, nên bắt đầu đi dạo sau bữa tối.
+  - id: p2s1
+    paragraph: 2
+    text_en: 'My only rule is simple: I leave without choosing a place.'
+    text_vi: 'Quy tắc duy nhất của tôi rất đơn giản: ra khỏi nhà mà không chọn nơi đến.'
+  - id: p2s2
+    paragraph: 2
+    text_en: Sometimes I turn left, and sometimes I follow a cat.
+    text_vi: Có khi tôi rẽ trái, có khi tôi đi theo một con mèo.
+  - id: p2s3
+    paragraph: 2
+    text_en: Getting lost is part of the fun.
+    text_vi: Đi lạc cũng là một phần của niềm vui.
+  - id: p3s1
+    paragraph: 3
+    text_en: I have learned a lot by walking slowly.
+    text_vi: Nhờ đi chậm mà tôi biết thêm nhiều điều.
+  - id: p3s2
+    paragraph: 3
+    text_en: I know which house has a piano and which kitchen smells like garlic.
+    text_vi: Tôi biết nhà nào có đàn piano và bếp nhà nào thơm mùi tỏi.
+  - id: p3s3
+    paragraph: 3
+    text_en: Before going home, I always buy fruit from the same old lady.
+    text_vi: Trước khi về nhà, tôi luôn mua trái cây của cùng một bà cụ.
+  - id: p3s4
+    paragraph: 3
+    text_en: She is good at choosing sweet mangoes, and she enjoys telling me about her family.
+    text_vi: Bà chọn xoài ngọt rất giỏi, và thích kể cho tôi nghe về gia đình bà.
+  - id: p4s1
+    paragraph: 4
+    text_en: Some of my friends think that walking alone is boring.
+    text_vi: Vài người bạn tôi nghĩ đi bộ một mình thì chán.
+  - id: p4s2
+    paragraph: 4
+    text_en: They are interested in running fast and winning races.
+    text_vi: Họ thích chạy nhanh và thắng các cuộc đua.
+  - id: p4s3
+    paragraph: 4
+    text_en: But I don’t care about being fast.
+    text_vi: Nhưng tôi không quan tâm chuyện phải nhanh.
+  - id: p5s1
+    paragraph: 5
+    text_en: Thinking is easier when my feet are moving.
+    text_vi: Suy nghĩ dễ hơn khi đôi chân đang bước.
+  - id: p5s2
+    paragraph: 5
+    text_en: After walking for thirty minutes, I come home happy.
+    text_vi: Sau ba mươi phút đi bộ, tôi về nhà thấy vui vẻ.
+  - id: p5s3
+    paragraph: 5
+    text_en: Sometimes I also come home with three kilos of mangoes.
+    text_vi: Đôi khi tôi còn về nhà với ba ký xoài.
+
+focus_words: [hobby, special, tired of, follow, garlic, mango, boring, race, care]
+
+senses:
+  walk: verb
+  be: linking
+  'be#10': auxiliary
+  in: in
+  last: previous
+  so: so
+  go: go
+  for: purpose
+  'for#2': duration
+  leave: leave
+  get: become
+  lose: lost
+  have: own
+  'have#1': auxiliary
+  by: means
+  which: which
+  smell: verb
+  like: similar
+  about: topic
+  her: her
+  that: conjunction
+  run: move
+  fast: quickly
+  'fast#2': quick
+
+ignore: []
+
+questions:
+  - prompt: Why did the writer start walking?
+    options:
+      - To save money on gas
+      - To stop sitting in front of a screen all the time
+      - To meet new friends
+    correct: 1
+    feedback_ok: 'Đúng: người viết chán ngồi trước màn hình.'
+    feedback_wrong: Chưa đúng. Đọc câu cuối của đoạn 1.
+    evidence: p1s3
+  - prompt: What is the writer’s rule?
+    options:
+      - Walk very fast
+      - Always turn left
+      - Don’t choose where to go
+    correct: 2
+    feedback_ok: 'Đúng: “I leave without choosing a place.”'
+    feedback_wrong: Chưa đúng. Đọc câu đầu của đoạn 2.
+    evidence: p2s1
+  - prompt: What does the writer do before going home?
+    options:
+      - Buys fruit
+      - Plays the piano
+      - Cooks with garlic
+    correct: 0
+    feedback_ok: 'Đúng: “Before going home, I always buy fruit.”'
+    feedback_wrong: Chưa đúng. Đọc đoạn 3.
+    evidence: p3s3
+  - prompt: What do some friends think?
+    options:
+      - Walking is dangerous
+      - Walking alone is not interesting
+      - Walking is better than running
+    correct: 1
+    feedback_ok: 'Đúng: họ nghĩ đi bộ một mình thì chán.'
+    feedback_wrong: Chưa đúng. Đọc đoạn 4.
+    evidence: p4s1
+  - prompt: How does walking help the writer?
+    options:
+      - It helps the writer win races
+      - It makes the writer hungry
+      - It makes thinking easier
+    correct: 2
+    feedback_ok: 'Đúng: “Thinking is easier when my feet are moving.”'
+    feedback_wrong: Chưa đúng. Đọc đoạn 5.
+    evidence: p5s1
+
+grammar:
+  - point: gerunds
+    segment: p1s1
+    match: Walking is
+    note: V-ing làm chủ ngữ, động từ chia số ít (is).
+  - point: gerunds
+    segment: p1s3
+    match: tired of sitting
+    note: Sau giới từ of → V-ing.
+  - point: gerunds
+    segment: p2s1
+    match: without choosing
+  - point: gerunds
+    segment: p2s3
+    match: Getting lost is
+    note: Cả cụm “getting lost” là chủ ngữ.
+  - point: gerunds
+    segment: p3s1
+    match: by walking
+    note: 'by + V-ing: bằng cách.'
+  - point: gerunds
+    segment: p3s3
+    match: Before going
+  - point: gerunds
+    segment: p3s4
+    match: good at choosing
+    note: 'enjoy + V-ing cũng vậy: enjoys telling.'
+  - point: gerunds
+    segment: p4s2
+    match: interested in running … winning
+  - point: gerunds
+    segment: p4s3
+    match: care about being
+  - point: gerunds
+    segment: p5s2
+    match: After walking

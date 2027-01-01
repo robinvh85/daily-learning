@@ -1,0 +1,13 @@
+lemma: band
+ipa_us: /bænd/
+cefr: A1
+oxford3000: true
+forms: [bands]
+senses:
+  - key: band
+    pos: noun
+    vi: ban nhạc
+    en: a group of people who play music together
+    collocations: [play in a band, a rock band]
+    example: My cousin sings in a band.
+status: draft

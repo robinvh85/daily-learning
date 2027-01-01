@@ -1,0 +1,12 @@
+lemma: anyway
+ipa_us: /ˈeniweɪ/
+cefr: A2
+oxford3000: true
+senses:
+  - key: anyway
+    pos: adverb
+    vi: mà thôi, mà này (khi chuyển ý); dù sao thì
+    en: used to change the subject or go back to the main point
+    collocations: [thanks anyway]
+    example: Anyway, how was your weekend?
+status: draft

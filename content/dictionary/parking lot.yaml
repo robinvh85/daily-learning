@@ -1,0 +1,14 @@
+lemma: parking lot
+ipa_us: /ˈpɑːrkɪŋ lɑːt/
+cefr: A2
+oxford3000: false
+is_phrase: true
+forms: [parking lots]
+senses:
+  - key: parking_lot
+    pos: noun
+    vi: bãi đỗ xe
+    en: a place where people leave their cars
+    collocations: [a big parking lot, in the parking lot]
+    example: The parking lot is full.
+status: draft

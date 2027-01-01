@@ -1,0 +1,13 @@
+lemma: strict
+ipa_us: /strɪkt/
+cefr: B1
+oxford3000: false
+forms: [stricter, strictest]
+senses:
+  - key: strict
+    pos: adjective
+    vi: nghiêm, nghiêm khắc
+    en: making sure that people follow rules
+    collocations: [strict rules, a strict teacher]
+    example: Our teacher is strict but kind.
+status: draft

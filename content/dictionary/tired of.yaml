@@ -1,0 +1,13 @@
+lemma: tired of
+ipa_us: /ˈtaɪərd əv/
+cefr: A2
+oxford3000: false
+is_phrase: true
+senses:
+  - key: tired_of
+    pos: phrase
+    vi: chán, ngán (việc gì)
+    en: bored with something and not wanting to do it anymore
+    collocations: [tired of waiting, tired of the noise]
+    example: I’m tired of eating noodles every day.
+status: draft

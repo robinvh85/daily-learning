@@ -1,0 +1,12 @@
+lemma: such
+ipa_us: /sʌtʃ/
+cefr: A2
+oxford3000: true
+senses:
+  - key: such
+    pos: determiner
+    vi: '… đến thế, thật là … (nhấn mạnh, đứng trước danh từ)'
+    en: used before a noun to make the meaning stronger
+    collocations: [such a nice day, such good food]
+    example: It was such a beautiful day!
+status: draft

@@ -1,0 +1,13 @@
+lemma: shake
+ipa_us: /ʃeɪk/
+cefr: A2
+oxford3000: true
+forms: [shakes, shook, shaken, shaking]
+senses:
+  - key: shake
+    pos: verb
+    vi: run, rung, lắc
+    en: to make small, quick movements
+    collocations: [hands are shaking, shake the bottle]
+    example: He was so cold that he was shaking.
+status: draft

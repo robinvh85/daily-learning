@@ -1,0 +1,12 @@
+lemma: quietly
+ipa_us: /ˈkwaɪətli/
+cefr: A2
+oxford3000: true
+senses:
+  - key: quietly
+    pos: adverb
+    vi: khẽ, nhẹ nhàng
+    en: without much noise
+    collocations: [speak quietly, close the door quietly]
+    example: She closed the door quietly.
+status: draft

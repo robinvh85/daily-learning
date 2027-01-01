@@ -1,0 +1,13 @@
+lemma: bark
+ipa_us: /bɑːrk/
+cefr: B1
+oxford3000: false
+forms: [barks, barked, barking]
+senses:
+  - key: bark
+    pos: verb
+    vi: sủa
+    en: '(of a dog) to make a short, loud sound'
+    collocations: [bark at someone, bark loudly]
+    example: The dog barks at every motorbike.
+status: draft

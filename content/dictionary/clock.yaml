@@ -1,0 +1,13 @@
+lemma: clock
+ipa_us: /klɑːk/
+cefr: A1
+oxford3000: true
+forms: [clocks]
+senses:
+  - key: clock
+    pos: noun
+    vi: đồng hồ (treo tường, để bàn)
+    en: a thing on a wall or table that shows the time
+    collocations: [look at the clock, an old clock]
+    example: The clock in the kitchen is slow.
+status: draft

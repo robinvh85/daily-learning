@@ -2,7 +2,7 @@ lemma: train
 ipa_us: /treɪn/
 cefr: A1
 oxford3000: true
-forms: [trains]
+forms: [trains, trained, training]
 senses:
   - key: train
     pos: noun
@@ -10,4 +10,10 @@ senses:
     en: a line of carriages pulled by an engine on a railway
     collocations: [take the train, a slow train, the 10:15 train]
     example: 'Excuse me, which platform does the 10:15 train to Oxford leave from?'
+  - key: practice
+    pos: verb
+    vi: tập luyện
+    en: to practice a sport again and again
+    collocations: [train for a race, train hard]
+    example: He trains three times a week.
 status: reviewed

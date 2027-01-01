@@ -83,6 +83,7 @@ senses:
   take: photo
   watch: look
   do: action
+  answer: answer
 
 ignore: [Tet]
 

@@ -1,0 +1,12 @@
+lemma: eighty
+ipa_us: /ˈeɪti/
+cefr: A1
+oxford3000: true
+senses:
+  - key: eighty
+    pos: number
+    vi: tám mươi
+    en: the number 80
+    collocations: [eighty years old]
+    example: My grandfather is eighty.
+status: draft

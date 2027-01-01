@@ -90,6 +90,8 @@ senses:
   so: so
   have: auxiliary
   make: create
+  smell: noun
+  water: water
 
 ignore: [Vietnam, Central Highlands]
 

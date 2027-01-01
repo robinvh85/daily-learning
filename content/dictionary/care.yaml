@@ -1,0 +1,13 @@
+lemma: care
+ipa_us: /ker/
+cefr: A2
+oxford3000: true
+forms: [cares, cared, caring]
+senses:
+  - key: care
+    pos: verb
+    vi: quan tâm, để tâm
+    en: to think that something is important
+    collocations: [care about someone, "I don't care"]
+    example: She cares about her students.
+status: draft

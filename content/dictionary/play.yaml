@@ -10,4 +10,10 @@ senses:
     en: to take part in a game or sport
     collocations: [play cards, play games, play soccer]
     example: The kids are playing in the garden.
+  - key: music
+    pos: verb
+    vi: chơi (nhạc), đàn
+    en: to make music with an instrument
+    collocations: [play the guitar, play a song]
+    example: She plays the piano every evening.
 status: reviewed

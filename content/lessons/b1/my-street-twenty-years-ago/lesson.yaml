@@ -90,6 +90,7 @@ senses:
   sound: noise
   last: previous
   for: purpose
+  hard: difficult
 
 ignore: [Tu]
 

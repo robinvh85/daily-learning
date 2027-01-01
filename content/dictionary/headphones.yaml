@@ -1,0 +1,12 @@
+lemma: headphones
+ipa_us: /ˈhedfoʊnz/
+cefr: A2
+oxford3000: false
+senses:
+  - key: headphones
+    pos: noun
+    vi: tai nghe
+    en: things you wear on your ears to listen to music
+    collocations: [wear headphones, a pair of headphones]
+    example: I wear headphones on the bus.
+status: draft

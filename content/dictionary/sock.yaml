@@ -1,0 +1,13 @@
+lemma: sock
+ipa_us: /sɑːk/
+cefr: A2
+oxford3000: true
+forms: [socks]
+senses:
+  - key: sock
+    pos: noun
+    vi: chiếc tất, chiếc vớ
+    en: a piece of clothing that you wear on your foot inside your shoe
+    collocations: [a pair of socks, clean socks]
+    example: My socks are wet.
+status: draft

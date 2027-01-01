@@ -1,0 +1,13 @@
+lemma: comedy
+ipa_us: /ˈkɑːmədi/
+cefr: A2
+oxford3000: true
+forms: [comedies]
+senses:
+  - key: comedy
+    pos: noun
+    vi: phim hài, hài kịch
+    en: a funny movie or show
+    collocations: [watch a comedy, a new comedy]
+    example: We watched a comedy last night.
+status: draft

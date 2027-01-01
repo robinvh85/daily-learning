@@ -1,0 +1,108 @@
+slug: although-despite
+title: although, even though và despite
+title_en: Although, even though and despite
+level: B1
+group: sentence
+summary: Dùng để nối hai ý trái ngược nhau ("dù ... nhưng"). although / even though đi với mệnh đề;
+  despite đi với danh từ hoặc V-ing.
+discover:
+  question:
+    So sánh "Although it was hot, I ran" và "Despite the heat, I ran". Sau although là gì? Sau
+    despite là gì?
+  answer:
+    Sau although là một mệnh đề có chủ ngữ và động từ (it was hot). Sau despite là danh từ (the
+    heat) hoặc V-ing.
+form:
+  - label: although
+    pattern: Although + S + V, S + V
+    example: Although it was late, he kept working.
+  - label: even though (mạnh hơn)
+    pattern: Even though + S + V, S + V
+    example: Even though I was tired, I went to class.
+  - label: despite + danh từ
+    pattern: Despite + danh từ, S + V
+    example: Despite the rain, we went out.
+  - label: despite + V-ing
+    pattern: Despite + V-ing, S + V
+    example: Despite being tired, she smiled.
+  - label: Đứng giữa câu
+    pattern: S + V + although / despite ...
+    example: I like my job, although it is hard.
+usage:
+  - Nêu một kết quả bất ngờ so với điều vừa nói - Although he is rich, he lives in a small house.
+  - Đầu câu thì có dấu phẩy giữa hai vế.
+  - Đã có although / even though / despite thì không thêm but ở vế sau.
+signals:
+  - although
+  - even though
+  - despite
+common_mistakes:
+  - wrong: Although it was raining, but we went out.
+    right: Although it was raining, we went out.
+    why: Tiếng Việt nói "tuy ... nhưng", tiếng Anh chỉ dùng một từ.
+  - wrong: Despite it was raining, we went out.
+    right: Despite the rain, we went out.
+    why: Sau despite là danh từ hoặc V-ing, không phải mệnh đề.
+  - wrong: Despite of the rain, we went out.
+    right: Despite the rain, we went out.
+    why: despite không có of.
+exercises:
+  - type: choice
+    prompt: ___ she was sick, she went to work.
+    options:
+      - Despite
+      - Although
+      - Because
+    correct: 1
+    explain: Sau chỗ trống là mệnh đề, hai ý trái ngược → Although.
+  - type: choice
+    prompt: We had a great time ___ the bad weather.
+    options:
+      - although
+      - even though
+      - despite
+    correct: 2
+    explain: the bad weather là danh từ → despite.
+  - type: choice
+    prompt: Even though the food was expensive, ___.
+    options:
+      - but it was terrible
+      - it was terrible
+      - so it was terrible
+    correct: 1
+    explain: Đã có Even though thì không thêm but.
+  - type: gap
+    prompt: Despite ___ (be) tired, he finished the race.
+    answer: being
+    explain: despite + V-ing.
+  - type: order
+    words:
+      - swimming
+      - cold
+      - we
+      - was
+      - Although
+      - went
+      - it
+    answer: Although it was cold, we went swimming.
+    explain: Although + S + V, S + V.
+  - type: find_error
+    sentence: Although the test was hard, but I passed.
+    wrong: but I passed
+    right: I passed
+    explain: Đã có Although thì bỏ but.
+  - type: choice
+    prompt: ___ the heavy rain, the children went to school on foot.
+    options:
+      - Although
+      - Despite
+      - Because
+    correct: 1
+    explain: the heavy rain là cụm danh từ → Despite.
+  - type: find_error
+    sentence: Despite of the noise, the baby slept.
+    wrong: Despite of
+    right: Despite
+    explain: despite không đi với of.
+detect: \b(although|even though|despite)\b
+status: draft

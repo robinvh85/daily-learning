@@ -1,0 +1,13 @@
+lemma: no idea
+ipa_us: /ˌnoʊ aɪˈdiːə/
+cefr: A2
+oxford3000: false
+is_phrase: true
+senses:
+  - key: no_idea
+    pos: phrase
+    vi: '(have no idea) không hề biết'
+    en: '(have no idea) to not know something at all'
+    collocations: [have no idea]
+    example: I have no idea where my keys are.
+status: draft

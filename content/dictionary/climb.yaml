@@ -1,0 +1,13 @@
+lemma: climb
+ipa_us: /klaɪm/
+cefr: A1
+oxford3000: true
+forms: [climbs, climbed, climbing]
+senses:
+  - key: climb
+    pos: verb
+    vi: leo, trèo
+    en: to go up something
+    collocations: [climb a mountain, climb the stairs]
+    example: They climbed to the top of the hill.
+status: draft

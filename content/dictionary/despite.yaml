@@ -1,0 +1,12 @@
+lemma: despite
+ipa_us: /dɪˈspaɪt/
+cefr: B1
+oxford3000: true
+senses:
+  - key: despite
+    pos: preposition
+    vi: bất chấp, mặc dù có
+    en: used to say that something happens even when something else makes it difficult
+    collocations: [despite the rain, despite the cost]
+    example: Despite the rain, the game continued.
+status: draft

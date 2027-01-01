@@ -1,0 +1,12 @@
+lemma: tenth
+ipa_us: /tenθ/
+cefr: A1
+oxford3000: true
+senses:
+  - key: tenth
+    pos: number
+    vi: thứ mười
+    en: number 10 in order
+    collocations: [the tenth floor]
+    example: We live on the tenth floor.
+status: draft

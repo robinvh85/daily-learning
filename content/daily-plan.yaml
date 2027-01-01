@@ -152,3 +152,78 @@ days:
     reading: thirty-days-later
     listening: keep-going
     grammar: review-days-16-29
+  - day: 31
+    title: Kiên trì mỗi ngày
+    reading: learning-the-guitar-at-fifty
+    listening: where-have-you-been
+    grammar: present-perfect-continuous
+  - day: 32
+    title: Chuyện dở khóc dở cười
+    reading: the-wrong-suitcase
+    listening: the-train-had-left
+    grammar: past-perfect
+  - day: 33
+    title: Đáng nhớ
+    reading: the-longest-line-in-town
+    listening: how-was-the-concert
+    grammar: so-such-that
+  - day: 34
+    title: Đoán xem là ai
+    reading: the-light-next-door
+    listening: whose-bag-is-this
+    grammar: must-might-cant-deduction
+  - day: 35
+    title: Đổi mới và sửa chữa
+    reading: a-park-under-the-bridge
+    listening: the-elevator-is-broken
+    grammar: passive-perfect-modals
+  - day: 36
+    title: Bắt chuyện
+    reading: small-talk-in-the-elevator
+    listening: weve-met-before
+    grammar: question-tags
+  - day: 37
+    title: Hỏi sao cho khéo
+    reading: the-art-of-asking
+    listening: at-the-information-desk
+    grammar: indirect-questions
+  - day: 38
+    title: Sở thích đơn giản
+    reading: walking-without-a-plan
+    listening: starting-a-book-club
+    grammar: gerunds
+  - day: 39
+    title: Dù khó vẫn vui
+    reading: the-slowest-runner
+    listening: working-from-home
+    grammar: although-despite
+  - day: 40
+    title: Đặt lên bàn cân
+    reading: two-sisters-two-lives
+    listening: train-or-plane
+    grammar: as-as-comparison
+  - day: 41
+    title: Bạn thích gì hơn?
+    reading: a-quiet-birthday
+    listening: movie-night
+    grammar: would-rather-had-better
+  - day: 42
+    title: Phòng khi cần
+    reading: rules-for-the-mountain
+    listening: can-i-borrow-your-camera
+    grammar: unless-as-long-as-in-case
+  - day: 43
+    title: Ước gì…
+    reading: a-box-of-wishes
+    listening: i-wish-i-had-a-garden
+    grammar: wish-past
+  - day: 44
+    title: Nhờ thợ làm
+    reading: grandmas-old-house
+    listening: at-the-hair-salon
+    grammar: have-something-done
+  - day: 45
+    title: Nhìn lại và đi tiếp
+    reading: dear-future-me
+    listening: whats-next
+    grammar: review-days-31-44

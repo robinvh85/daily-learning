@@ -55,6 +55,7 @@ senses:
   which: which
   that: that
   where: where
+  train: train
 
 ignore: [Oxford]
 

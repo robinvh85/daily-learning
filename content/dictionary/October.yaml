@@ -1,0 +1,12 @@
+lemma: October
+ipa_us: /ɑːkˈtoʊbər/
+cefr: A1
+oxford3000: true
+senses:
+  - key: october
+    pos: noun
+    vi: tháng Mười
+    en: the tenth month of the year
+    collocations: [in October, last October]
+    example: Her birthday is in October.
+status: draft

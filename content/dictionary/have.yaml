@@ -34,4 +34,10 @@ senses:
     en: to be sick with an illness or pain
     collocations: [have a cough, have a fever, have a headache]
     example: She has a bad headache today.
+  - key: causative
+    pos: verb
+    vi: '(have + vật + V3) thuê, nhờ người khác làm cho'
+    en: '(have something done) to pay or ask someone to do something for you'
+    collocations: [have my hair cut, have the car washed]
+    example: I had my hair cut yesterday.
 status: reviewed

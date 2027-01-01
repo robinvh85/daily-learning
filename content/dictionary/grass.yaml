@@ -1,0 +1,12 @@
+lemma: grass
+ipa_us: /ɡræs/
+cefr: A2
+oxford3000: true
+senses:
+  - key: grass
+    pos: noun
+    vi: cỏ
+    en: a green plant that covers the ground
+    collocations: [cut the grass, sit on the grass]
+    example: The children sat on the grass.
+status: draft

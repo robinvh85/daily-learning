@@ -1,0 +1,13 @@
+lemma: runner
+ipa_us: /ˈrʌnər/
+cefr: A2
+oxford3000: true
+forms: [runners]
+senses:
+  - key: runner
+    pos: noun
+    vi: người chạy
+    en: a person who runs
+    collocations: [a fast runner, a marathon runner]
+    example: My brother is a fast runner.
+status: draft

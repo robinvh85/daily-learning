@@ -1,0 +1,13 @@
+lemma: club
+ipa_us: /klʌb/
+cefr: A1
+oxford3000: true
+forms: [clubs]
+senses:
+  - key: club
+    pos: noun
+    vi: câu lạc bộ
+    en: a group of people who meet to do something they like
+    collocations: [a book club, join a club]
+    example: She joined a running club.
+status: draft

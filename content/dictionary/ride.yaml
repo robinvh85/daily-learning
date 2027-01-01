@@ -10,4 +10,10 @@ senses:
     en: to sit on a bicycle, motorbike or horse and control it as it moves
     collocations: [ride a bike, ride a motorbike, ride to work]
     example: I ride my bike to work when the weather is good.
+  - key: noun
+    pos: noun
+    vi: chuyến đi, lượt đi (xe, thang máy)
+    en: a short trip in a car, bus or elevator
+    collocations: [a bus ride, a short ride]
+    example: The ride to the office takes ten minutes.
 status: reviewed

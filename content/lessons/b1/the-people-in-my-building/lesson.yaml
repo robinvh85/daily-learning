@@ -96,6 +96,7 @@ senses:
   still: continuing
   take: transport
   where: relative
+  play: music
 
 ignore: [Lien]
 

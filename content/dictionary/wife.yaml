@@ -1,0 +1,13 @@
+lemma: wife
+ipa_us: /waɪf/
+cefr: A1
+oxford3000: true
+forms: [wives]
+senses:
+  - key: wife
+    pos: noun
+    vi: vợ
+    en: the woman that a person is married to
+    collocations: [my wife, his wife]
+    example: His wife is a nurse.
+status: draft

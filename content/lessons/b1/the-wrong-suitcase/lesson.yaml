@@ -1,0 +1,174 @@
+# Reading lesson (day 32). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: B1
+topic: travel
+title: The Wrong Suitcase
+order: 32
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: Last summer, I flew to Da Nang for my best friend’s wedding.
+    text_vi: Mùa hè năm ngoái, tôi bay vào Đà Nẵng dự đám cưới người bạn thân nhất.
+  - id: p1s2
+    paragraph: 1
+    text_en: When I arrived at the hotel, I was tired but happy.
+    text_vi: Khi đến khách sạn, tôi mệt nhưng vui.
+  - id: p1s3
+    paragraph: 1
+    text_en: I opened my suitcase, and I couldn’t believe my eyes.
+    text_vi: Tôi mở va li ra, và không tin nổi vào mắt mình.
+  - id: p2s1
+    paragraph: 2
+    text_en: Inside, there were toys, tiny socks, and a yellow plastic duck.
+    text_vi: Bên trong là đồ chơi, những đôi tất bé xíu và một con vịt nhựa màu vàng.
+  - id: p2s2
+    paragraph: 2
+    text_en: I had taken the wrong suitcase!
+    text_vi: Tôi đã lấy nhầm va li!
+  - id: p2s3
+    paragraph: 2
+    text_en: It was the same color as mine, and I hadn’t checked the name.
+    text_vi: Nó cùng màu với va li của tôi, và tôi đã không kiểm tra tên.
+  - id: p3s1
+    paragraph: 3
+    text_en: I called the airport right away, but the office had already closed.
+    text_vi: Tôi gọi ngay cho sân bay, nhưng văn phòng đã đóng cửa rồi.
+  - id: p3s2
+    paragraph: 3
+    text_en: The wedding was the next morning, and I had nothing to wear.
+    text_vi: Sáng hôm sau là đám cưới, mà tôi không có gì để mặc.
+  - id: p3s3
+    paragraph: 3
+    text_en: Then I found a phone number inside the bag.
+    text_vi: Rồi tôi tìm thấy một số điện thoại bên trong túi.
+  - id: p4s1
+    paragraph: 4
+    text_en: A woman answered, and she started to laugh.
+    text_vi: Một người phụ nữ bắt máy, và chị bật cười.
+  - id: p4s2
+    paragraph: 4
+    text_en: She had just opened my suitcase and found a black suit and a wedding card.
+    text_vi: Chị vừa mở va li của tôi và thấy một bộ com-lê đen cùng tấm thiệp cưới.
+  - id: p4s3
+    paragraph: 4
+    text_en: “My son is crying because he has lost his duck,” she said.
+    text_vi: “Con trai tôi đang khóc vì mất con vịt đây,” chị nói.
+  - id: p5s1
+    paragraph: 5
+    text_en: We met at a café near the beach at ten o’clock that night.
+    text_vi: Mười giờ tối hôm đó, chúng tôi gặp nhau ở một quán cà phê gần biển.
+  - id: p5s2
+    paragraph: 5
+    text_en: I had never seen a child so happy about a plastic duck.
+    text_vi: Tôi chưa từng thấy đứa trẻ nào vui vì một con vịt nhựa đến thế.
+  - id: p5s3
+    paragraph: 5
+    text_en: At the wedding, I told the story, and everyone laughed.
+    text_vi: Ở đám cưới, tôi kể lại chuyện này, và ai cũng cười.
+  - id: p5s4
+    paragraph: 5
+    text_en: Now there is a big red ribbon on my suitcase.
+    text_vi: Giờ thì trên va li của tôi có một dải ruy băng đỏ thật to.
+
+focus_words: [suitcase, wedding, toy, sock, duck, wrong, suit, ribbon]
+
+senses:
+  last: previous
+  to: infinitive
+  'to#1': direction
+  for: purpose
+  at: place
+  'at#3': time
+  be: linking
+  'be#4': auxiliary
+  open: thing
+  have: auxiliary
+  'have#3': own
+  take: hold
+  color: color
+  as: comparison
+  call: phone
+  close: stop_open
+  next: following
+  then: then
+  answer: answer
+  card: card
+  lose: not_have
+  that: that
+  see: see
+  so: very
+  about: topic
+  on: place
+
+ignore: [Da Nang]
+
+questions:
+  - prompt: Why did the writer go to Da Nang?
+    options:
+      - For a holiday
+      - For a friend’s wedding
+      - For work
+    correct: 1
+    feedback_ok: 'Đúng: “I flew to Da Nang for my best friend’s wedding.”'
+    feedback_wrong: Chưa đúng. Đọc câu đầu tiên.
+    evidence: p1s1
+  - prompt: What mistake did the writer make?
+    options:
+      - Forgot the wedding card
+      - Went to the wrong hotel
+      - Took another person’s suitcase
+    correct: 2
+    feedback_ok: 'Đúng: “I had taken the wrong suitcase!”'
+    feedback_wrong: Chưa đúng. Đọc đoạn 2.
+    evidence: p2s2
+  - prompt: Why couldn’t the airport help?
+    options:
+      - The office was closed
+      - The suitcase was too old
+      - Nobody spoke English
+    correct: 0
+    feedback_ok: 'Đúng: “The office had already closed.”'
+    feedback_wrong: Chưa đúng. Đọc câu đầu của đoạn 3.
+    evidence: p3s1
+  - prompt: Who had the writer’s suitcase?
+    options:
+      - A worker at the hotel
+      - A woman with a little son
+      - The writer’s best friend
+    correct: 1
+    feedback_ok: 'Đúng: con trai chị ấy đang khóc vì mất con vịt.'
+    feedback_wrong: Chưa đúng. Đọc đoạn 4.
+    evidence: p4s3
+  - prompt: Why is there a red ribbon on the suitcase now?
+    options:
+      - It was a wedding present
+      - The little boy likes red
+      - So the writer can recognize it easily
+    correct: 2
+    feedback_ok: 'Đúng: có ruy băng thì không còn lấy nhầm nữa.'
+    feedback_wrong: Chưa đúng. Nghĩ xem lần trước người viết nhầm vì sao.
+    evidence: p5s4
+
+grammar:
+  - point: past-perfect
+    segment: p2s2
+    match: had taken
+    note: Việc lấy nhầm xảy ra trước lúc mở va li.
+  - point: past-perfect
+    segment: p2s3
+    match: hadn't checked
+    note: "Phủ định: hadn't + V3."
+  - point: past-perfect
+    segment: p3s1
+    match: had already closed
+    note: Văn phòng đóng cửa trước khi tôi gọi (called).
+  - point: past-perfect
+    segment: p4s2
+    match: had just opened
+    note: just đứng giữa had và V3.
+  - point: past-perfect
+    segment: p5s2
+    match: had never seen
+    note: Trải nghiệm tính đến một lúc trong quá khứ.

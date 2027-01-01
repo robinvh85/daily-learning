@@ -1,0 +1,208 @@
+# Reading lesson (day 45). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: B1
+topic: education
+title: Dear Future Me
+order: 45
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: I have been learning English for six weeks, and I want to remember this moment.
+    text_vi: Mình đã học tiếng Anh được sáu tuần, và muốn ghi nhớ khoảnh khắc này.
+  - id: p1s2
+    paragraph: 1
+    text_en: Before this course, I had never finished an English book.
+    text_vi: Trước khóa học này, mình chưa từng đọc xong một cuốn sách tiếng Anh nào.
+  - id: p1s3
+    paragraph: 1
+    text_en: Now there are two on my shelf.
+    text_vi: Giờ trên kệ đã có hai cuốn.
+  - id: p2s1
+    paragraph: 2
+    text_en: Some evenings, I was so tired that I fell asleep with my headphones on.
+    text_vi: Có những tối, mình mệt đến mức ngủ quên khi vẫn đeo tai nghe.
+  - id: p2s2
+    paragraph: 2
+    text_en: Although it wasn’t easy, I kept going.
+    text_vi: Dù không dễ, mình vẫn tiếp tục.
+  - id: p2s3
+    paragraph: 2
+    text_en: Learning a little every day is not as hard as learning everything on Sunday.
+    text_vi: Mỗi ngày học một ít không khó bằng dồn hết vào Chủ nhật.
+  - id: p3s1
+    paragraph: 3
+    text_en: Yesterday, a tourist stopped me outside the bank.
+    text_vi: Hôm qua, một du khách gọi mình lại trước cửa ngân hàng.
+  - id: p3s2
+    paragraph: 3
+    text_en: “Do you know where the post office is?” she asked.
+    text_vi: “Bạn có biết bưu điện ở đâu không?” cô ấy hỏi.
+  - id: p3s3
+    paragraph: 3
+    text_en: My answer wasn’t perfect, but she understood me.
+    text_vi: Câu trả lời của mình không hoàn hảo, nhưng cô ấy hiểu.
+  - id: p3s4
+    paragraph: 3
+    text_en: “You must be a teacher,” she said, and I laughed all the way home.
+    text_vi: “Chắc bạn là giáo viên,” cô ấy nói, và mình cười suốt đường về.
+  - id: p4s1
+    paragraph: 4
+    text_en: I still wish I could speak faster.
+    text_vi: Mình vẫn ước nói được nhanh hơn.
+  - id: p4s2
+    paragraph: 4
+    text_en: New words must be repeated, and I forget them unless I use them.
+    text_vi: Từ mới phải được lặp lại, và mình sẽ quên nếu không dùng.
+  - id: p4s3
+    paragraph: 4
+    text_en: But I would rather learn five words well than learn fifty words badly.
+    text_vi: Nhưng mình thà học kỹ năm từ còn hơn học sơ sài năm mươi từ.
+  - id: p5s1
+    paragraph: 5
+    text_en: You are still studying, aren’t you?
+    text_vi: Bạn vẫn đang học chứ?
+  - id: p5s2
+    paragraph: 5
+    text_en: I hope so.
+    text_vi: Mình hy vọng vậy.
+  - id: p5s3
+    paragraph: 5
+    text_en: As long as you don’t stop, I will be proud of you.
+    text_vi: Miễn là bạn không dừng lại, mình sẽ tự hào về bạn.
+
+focus_words: [moment, shelf, headphones, tourist, post office, perfect, repeat, proud]
+
+senses:
+  have: auxiliary
+  be: linking
+  'be#1': auxiliary
+  'be#6': auxiliary
+  'be#7': auxiliary
+  for: duration
+  to: infinitive
+  book: book
+  on: place
+  'on#3': day
+  so: so
+  'so#1': degree
+  'so#2': that
+  that: conjunction
+  'a little': amount
+  as: comparison
+  hard: difficult
+  stop: stop
+  'stop#2': quit
+  do: auxiliary
+  where: where
+  answer: noun
+  must: deduction
+  'must#2': obligation
+  way: route
+  still: continuing
+  wish: verb
+  could: ability
+  speak: speak
+  fast: quickly
+  well: well
+  'as long as': condition
+
+ignore: []
+
+questions:
+  - prompt: Who is the writer writing to?
+    options:
+      - A teacher
+      - A tourist
+      - Himself or herself in the future
+    correct: 2
+    feedback_ok: 'Đúng: tên bài là “Dear Future Me”.'
+    feedback_wrong: Chưa đúng. Đọc lại tên bài và đoạn cuối.
+    evidence: p5s1
+  - prompt: What had the writer never done before the course?
+    options:
+      - Finished an English book
+      - Talked to a tourist
+      - Studied in the evening
+    correct: 0
+    feedback_ok: 'Đúng: “I had never finished an English book.”'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 1.
+    evidence: p1s2
+  - prompt: What does the writer think about studying?
+    options:
+      - Study only on Sundays
+      - Study a little every day
+      - Study fifty words a day
+    correct: 1
+    feedback_ok: 'Đúng: mỗi ngày một ít không khó bằng dồn hết vào Chủ nhật.'
+    feedback_wrong: Chưa đúng. Đọc câu cuối của đoạn 2.
+    evidence: p2s3
+  - prompt: What did the tourist want to find?
+    options:
+      - The bank
+      - A school
+      - The post office
+    correct: 2
+    feedback_ok: 'Đúng: “Do you know where the post office is?”'
+    feedback_wrong: Chưa đúng. Đọc đoạn 3. Ngân hàng là nơi hai người gặp nhau.
+    evidence: p3s2
+  - prompt: When will the writer be proud?
+    options:
+      - If the future self keeps learning
+      - If the English is perfect
+      - If the writer becomes a teacher
+    correct: 0
+    feedback_ok: 'Đúng: “As long as you don’t stop.”'
+    feedback_wrong: Chưa đúng. Đọc câu cuối.
+    evidence: p5s3
+
+grammar:
+  - point: review-days-31-44
+    segment: p1s1
+    match: have been learning
+    note: Hiện tại hoàn thành tiếp diễn (ngày 31).
+  - point: review-days-31-44
+    segment: p1s2
+    match: had never finished
+    note: Quá khứ hoàn thành (ngày 32).
+  - point: review-days-31-44
+    segment: p2s1
+    match: so tired that
+    note: so … that (ngày 33).
+  - point: review-days-31-44
+    segment: p2s2
+    match: Although it wasn't
+    note: although + mệnh đề (ngày 39).
+  - point: review-days-31-44
+    segment: p2s3
+    match: Learning … is not as hard as learning
+    note: V-ing làm chủ ngữ (ngày 38); not as … as (ngày 40).
+  - point: review-days-31-44
+    segment: p3s2
+    match: Do you know where the post office is
+    note: Câu hỏi gián tiếp (ngày 37).
+  - point: review-days-31-44
+    segment: p3s4
+    match: must be
+    note: Suy đoán chắc chắn (ngày 34).
+  - point: review-days-31-44
+    segment: p4s1
+    match: wish I could
+    note: wish + quá khứ (ngày 43).
+  - point: review-days-31-44
+    segment: p4s2
+    match: must be repeated … unless I use
+    note: Bị động với must (ngày 35); unless (ngày 42).
+  - point: review-days-31-44
+    segment: p4s3
+    match: would rather learn … than learn
+    note: would rather … than (ngày 41).
+  - point: review-days-31-44
+    segment: p5s1
+    match: You are … aren't you
+    note: Câu hỏi đuôi (ngày 36).
+  - point: review-days-31-44
+    segment: p5s3
+    match: As long as you don't
+    note: as long as (ngày 42).

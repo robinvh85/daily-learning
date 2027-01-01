@@ -1,0 +1,160 @@
+# Listening lesson (day 41). Original dialogue, en-US voices A/B.
+# A = Zoe. B = Ryan, her roommate. They are at home on a rainy evening.
+kind: listening
+level: B1
+topic: daily-life
+title: Movie Night
+order: 41
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: It’s movie night! Would you rather watch a comedy or a horror movie?
+    text_vi: Tối nay xem phim nào! Cậu muốn xem phim hài hay phim kinh dị?
+  - id: l2
+    speaker: B
+    text_en: I’d rather watch a comedy. I want to sleep tonight.
+    text_vi: Mình thích xem phim hài hơn. Tối nay mình còn muốn ngủ.
+  - id: l3
+    speaker: A
+    text_en: Fine. Here or at the movie theater?
+    text_vi: Được. Xem ở đây hay ra rạp?
+  - id: l4
+    speaker: B
+    text_en: I’d rather stay here. It’s raining hard.
+    text_vi: Mình thích ở nhà hơn. Mưa to lắm.
+  - id: l5
+    speaker: A
+    text_en: You’re right. We’d better close the windows, too.
+    text_vi: Đúng rồi. Mình nên đóng cửa sổ lại nữa.
+  - id: l6
+    speaker: B
+    text_en: I’ll do it. Should we order pizza?
+    text_vi: Để mình đóng. Gọi pizza nhé?
+  - id: l7
+    speaker: A
+    text_en: I’d rather have soup than pizza.
+    text_vi: Mình thích ăn súp hơn pizza.
+  - id: l8
+    speaker: B
+    text_en: On movie night? Really?
+    text_vi: Tối xem phim mà ăn súp á? Thật hả?
+  - id: l9
+    speaker: A
+    text_en: OK, OK. Pizza. But we’d better order now. They close at nine.
+    text_vi: Rồi, rồi. Pizza. Nhưng mình nên gọi ngay đi. Chín giờ họ đóng cửa.
+  - id: l10
+    speaker: B
+    text_en: Would you rather have cheese or chicken?
+    text_vi: Cậu thích phô mai hay gà?
+  - id: l11
+    speaker: A
+    text_en: Half and half. And you’d better not eat it all!
+    text_vi: Mỗi thứ một nửa. Mà cậu đừng có ăn hết đấy!
+  - id: l12
+    speaker: B
+    text_en: I won’t. Hey, isn’t your exam tomorrow?
+    text_vi: Không đâu. Này, mai cậu thi mà?
+  - id: l13
+    speaker: A
+    text_en: Oh no. It’s at eight!
+    text_vi: Thôi chết. Tám giờ thi!
+  - id: l14
+    speaker: B
+    text_en: Then you’d better study, and I’d better eat your half.
+    text_vi: Vậy cậu nên học đi, còn mình nên ăn nửa của cậu.
+  - id: l15
+    speaker: A
+    text_en: Very funny. Save me some pizza!
+    text_vi: Hài ghê. Chừa cho mình ít pizza!
+
+focus_words: [comedy, horror, movie theater, order, cheese, half, exam]
+
+senses:
+  watch: look
+  to: infinitive
+  at: place
+  'at#2': time
+  'at#3': time
+  stay: remain
+  hard: adverb
+  right: correct
+  close: stop_open
+  too: also
+  do: action
+  order: order
+  have: eat_drink
+  on: day
+  then: in_that_case
+  save: keep_for
+
+ignore: []
+
+dictation:
+  - segment: l2
+    before: I’d rather watch a
+    answer: comedy
+    after: . I want to sleep tonight.
+  - segment: l10
+    before: Would you rather have
+    answer: cheese
+    after: or chicken?
+  - segment: l12
+    before: I won’t. Hey, isn’t your
+    answer: exam
+    after: tomorrow?
+
+questions:
+  - prompt: Why does Ryan choose a comedy?
+    options:
+      - He has seen all the horror movies
+      - He wants to sleep well
+      - Comedies are shorter
+    correct: 1
+    feedback_ok: 'Đúng: “I want to sleep tonight.”'
+    feedback_wrong: Chưa đúng. Nghe lại câu trả lời đầu tiên của Ryan.
+    evidence: l2
+  - prompt: Why should they order now?
+    options:
+      - The pizza place closes at nine
+      - The movie starts at nine
+      - Zoe is very hungry
+    correct: 0
+    feedback_ok: 'Đúng: “They close at nine.”'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn gọi pizza.
+    evidence: l9
+  - prompt: What did Zoe forget?
+    options:
+      - To close the windows
+      - Her pizza
+      - Her exam in the morning
+    correct: 2
+    feedback_ok: 'Đúng: tám giờ sáng mai Zoe có bài thi.'
+    feedback_wrong: Chưa đúng. Nghe lại phần cuối.
+    evidence: l13
+
+grammar:
+  - point: would-rather-had-better
+    segment: l1
+    match: Would you rather watch
+    note: 'Câu hỏi: Would you rather + V … or …?'
+  - point: would-rather-had-better
+    segment: l2
+    match: I'd rather watch
+  - point: would-rather-had-better
+    segment: l5
+    match: We'd better close
+  - point: would-rather-had-better
+    segment: l7
+    match: I'd rather have … than
+    note: Hai vế cùng động từ have → chỉ cần than + danh từ.
+  - point: would-rather-had-better
+    segment: l9
+    match: we'd better order
+  - point: would-rather-had-better
+    segment: l11
+    match: you'd better not eat
+  - point: would-rather-had-better
+    segment: l14
+    match: you'd better study … I'd better eat
+    note: I'd better = I had better.

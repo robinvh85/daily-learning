@@ -1,0 +1,98 @@
+slug: wish-past
+title: wish + quá khứ đơn
+title_en: Wish + past simple
+level: B1
+group: sentence
+summary: Dùng wish + quá khứ để ước một điều trái với hiện tại. Động từ lùi về quá khứ, nhưng nghĩa
+  là bây giờ.
+discover:
+  question: '"I wish I had a brother." Người này có anh em trai không? had ở đây nói về quá khứ hay
+    hiện tại?'
+  answer: Không có. had ở dạng quá khứ nhưng nói về hiện tại - thực tế là "I don't have a brother".
+form:
+  - label: Với động từ thường
+    pattern: S + wish + S + V-ed / V2
+    example: I wish I had a garden.
+  - label: Với be
+    pattern: S + wish + S + were
+    example: I wish I were taller.
+  - label: Với can
+    pattern: S + wish + S + could + V
+    example: I wish I could fly.
+  - label: Phủ định
+    pattern: S + wish + S + didn't + V / weren't
+    example: I wish it weren't so cold.
+usage:
+  - Thực tế phủ định thì ước khẳng định - I don't know why → I wish I knew why.
+  - Thực tế khẳng định thì ước phủ định - He works too much → I wish he didn't work so much.
+  - were dùng cho mọi ngôi; khi nói chuyện, nhiều người dùng was - I wish I was taller.
+  - Ước điều có thể xảy ra thì dùng hope - I hope you have a good trip.
+signals:
+  - I wish
+  - she wishes
+common_mistakes:
+  - wrong: I wish I have more time.
+    right: I wish I had more time.
+    why: Ước trái với hiện tại → động từ lùi về quá khứ.
+  - wrong: I wish I can sing.
+    right: I wish I could sing.
+    why: can → could.
+  - wrong: I wish you have a nice trip.
+    right: I hope you have a nice trip.
+    why: Chúc điều có thể xảy ra → hope, không dùng wish + mệnh đề hiện tại.
+exercises:
+  - type: choice
+    prompt: I wish I ___ a bigger kitchen.
+    options:
+      - have
+      - had
+      - will have
+    correct: 1
+    explain: Ước trái với hiện tại → had.
+  - type: choice
+    prompt: I wish I ___ speak French.
+    options:
+      - can
+      - will
+      - could
+    correct: 2
+    explain: can → could.
+  - type: choice
+    prompt: I wish my neighbors ___ so noisy.
+    options:
+      - aren't
+      - weren't
+      - don't
+    correct: 1
+    explain: Thực tế họ ồn → ước weren't.
+  - type: gap
+    prompt: I don't know the answer. I wish I ___ (know) it.
+    answer: knew
+    explain: know → knew.
+  - type: gap
+    prompt: He lives far away. I wish he ___ (live) closer.
+    answer: lived
+    explain: live → lived.
+  - type: order
+    words:
+      - have to
+      - I
+      - work
+      - wish
+      - today
+      - I
+      - didn't
+    answer: I wish I didn't have to work today.
+    explain: wish + didn't + V.
+  - type: find_error
+    sentence: I wish I can swim.
+    wrong: can
+    right: could
+    explain: Sau wish, can → could.
+  - type: find_error
+    sentence: She wishes she has a car.
+    wrong: has
+    right: had
+    explain: Sau wish, has → had.
+detect: \bwish(es)?\b
+status: draft

@@ -1,0 +1,13 @@
+lemma: build
+ipa_us: /bɪld/
+cefr: A1
+oxford3000: true
+forms: [builds, built]
+senses:
+  - key: build
+    pos: verb
+    vi: xây, xây dựng
+    en: to make something by putting parts together
+    collocations: [build a house, build a road]
+    example: They want to build a new school here.
+status: draft

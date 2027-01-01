@@ -1,0 +1,101 @@
+slug: past-perfect
+title: Quá khứ hoàn thành
+title_en: Past perfect
+level: B1
+group: tenses
+summary: Dùng khi kể chuyện quá khứ, để nói một việc đã xảy ra trước một việc khác trong quá khứ.
+discover:
+  question:
+    '"When I got to the station, the train had already left." Việc nào xảy ra trước - tôi tới
+    ga hay tàu chạy?'
+  answer: Tàu chạy trước, nên dùng had + V3 (had left). Việc xảy ra sau dùng quá khứ đơn (got).
+form:
+  - label: Khẳng định
+    pattern: S + had + V3
+    example: The train had left.
+  - label: Phủ định
+    pattern: S + had not (hadn't) + V3
+    example: I hadn't checked the name.
+  - label: Nghi vấn
+    pattern: Had + S + V3?
+    example: Had the movie started?
+  - label: Hai việc trong quá khứ
+    pattern: When + S + V-ed / V2, S + had + V3
+    example: When I arrived, they had gone home.
+usage:
+  - Việc xảy ra trước dùng had + V3; việc xảy ra sau dùng quá khứ đơn.
+  - Giải thích lý do cho một việc trong quá khứ - I was tired because I had worked all night.
+  - Nếu kể các việc đúng theo thứ tự xảy ra thì chỉ cần quá khứ đơn - I got up, ate breakfast and
+    went to work.
+signals:
+  - already
+  - just
+  - never ... before
+  - when
+  - by the time
+  - because
+common_mistakes:
+  - wrong: When I got there, the train already left.
+    right: When I got there, the train had already left.
+    why: Tàu chạy trước khi tôi tới → had left.
+  - wrong: She had went home before I called.
+    right: She had gone home before I called.
+    why: Sau had là V3 - go, went, gone.
+  - wrong: Yesterday I had visited my aunt.
+    right: Yesterday I visited my aunt.
+    why: Chỉ có một việc trong quá khứ, không so trước sau → quá khứ đơn.
+exercises:
+  - type: choice
+    prompt: When we arrived, the movie ___.
+    options:
+      - already starts
+      - has already started
+      - had already started
+    correct: 2
+    explain: Phim bắt đầu trước khi chúng tôi đến → had + V3.
+  - type: choice
+    prompt: I couldn't pay because I ___ my card at home.
+    options:
+      - leave
+      - had left
+      - have left
+    correct: 1
+    explain: Để quên thẻ xảy ra trước → had left.
+  - type: choice
+    prompt: She was hungry because she ___ breakfast.
+    options:
+      - doesn't eat
+      - hasn't eaten
+      - hadn't eaten
+    correct: 2
+    explain: Không ăn sáng xảy ra trước, và cả câu ở quá khứ → hadn't eaten.
+  - type: gap
+    prompt: He told me that he had ___ (lose) his phone.
+    answer: lost
+    explain: had + V3 - lose, lost, lost.
+  - type: gap
+    prompt: I had never ___ (see) the sea before that trip.
+    answer: seen
+    explain: had never + V3 - see, saw, seen.
+  - type: order
+    words:
+      - before
+      - closed
+      - I
+      - The shop
+      - arrived
+      - had
+    answer: The shop had closed before I arrived.
+    explain: Việc trước - had closed; việc sau - arrived.
+  - type: find_error
+    sentence: When I called, she had already went to bed.
+    wrong: had already went
+    right: had already gone
+    explain: V3 của go là gone.
+  - type: find_error
+    sentence: I didn't have any money because I have forgotten my bag.
+    wrong: have forgotten
+    right: had forgotten
+    explain: Chuyện quá khứ, quên túi xảy ra trước → had forgotten.
+detect: \bhad(n't)?\b( \w+)? \w+(ed|en|ne|ft|ld|st)\b
+status: draft

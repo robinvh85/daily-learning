@@ -1,0 +1,183 @@
+# Reading lesson (day 41). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: B1
+topic: family
+title: A Quiet Birthday
+order: 41
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: Next Friday, I will be thirty, and my friends want to have a big party.
+    text_vi: Thứ Sáu tới tôi tròn ba mươi, và bạn bè muốn tổ chức một bữa tiệc lớn.
+  - id: p1s2
+    paragraph: 1
+    text_en: They have already found a karaoke bar and invited fifty people.
+    text_vi: Họ đã tìm được quán karaoke và mời năm mươi người.
+  - id: p1s3
+    paragraph: 1
+    text_en: 'There is only one problem: I would rather stay at home.'
+    text_vi: 'Chỉ có một vấn đề: tôi thà ở nhà còn hơn.'
+  - id: p2s1
+    paragraph: 2
+    text_en: I don’t hate parties, but big crowds make me tired.
+    text_vi: Tôi không ghét tiệc tùng, nhưng đám đông làm tôi mệt.
+  - id: p2s2
+    paragraph: 2
+    text_en: I would rather talk to one person for two hours than talk to fifty people for two minutes.
+    text_vi: Tôi thà nói chuyện với một người hai tiếng còn hơn nói với năm mươi người trong hai phút.
+  - id: p2s3
+    paragraph: 2
+    text_en: “You’d better tell them soon,” my brother said.
+    text_vi: “Em nên nói với họ sớm đi,” anh tôi bảo.
+  - id: p2s4
+    paragraph: 2
+    text_en: “You’d better not wait until Friday.”
+    text_vi: “Đừng có để tới thứ Sáu.”
+  - id: p3s1
+    paragraph: 3
+    text_en: So last night, I called my best friend, Nga.
+    text_vi: Nên tối qua, tôi gọi cho Nga, bạn thân nhất của tôi.
+  - id: p3s2
+    paragraph: 3
+    text_en: I was so nervous that my hands were shaking.
+    text_vi: Tôi hồi hộp đến mức tay run.
+  - id: p3s3
+    paragraph: 3
+    text_en: “I’d rather not have a big party,” I said.
+    text_vi: “Mình không muốn làm tiệc lớn đâu,” tôi nói.
+  - id: p3s4
+    paragraph: 3
+    text_en: For a moment, she was silent.
+    text_vi: Nga im lặng một lúc.
+  - id: p4s1
+    paragraph: 4
+    text_en: Then she laughed.
+    text_vi: Rồi bạn ấy bật cười.
+  - id: p4s2
+    paragraph: 4
+    text_en: “Thank goodness,” she said.
+    text_vi: “May quá,” bạn ấy nói.
+  - id: p4s3
+    paragraph: 4
+    text_en: “I would rather eat your mother’s spring rolls than sing karaoke, too.”
+    text_vi: “Mình cũng thích ăn nem mẹ cậu làm hơn là hát karaoke.”
+  - id: p5s1
+    paragraph: 5
+    text_en: 'So the new plan is simple: six friends, one table, and a chocolate cake.'
+    text_vi: 'Vậy là kế hoạch mới rất đơn giản: sáu người bạn, một chiếc bàn và một cái bánh sô-cô-la.'
+  - id: p5s2
+    paragraph: 5
+    text_en: My mother is already worried about the food.
+    text_vi: Mẹ tôi thì đã bắt đầu lo chuyện đồ ăn.
+  - id: p5s3
+    paragraph: 5
+    text_en: “We’d better buy more shrimp,” she says every morning.
+    text_vi: “Phải mua thêm tôm thôi,” sáng nào mẹ cũng nói.
+  - id: p5s4
+    paragraph: 5
+    text_en: “Six people can eat a lot!”
+    text_vi: “Sáu người ăn nhiều lắm đấy!”
+
+focus_words: [karaoke, would rather, crowd, nervous, shake, silent, worried, shrimp]
+
+senses:
+  next: following
+  be: linking
+  'be#3': auxiliary
+  to: infinitive
+  'to#2': recipient
+  'to#3': recipient
+  have: hold
+  'have#2': auxiliary
+  one: number
+  stay: remain
+  make: cause
+  for: duration
+  so: so
+  'so#2': degree
+  last: previous
+  call: phone
+  that: conjunction
+  then: then
+  too: also
+  plan: noun
+  about: topic
+
+ignore: [Nga]
+
+questions:
+  - prompt: What is the writer’s problem?
+    options:
+      - Nobody wants to come to the party
+      - The writer doesn’t want a big party
+      - The karaoke bar is closed
+    correct: 1
+    feedback_ok: 'Đúng: “I would rather stay at home.”'
+    feedback_wrong: Chưa đúng. Đọc câu cuối của đoạn 1.
+    evidence: p1s3
+  - prompt: How does the writer feel about crowds?
+    options:
+      - They make the writer tired
+      - They are exciting
+      - They are dangerous
+    correct: 0
+    feedback_ok: 'Đúng: “Big crowds make me tired.”'
+    feedback_wrong: Chưa đúng. Đọc câu đầu của đoạn 2.
+    evidence: p2s1
+  - prompt: What did the writer’s brother say?
+    options:
+      - Cancel the birthday
+      - Invite more people
+      - Tell your friends soon
+    correct: 2
+    feedback_ok: 'Đúng: “You’d better tell them soon.”'
+    feedback_wrong: Chưa đúng. Đọc hai câu cuối của đoạn 2.
+    evidence: p2s3
+  - prompt: How did Nga feel about the news?
+    options:
+      - Angry
+      - Happy
+      - Sad
+    correct: 1
+    feedback_ok: 'Đúng: Nga cười và nói “Thank goodness”.'
+    feedback_wrong: Chưa đúng. Đọc đoạn 4.
+    evidence: p4s2
+  - prompt: What is the new plan?
+    options:
+      - A dinner at a restaurant
+      - A karaoke night for six people
+      - A small dinner at home with friends
+    correct: 2
+    feedback_ok: 'Đúng: sáu người bạn, một chiếc bàn, và mẹ lo chuẩn bị đồ ăn.'
+    feedback_wrong: Chưa đúng. Đọc đoạn 5.
+    evidence: p5s1
+
+grammar:
+  - point: would-rather-had-better
+    segment: p1s3
+    match: would rather stay
+    note: would rather + V (không có to).
+  - point: would-rather-had-better
+    segment: p2s2
+    match: would rather talk … than talk
+    note: would rather + V + than + V.
+  - point: would-rather-had-better
+    segment: p2s3
+    match: You'd better tell
+    note: You'd = You had. Lời khuyên mạnh.
+  - point: would-rather-had-better
+    segment: p2s4
+    match: You'd better not wait
+    note: 'Phủ định: had better not + V.'
+  - point: would-rather-had-better
+    segment: p3s3
+    match: I'd rather not have
+    note: "I'd = I would. Phủ định: would rather not + V."
+  - point: would-rather-had-better
+    segment: p4s3
+    match: would rather eat … than sing
+  - point: would-rather-had-better
+    segment: p5s3
+    match: We'd better buy

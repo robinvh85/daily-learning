@@ -1,0 +1,13 @@
+lemma: member
+ipa_us: /ˈmembər/
+cefr: A2
+oxford3000: true
+forms: [members]
+senses:
+  - key: member
+    pos: noun
+    vi: thành viên
+    en: a person who belongs to a group
+    collocations: [a member of the club, a new member]
+    example: The club has fifty members.
+status: draft

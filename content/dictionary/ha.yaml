@@ -1,0 +1,11 @@
+lemma: ha
+ipa_us: /hɑː/
+cefr: A1
+oxford3000: false
+senses:
+  - key: ha
+    pos: exclamation
+    vi: ha (tiếng cười)
+    en: used to show that you think something is funny
+    example: Ha! That’s a good joke.
+status: draft

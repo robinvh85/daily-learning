@@ -1,0 +1,13 @@
+lemma: whistle
+ipa_us: /ˈwɪsl/
+cefr: B2
+oxford3000: false
+forms: [whistles]
+senses:
+  - key: whistle
+    pos: noun
+    vi: cái còi
+    en: a small thing that makes a loud, high sound when you blow into it
+    collocations: [blow a whistle]
+    example: The teacher has a whistle.
+status: draft

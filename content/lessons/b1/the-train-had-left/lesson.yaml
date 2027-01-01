@@ -1,0 +1,162 @@
+# Listening lesson (day 32). Original dialogue, en-US voices A/B.
+# A = Rachel. B = David, her coworker. He has just come back from a trip.
+kind: listening
+level: B1
+topic: travel
+title: The Train Had Left
+order: 32
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: How was your trip to Hanoi, David?
+    text_vi: Chuyến đi Hà Nội của anh thế nào, David?
+  - id: l2
+    speaker: B
+    text_en: Don’t ask. When I got to the station, the train had already left.
+    text_vi: Đừng hỏi. Lúc tôi tới ga thì tàu đã chạy mất rồi.
+  - id: l3
+    speaker: A
+    text_en: Oh no! Were you very late?
+    text_vi: Ôi không! Anh trễ nhiều không?
+  - id: l4
+    speaker: B
+    text_en: Only five minutes. I had forgotten my ticket, so I had to go back home.
+    text_vi: Chỉ năm phút. Tôi quên vé, nên phải quay về nhà.
+  - id: l5
+    speaker: A
+    text_en: Couldn’t you show it on your phone?
+    text_vi: Anh không mở vé trên điện thoại được à?
+  - id: l6
+    speaker: B
+    text_en: I had left my phone at home, too.
+    text_vi: Tôi cũng để quên luôn điện thoại ở nhà.
+  - id: l7
+    speaker: A
+    text_en: What a day! So what did you do?
+    text_vi: Đúng là một ngày xui! Rồi anh làm sao?
+  - id: l8
+    speaker: B
+    text_en: I bought a ticket for the next train. It left at midnight.
+    text_vi: Tôi mua vé chuyến sau. Nửa đêm tàu mới chạy.
+  - id: l9
+    speaker: A
+    text_en: Did you have a bed, at least?
+    text_vi: Ít ra anh cũng có giường nằm chứ?
+  - id: l10
+    speaker: B
+    text_en: No. They had sold all the beds before I got there.
+    text_vi: Không. Họ bán hết giường trước khi tôi tới.
+  - id: l11
+    speaker: A
+    text_en: So you sat all night?
+    text_vi: Vậy là anh ngồi cả đêm?
+  - id: l12
+    speaker: B
+    text_en: Yes, next to a man with a guitar.
+    text_vi: Ừ, cạnh một anh ôm đàn ghi-ta.
+  - id: l13
+    speaker: A
+    text_en: Did he play?
+    text_vi: Anh ta có đàn không?
+  - id: l14
+    speaker: B
+    text_en: He had just written a new song, and he wanted my opinion.
+    text_vi: Anh ta vừa viết xong một bài mới, và muốn nghe ý kiến của tôi.
+  - id: l15
+    speaker: A
+    text_en: And was it good?
+    text_vi: Thế có hay không?
+  - id: l16
+    speaker: B
+    text_en: The first time, yes.
+    text_vi: Lần đầu thì hay.
+
+focus_words: [station, ticket, midnight, at least, guitar, opinion, forget]
+
+senses:
+  be: linking
+  to: direction
+  get: arrive
+  train: train
+  have: auxiliary
+  'have#4': own
+  leave: leave
+  'leave#2': put
+  so: so
+  on: place
+  too: also
+  do: auxiliary
+  'do#2': action
+  for: purpose
+  next: following
+  at: time
+  play: music
+  first: first
+  time: occasion
+
+ignore: [Hanoi, David]
+
+dictation:
+  - segment: l4
+    before: Only five minutes. I had forgotten my
+    answer: ticket
+    after: ', so I had to go back home.'
+  - segment: l8
+    before: I bought a ticket for the next train. It left at
+    answer: midnight
+    after: '.'
+  - segment: l14
+    before: He had just written a new song, and he wanted my
+    answer: opinion
+    after: '.'
+
+questions:
+  - prompt: Why did David go back home?
+    options:
+      - He was sick
+      - He didn’t have his ticket
+      - The station was closed
+    correct: 1
+    feedback_ok: 'Đúng: “I had forgotten my ticket.”'
+    feedback_wrong: Chưa đúng. Nghe lại lý do David đến trễ.
+    evidence: l4
+  - prompt: Why did David sit all night?
+    options:
+      - There were no beds left
+      - Beds were too expensive
+      - He likes sitting
+    correct: 0
+    feedback_ok: 'Đúng: “They had sold all the beds.”'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn nói về giường nằm.
+    evidence: l10
+  - prompt: What does David mean by “The first time, yes”?
+    options:
+      - He wrote the song
+      - He didn’t hear the song
+      - The man played the song too many times
+    correct: 2
+    feedback_ok: 'Đúng: nghe lần đầu thì hay, nghe cả đêm thì hết hay.'
+    feedback_wrong: Chưa đúng. David ngồi cạnh người đó cả đêm.
+    evidence: l16
+
+grammar:
+  - point: past-perfect
+    segment: l2
+    match: got … had already left
+    note: Tàu chạy trước (had left), tôi tới sau (got).
+  - point: past-perfect
+    segment: l4
+    match: had forgotten
+    note: 'Phân biệt: had forgotten (had + V3) và had to go (phải đi).'
+  - point: past-perfect
+    segment: l6
+    match: had left
+    note: Để quên điện thoại trước khi ra ga.
+  - point: past-perfect
+    segment: l10
+    match: had sold … before I got
+    note: before cho biết việc nào xảy ra trước.
+  - point: past-perfect
+    segment: l14
+    match: had just written

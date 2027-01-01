@@ -1,0 +1,12 @@
+lemma: life
+ipa_us: /laɪf/
+cefr: A1
+oxford3000: true
+senses:
+  - key: life
+    pos: noun
+    vi: cuộc sống, cuộc đời
+    en: the time when you are alive, or the way you live
+    collocations: [city life, in my life]
+    example: Life in a small town is quiet.
+status: draft

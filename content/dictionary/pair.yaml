@@ -1,0 +1,13 @@
+lemma: pair
+ipa_us: /per/
+cefr: A1
+oxford3000: true
+forms: [pairs]
+senses:
+  - key: pair
+    pos: noun
+    vi: đôi, cặp
+    en: two things of the same kind that are used together
+    collocations: [a pair of shoes, a pair of socks]
+    example: I need a new pair of shoes.
+status: draft

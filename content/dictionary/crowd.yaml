@@ -1,0 +1,13 @@
+lemma: crowd
+ipa_us: /kraʊd/
+cefr: A2
+oxford3000: true
+forms: [crowds]
+senses:
+  - key: crowd
+    pos: noun
+    vi: đám đông
+    en: a large group of people in one place
+    collocations: [a big crowd, in the crowd]
+    example: There was a crowd outside the store.
+status: draft

@@ -107,6 +107,7 @@ senses:
   make: create
   in: time
   time: occasion
+  water: water
 
 ignore: []
 

@@ -1,0 +1,13 @@
+lemma: finger
+ipa_us: /ˈfɪŋɡər/
+cefr: A2
+oxford3000: true
+forms: [fingers]
+senses:
+  - key: finger
+    pos: noun
+    vi: ngón tay
+    en: one of the five long parts at the end of your hand
+    collocations: [cut my finger, long fingers]
+    example: She cut her finger in the kitchen.
+status: draft

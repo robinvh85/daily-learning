@@ -1,0 +1,13 @@
+lemma: uniform
+ipa_us: /ˈjuːnɪfɔːrm/
+cefr: A2
+oxford3000: true
+forms: [uniforms]
+senses:
+  - key: uniform
+    pos: noun
+    vi: đồng phục
+    en: special clothes that people wear at work or school
+    collocations: [a school uniform, wear a uniform]
+    example: Nurses wear a uniform at work.
+status: draft

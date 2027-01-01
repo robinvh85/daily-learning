@@ -1,0 +1,13 @@
+lemma: bridge
+ipa_us: /brɪdʒ/
+cefr: A2
+oxford3000: true
+forms: [bridges]
+senses:
+  - key: bridge
+    pos: noun
+    vi: cây cầu
+    en: something built over a river or road so that people can cross it
+    collocations: [cross a bridge, under the bridge]
+    example: The bridge is closed today.
+status: draft

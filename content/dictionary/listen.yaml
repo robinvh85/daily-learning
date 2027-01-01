@@ -1,0 +1,13 @@
+lemma: listen
+ipa_us: /ˈlɪsn/
+cefr: A1
+oxford3000: true
+forms: [listens, listened, listening]
+senses:
+  - key: listen
+    pos: verb
+    vi: nghe, nghe lời
+    en: to pay attention to a sound or to what someone says
+    collocations: [listen carefully, never listen]
+    example: Listen! Someone is at the door.
+status: draft

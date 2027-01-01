@@ -1,0 +1,12 @@
+lemma: honestly
+ipa_us: /ˈɑːnɪstli/
+cefr: B1
+oxford3000: false
+senses:
+  - key: honestly
+    pos: adverb
+    vi: thật lòng mà nói
+    en: used to say that you are telling the truth
+    collocations: [honestly speaking]
+    example: Honestly, I didn’t like the food.
+status: draft

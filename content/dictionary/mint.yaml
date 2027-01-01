@@ -1,0 +1,12 @@
+lemma: mint
+ipa_us: /mɪnt/
+cefr: B1
+oxford3000: false
+senses:
+  - key: mint
+    pos: noun
+    vi: bạc hà
+    en: a green plant with a fresh smell, used in food and tea
+    collocations: [mint tea, fresh mint]
+    example: Put some mint in the tea.
+status: draft

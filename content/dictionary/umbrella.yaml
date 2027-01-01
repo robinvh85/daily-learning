@@ -1,0 +1,13 @@
+lemma: umbrella
+ipa_us: /ʌmˈbrelə/
+cefr: A1
+oxford3000: false
+forms: [umbrellas]
+senses:
+  - key: umbrella
+    pos: noun
+    vi: cái ô, cái dù
+    en: a thing that you hold over your head when it rains
+    collocations: [under an umbrella, bring an umbrella]
+    example: Take an umbrella. It’s raining.
+status: draft

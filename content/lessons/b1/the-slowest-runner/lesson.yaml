@@ -1,0 +1,179 @@
+# Reading lesson (day 39). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: B1
+topic: health
+title: The Slowest Runner
+order: 39
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: Last Sunday, I ran my first half marathon, and I finished in last place.
+    text_vi: Chủ nhật tuần trước, tôi chạy bán marathon lần đầu, và về đích cuối cùng.
+  - id: p1s2
+    paragraph: 1
+    text_en: Although I was the slowest runner, it was one of the best days of my life.
+    text_vi: Dù tôi là người chạy chậm nhất, đó là một trong những ngày đẹp nhất đời tôi.
+  - id: p2s1
+    paragraph: 2
+    text_en: I started training six months ago, even though I had never liked sports.
+    text_vi: Tôi bắt đầu tập từ sáu tháng trước, dù trước giờ chưa từng thích thể thao.
+  - id: p2s2
+    paragraph: 2
+    text_en: Despite the heat, I ran three times a week.
+    text_vi: Bất chấp trời nóng, tôi chạy ba buổi mỗi tuần.
+  - id: p2s3
+    paragraph: 2
+    text_en: Although my friends invited me to parties, I went to bed early.
+    text_vi: Dù bạn bè rủ đi tiệc, tôi vẫn đi ngủ sớm.
+  - id: p3s1
+    paragraph: 3
+    text_en: On the day of the race, it rained heavily.
+    text_vi: Vào ngày đua, trời mưa rất to.
+  - id: p3s2
+    paragraph: 3
+    text_en: Despite the rain, hundreds of people came to cheer.
+    text_vi: Bất chấp mưa, hàng trăm người vẫn đến cổ vũ.
+  - id: p3s3
+    paragraph: 3
+    text_en: After fifteen kilometers, I wanted to stop.
+    text_vi: Sau mười lăm cây số, tôi muốn dừng lại.
+  - id: p3s4
+    paragraph: 3
+    text_en: My shoes were full of water, and everyone else was far away.
+    text_vi: Giày tôi sũng nước, và những người khác đã ở rất xa.
+  - id: p4s1
+    paragraph: 4
+    text_en: Then I saw an old woman under an umbrella.
+    text_vi: Rồi tôi thấy một bà cụ đứng dưới chiếc ô.
+  - id: p4s2
+    paragraph: 4
+    text_en: Even though she didn’t know me, she shouted, “You can do it!”
+    text_vi: 'Dù không quen tôi, bà vẫn hô to: “Cháu làm được mà!”'
+  - id: p4s3
+    paragraph: 4
+    text_en: So I kept running.
+    text_vi: Thế là tôi chạy tiếp.
+  - id: p5s1
+    paragraph: 5
+    text_en: When I crossed the finish line, the staff were already carrying the chairs away.
+    text_vi: Khi tôi qua vạch đích, ban tổ chức đã đang dọn ghế.
+  - id: p5s2
+    paragraph: 5
+    text_en: Despite being last, I got the same medal as everyone else.
+    text_vi: Dù về cuối, tôi vẫn nhận được tấm huy chương giống mọi người.
+  - id: p5s3
+    paragraph: 5
+    text_en: It is hanging on my wall now, although it is only plastic.
+    text_vi: Giờ nó treo trên tường nhà tôi, dù chỉ bằng nhựa.
+
+focus_words: [although, despite, race, heavily, cheer, umbrella, cross, medal, hang]
+
+senses:
+  last: previous
+  'last#2': final
+  'last#3': final
+  run: move
+  first: first
+  in: in
+  be: linking
+  'be#4': location
+  'be#5': auxiliary
+  'be#7': auxiliary
+  one: pronoun
+  train: practice
+  have: auxiliary
+  like: enjoy
+  time: occasion
+  to: infinitive
+  'to#1': direction
+  on: place
+  'on#1': day
+  stop: stop
+  water: water
+  then: then
+  see: see
+  do: action
+  so: so
+  keep: continue
+  get: obtain
+  as: comparison
+
+ignore: []
+
+questions:
+  - prompt: What was the writer’s result?
+    options:
+      - First place
+      - Third place
+      - Last place
+    correct: 2
+    feedback_ok: 'Đúng: “I finished in last place.”'
+    feedback_wrong: Chưa đúng. Đọc câu đầu tiên.
+    evidence: p1s1
+  - prompt: What did the writer think about sports before?
+    options:
+      - The writer didn’t like them
+      - The writer loved running
+      - The writer only liked swimming
+    correct: 0
+    feedback_ok: 'Đúng: “I had never liked sports.”'
+    feedback_wrong: Chưa đúng. Đọc câu đầu của đoạn 2.
+    evidence: p2s1
+  - prompt: What was the weather like on the day of the race?
+    options:
+      - Hot and dry
+      - Very rainy
+      - Cold and windy
+    correct: 1
+    feedback_ok: 'Đúng: “It rained heavily.” Trời nóng là lúc tập.'
+    feedback_wrong: Chưa đúng. Đọc câu đầu của đoạn 3.
+    evidence: p3s1
+  - prompt: Who helped the writer keep going?
+    options:
+      - A friend at a party
+      - Another runner
+      - A woman the writer didn’t know
+    correct: 2
+    feedback_ok: 'Đúng: bà cụ không quen nhưng vẫn cổ vũ.'
+    feedback_wrong: Chưa đúng. Đọc đoạn 4.
+    evidence: p4s2
+  - prompt: Why is the medal special to the writer?
+    options:
+      - It is made of gold
+      - It shows that the writer didn’t give up
+      - It was the only medal
+    correct: 1
+    feedback_ok: 'Đúng: huy chương chỉ bằng nhựa, nhưng người viết đã chạy tới cùng.'
+    feedback_wrong: Chưa đúng. Nghĩ xem người viết đã vượt qua những gì.
+    evidence: p5s2
+
+grammar:
+  - point: although-despite
+    segment: p1s2
+    match: Although I was
+    note: although + mệnh đề (S + V).
+  - point: although-despite
+    segment: p2s1
+    match: even though I had
+    note: even though mạnh hơn although.
+  - point: although-despite
+    segment: p2s2
+    match: Despite the heat
+    note: despite + danh từ.
+  - point: although-despite
+    segment: p3s2
+    match: Despite the rain
+  - point: although-despite
+    segment: p4s2
+    match: Even though she didn't
+    note: Vế sau không có but.
+  - point: although-despite
+    segment: p5s2
+    match: Despite being
+    note: despite + V-ing.
+  - point: although-despite
+    segment: p5s3
+    match: although it is
+    note: although có thể đứng giữa câu.

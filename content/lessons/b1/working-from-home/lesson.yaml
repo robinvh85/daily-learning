@@ -1,0 +1,161 @@
+# Listening lesson (day 39). Original dialogue, en-US voices A/B.
+# A = Diana. B = Mark, who works at home.
+kind: listening
+level: B1
+topic: work
+title: Working from Home
+order: 39
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: How do you like working from home, Mark?
+    text_vi: Anh thấy làm việc ở nhà thế nào, Mark?
+  - id: l2
+    speaker: B
+    text_en: I love it, although it can be lonely.
+    text_vi: Tôi thích lắm, dù đôi khi hơi cô đơn.
+  - id: l3
+    speaker: A
+    text_en: Really? Even though you have two kids and a dog?
+    text_vi: Thật à? Dù nhà anh có hai đứa nhỏ và một con chó?
+  - id: l4
+    speaker: B
+    text_en: Ha! OK, it’s not quiet. But I miss my coworkers.
+    text_vi: Ha! Ừ thì không yên tĩnh. Nhưng tôi nhớ đồng nghiệp.
+  - id: l5
+    speaker: A
+    text_en: Can you focus with all that noise?
+    text_vi: Ồn vậy anh tập trung được không?
+  - id: l6
+    speaker: B
+    text_en: Yes, despite the noise. I wear headphones.
+    text_vi: Được, mặc cho ồn. Tôi đeo tai nghe.
+  - id: l7
+    speaker: A
+    text_en: I prefer the office, even though the trip takes an hour.
+    text_vi: Tôi thích lên văn phòng hơn, dù đi mất một tiếng.
+  - id: l8
+    speaker: B
+    text_en: An hour? Every day?
+    text_vi: Một tiếng? Ngày nào cũng vậy?
+  - id: l9
+    speaker: A
+    text_en: Yes. Although it’s long, I can read on the bus.
+    text_vi: Ừ. Dù lâu nhưng tôi đọc sách trên xe buýt được.
+  - id: l10
+    speaker: B
+    text_en: That’s nice. I haven’t finished a book since January.
+    text_vi: Hay đấy. Từ tháng Một tới giờ tôi chưa đọc xong cuốn nào.
+  - id: l11
+    speaker: A
+    text_en: So would you like to come back to the office?
+    text_vi: Vậy anh có muốn quay lại văn phòng không?
+  - id: l12
+    speaker: B
+    text_en: Maybe twice a week, despite the traffic.
+    text_vi: Có lẽ mỗi tuần hai buổi, dù kẹt xe.
+  - id: l13
+    speaker: A
+    text_en: You should ask the boss. She’s very kind.
+    text_vi: Anh nên hỏi sếp. Sếp tốt lắm.
+  - id: l14
+    speaker: B
+    text_en: I did. She said yes, although she wants me there on Mondays.
+    text_vi: Tôi hỏi rồi. Sếp đồng ý, dù sếp muốn tôi có mặt vào thứ Hai.
+  - id: l15
+    speaker: A
+    text_en: Great! Then we can have lunch together.
+    text_vi: Tuyệt! Vậy mình ăn trưa cùng nhau được rồi.
+
+focus_words: [lonely, although, despite, noise, headphones, prefer, traffic]
+
+senses:
+  do: auxiliary
+  like: enjoy
+  'like#2': would_like
+  work: work
+  be: linking
+  have: own
+  'have#2': eat_drink
+  miss: miss
+  that: that
+  take: time
+  on: place
+  'on#2': day
+  book: book
+  so: so
+  to: infinitive
+  'to#2': direction
+  kind: kind
+  then: in_that_case
+
+ignore: [Mark]
+
+dictation:
+  - segment: l2
+    before: I love it, although it can be
+    answer: lonely
+    after: '.'
+  - segment: l6
+    before: Yes, despite the noise. I wear
+    answer: headphones
+    after: '.'
+  - segment: l12
+    before: Maybe twice a week, despite the
+    answer: traffic
+    after: '.'
+
+questions:
+  - prompt: What does Mark miss when he works from home?
+    options:
+      - His office chair
+      - His coworkers
+      - The bus
+    correct: 1
+    feedback_ok: 'Đúng: “I miss my coworkers.”'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn nói về chuyện cô đơn.
+    evidence: l4
+  - prompt: What does Diana do on the way to work?
+    options:
+      - She reads
+      - She sleeps
+      - She calls her kids
+    correct: 0
+    feedback_ok: 'Đúng: “I can read on the bus.”'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn nói về chuyến đi một tiếng.
+    evidence: l9
+  - prompt: What did Mark’s boss say?
+    options:
+      - He must come every day
+      - He can’t come back
+      - He can come back, but he must be there on Mondays
+    correct: 2
+    feedback_ok: 'Đúng: sếp đồng ý nhưng muốn Mark có mặt thứ Hai.'
+    feedback_wrong: Chưa đúng. Nghe lại câu cuối của Mark.
+    evidence: l14
+
+grammar:
+  - point: although-despite
+    segment: l2
+    match: although it can be
+  - point: although-despite
+    segment: l3
+    match: Even though you have
+  - point: although-despite
+    segment: l6
+    match: despite the noise
+    note: despite + danh từ, không có of.
+  - point: although-despite
+    segment: l7
+    match: even though the trip takes
+  - point: although-despite
+    segment: l9
+    match: Although it's long
+    note: Đã có Although thì không thêm but.
+  - point: although-despite
+    segment: l12
+    match: despite the traffic
+  - point: although-despite
+    segment: l14
+    match: although she wants

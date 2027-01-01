@@ -104,6 +104,7 @@ senses:
   last: previous
   could: ability
   about: topic
+  report: document
 
 ignore: [Diaz]
 

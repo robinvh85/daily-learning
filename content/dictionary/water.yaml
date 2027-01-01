@@ -2,6 +2,7 @@ lemma: water
 ipa_us: /ˈwɔːtər/
 cefr: A1
 oxford3000: true
+forms: [waters, watered, watering]
 senses:
   - key: water
     pos: noun
@@ -9,4 +10,10 @@ senses:
     en: the clear liquid in rivers, seas and rain, that people drink
     collocations: [a glass of water, drink water, in the water]
     example: Please drink a lot of water when it’s hot.
+  - key: verb
+    pos: verb
+    vi: tưới (cây)
+    en: to put water on plants
+    collocations: [water the plants]
+    example: She waters the flowers every morning.
 status: reviewed

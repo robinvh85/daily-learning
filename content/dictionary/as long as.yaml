@@ -1,0 +1,19 @@
+lemma: as long as
+ipa_us: /əz ˈlɔːŋ əz/
+cefr: B1
+oxford3000: false
+is_phrase: true
+senses:
+  - key: condition
+    pos: conjunction
+    vi: miễn là
+    en: only if
+    collocations: [as long as you are careful]
+    example: You can stay as long as you are quiet.
+  - key: same_length
+    pos: phrase
+    vi: lâu bằng, lâu như
+    en: for the same amount of time as
+    collocations: [as long as I did]
+    example: I didn’t wait as long as you did.
+status: draft

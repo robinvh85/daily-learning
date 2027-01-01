@@ -1,0 +1,13 @@
+lemma: kid
+ipa_us: /kɪd/
+cefr: A2
+oxford3000: true
+forms: [kids]
+senses:
+  - key: kid
+    pos: noun
+    vi: đứa trẻ, con (thân mật)
+    en: an informal word for a child
+    collocations: [two kids, when I was a kid]
+    example: Their kids go to the same school.
+status: draft

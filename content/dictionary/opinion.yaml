@@ -1,0 +1,13 @@
+lemma: opinion
+ipa_us: /əˈpɪnjən/
+cefr: A2
+oxford3000: true
+forms: [opinions]
+senses:
+  - key: opinion
+    pos: noun
+    vi: ý kiến
+    en: what you think about something
+    collocations: [in my opinion, ask for an opinion]
+    example: What is your opinion of this song?
+status: draft

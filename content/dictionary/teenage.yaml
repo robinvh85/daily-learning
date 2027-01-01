@@ -1,0 +1,12 @@
+lemma: teenage
+ipa_us: /ˈtiːneɪdʒ/
+cefr: A2
+oxford3000: true
+senses:
+  - key: teenage
+    pos: adjective
+    vi: tuổi teen (13–19 tuổi)
+    en: between 13 and 19 years old
+    collocations: [a teenage girl, teenage children]
+    example: They have two teenage sons.
+status: draft

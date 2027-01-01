@@ -1,0 +1,12 @@
+lemma: wrong
+ipa_us: /rɔːŋ/
+cefr: A1
+oxford3000: true
+senses:
+  - key: wrong
+    pos: adjective
+    vi: sai, nhầm; (What's wrong?) có chuyện gì vậy
+    en: not correct
+    collocations: [the wrong bus, a wrong answer]
+    example: You have the wrong number.
+status: draft

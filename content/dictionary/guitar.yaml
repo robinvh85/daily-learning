@@ -1,0 +1,13 @@
+lemma: guitar
+ipa_us: /ɡɪˈtɑːr/
+cefr: A1
+oxford3000: true
+forms: [guitars]
+senses:
+  - key: guitar
+    pos: noun
+    vi: đàn ghi-ta
+    en: a musical instrument with six strings
+    collocations: [play the guitar, a new guitar]
+    example: He plays the guitar very well.
+status: draft

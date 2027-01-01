@@ -1,0 +1,12 @@
+lemma: groceries
+ipa_us: /ˈɡroʊsəriz/
+cefr: A2
+oxford3000: false
+senses:
+  - key: groceries
+    pos: noun
+    vi: đồ đi chợ, thực phẩm mua ở siêu thị
+    en: food and other things that you buy for your home
+    collocations: [buy groceries, a bag of groceries]
+    example: We buy groceries on Saturday.
+status: draft

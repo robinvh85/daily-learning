@@ -1,0 +1,13 @@
+lemma: wedding
+ipa_us: /ˈwedɪŋ/
+cefr: A2
+oxford3000: true
+forms: [weddings]
+senses:
+  - key: wedding
+    pos: noun
+    vi: đám cưới
+    en: the event when two people get married
+    collocations: [go to a wedding, a wedding card]
+    example: Their wedding is in June.
+status: draft

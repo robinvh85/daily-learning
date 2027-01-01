@@ -1,0 +1,12 @@
+lemma: although
+ipa_us: /ɔːlˈðoʊ/
+cefr: A2
+oxford3000: true
+senses:
+  - key: although
+    pos: conjunction
+    vi: mặc dù, dù
+    en: used to say that something is surprising after another fact
+    collocations: [although it was late, although I was tired]
+    example: Although it was cold, we went swimming.
+status: draft

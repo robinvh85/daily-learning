@@ -1,0 +1,12 @@
+lemma: both
+ipa_us: /boʊθ/
+cefr: A1
+oxford3000: true
+senses:
+  - key: both
+    pos: determiner
+    vi: cả hai
+    en: used to talk about two people or things together
+    collocations: [both of them, we both]
+    example: Both my sisters live in Hue.
+status: draft

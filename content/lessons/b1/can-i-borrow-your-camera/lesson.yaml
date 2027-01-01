@@ -1,0 +1,154 @@
+# Listening lesson (day 42). Original dialogue, en-US voices A/B.
+# A = Ivy. B = Leo, her brother.
+kind: listening
+level: B1
+topic: hobbies
+title: Can I Borrow Your Camera?
+order: 42
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: Leo, can I borrow your camera this weekend?
+    text_vi: Leo, cuối tuần này em mượn máy ảnh của anh được không?
+  - id: l2
+    speaker: B
+    text_en: Sure, as long as you’re careful with it.
+    text_vi: Được, miễn là em cẩn thận.
+  - id: l3
+    speaker: A
+    text_en: I promise. I won’t touch it unless my hands are clean.
+    text_vi: Em hứa. Tay không sạch thì em không đụng vào.
+  - id: l4
+    speaker: B
+    text_en: Good. Take this extra battery in case the first one dies.
+    text_vi: Tốt. Cầm theo cục pin dự phòng này phòng khi cục kia hết.
+  - id: l5
+    speaker: A
+    text_en: Thanks. Is it OK in the rain?
+    text_vi: Cảm ơn anh. Trời mưa dùng được không?
+  - id: l6
+    speaker: B
+    text_en: It’s fine as long as it stays in the bag.
+    text_vi: Không sao, miễn là nó ở trong túi.
+  - id: l7
+    speaker: A
+    text_en: Got it. I’ll take an umbrella in case it rains.
+    text_vi: Em hiểu rồi. Em sẽ mang ô phòng khi trời mưa.
+  - id: l8
+    speaker: B
+    text_en: Where are you going, anyway?
+    text_vi: Mà em đi đâu thế?
+  - id: l9
+    speaker: A
+    text_en: To our cousin’s wedding. I’m the photographer!
+    text_vi: Đi đám cưới anh họ mình. Em là thợ chụp ảnh!
+  - id: l10
+    speaker: B
+    text_en: You? Have you ever used a real camera?
+    text_vi: Em á? Em dùng máy ảnh thật bao giờ chưa?
+  - id: l11
+    speaker: A
+    text_en: No, but it’s easy, isn’t it?
+    text_vi: Chưa, nhưng dễ mà, đúng không?
+  - id: l12
+    speaker: B
+    text_en: Not unless you practice! Come here tonight, and I’ll teach you.
+    text_vi: Không tập thì không dễ đâu! Tối nay qua đây anh dạy cho.
+  - id: l13
+    speaker: A
+    text_en: Great! I’ll bring dinner.
+    text_vi: Tuyệt! Em sẽ mang bữa tối qua.
+  - id: l14
+    speaker: B
+    text_en: Then you can keep the camera until Tuesday, as long as there’s dessert.
+    text_vi: Vậy em cứ giữ máy tới thứ Ba, miễn là có món tráng miệng.
+
+focus_words: [borrow, careful, battery, umbrella, photographer, real, dessert]
+
+senses:
+  'as long as': condition
+  be: linking
+  clean: adjective
+  take: hold
+  first: first
+  one: pronoun
+  die: battery
+  in: in
+  stay: keep_being
+  where: where
+  go: go
+  to: direction
+  have: auxiliary
+  then: in_that_case
+  keep: continue
+
+ignore: [Leo]
+
+dictation:
+  - segment: l4
+    before: Good. Take this extra
+    answer: battery
+    after: in case the first one dies.
+  - segment: l9
+    before: To our cousin’s wedding. I’m the
+    answer: photographer
+    after: '!'
+  - segment: l14
+    before: Then you can keep the camera until Tuesday, as long as there’s
+    answer: dessert
+    after: '.'
+
+questions:
+  - prompt: When will Ivy touch the camera?
+    options:
+      - Only when Leo is there
+      - Only when her hands are clean
+      - Only in the rain
+    correct: 1
+    feedback_ok: 'Đúng: “I won’t touch it unless my hands are clean.”'
+    feedback_wrong: Chưa đúng. Nghe lại lời hứa của Ivy.
+    evidence: l3
+  - prompt: Why does Ivy need the camera?
+    options:
+      - She is going on vacation
+      - She wants to sell it
+      - She will take photos at a wedding
+    correct: 2
+    feedback_ok: 'Đúng: Ivy chụp ảnh đám cưới của anh họ.'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn Leo hỏi đi đâu.
+    evidence: l9
+  - prompt: What will Leo do tonight?
+    options:
+      - Teach Ivy to use the camera
+      - Go to the wedding
+      - Buy a new battery
+    correct: 0
+    feedback_ok: 'Đúng: “Come here tonight, and I’ll teach you.”'
+    feedback_wrong: Chưa đúng. Nghe lại phần cuối.
+    evidence: l12
+
+grammar:
+  - point: unless-as-long-as-in-case
+    segment: l2
+    match: as long as you're careful
+  - point: unless-as-long-as-in-case
+    segment: l3
+    match: unless my hands are
+    note: Chỉ đụng vào khi tay sạch.
+  - point: unless-as-long-as-in-case
+    segment: l4
+    match: in case the first one dies
+    note: Mang sẵn từ trước, pin hết hay không cũng mang.
+  - point: unless-as-long-as-in-case
+    segment: l6
+    match: as long as it stays
+  - point: unless-as-long-as-in-case
+    segment: l7
+    match: in case it rains
+  - point: unless-as-long-as-in-case
+    segment: l12
+    match: unless you practice
+  - point: unless-as-long-as-in-case
+    segment: l14
+    match: as long as there's

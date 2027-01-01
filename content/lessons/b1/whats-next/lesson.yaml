@@ -1,0 +1,198 @@
+# Listening lesson (day 45). Original dialogue, en-US voices A/B.
+# A = Ms. Reed, an English teacher. B = Phong, a student (see keep-going, day 30).
+kind: listening
+level: B1
+topic: education
+title: What’s Next?
+order: 45
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: Phong, you’ve been working hard, haven’t you?
+    text_vi: Phong, dạo này em chăm lắm phải không?
+  - id: l2
+    speaker: B
+    text_en: Yes! I’ve been reading in English every night.
+    text_vi: Vâng! Tối nào em cũng đọc tiếng Anh.
+  - id: l3
+    speaker: A
+    text_en: I can see that. Your last story was so good that I read it twice.
+    text_vi: Cô thấy rồi. Truyện em viết lần trước hay đến mức cô đọc hai lần.
+  - id: l4
+    speaker: B
+    text_en: Thank you! My partner had checked it before I sent it.
+    text_vi: Em cảm ơn cô! Bạn học cùng đã kiểm tra giúp em trước khi em gửi.
+  - id: l5
+    speaker: A
+    text_en: Good idea. Do you know what you want to do next?
+    text_vi: Ý hay đấy. Em biết tiếp theo mình muốn làm gì chưa?
+  - id: l6
+    speaker: B
+    text_en: I wish I could study in Australia, but it must be very expensive.
+    text_vi: Em ước được du học Úc, nhưng chắc là đắt lắm.
+  - id: l7
+    speaker: A
+    text_en: It might not be as expensive as you think.
+    text_vi: Có thể không đắt như em nghĩ đâu.
+  - id: l8
+    speaker: B
+    text_en: Really? Could you tell me where I can find more information?
+    text_vi: Thật ạ? Cô cho em hỏi em tìm thêm thông tin ở đâu được ạ?
+  - id: l9
+    speaker: A
+    text_en: I’ll send you a website. The form must be sent before March.
+    text_vi: Cô sẽ gửi em một trang web. Đơn phải được gửi trước tháng Ba.
+  - id: l10
+    speaker: B
+    text_en: March? Then I’d better start tonight!
+    text_vi: Tháng Ba ạ? Vậy em phải bắt đầu ngay tối nay!
+  - id: l11
+    speaker: A
+    text_en: You’ll need a good photo, too.
+    text_vi: Em sẽ cần một tấm ảnh đẹp nữa.
+  - id: l12
+    speaker: B
+    text_en: I had one taken last week, in case I needed it.
+    text_vi: Tuần trước em đi chụp rồi, phòng khi cần.
+  - id: l13
+    speaker: A
+    text_en: Wonderful! And keep speaking, even though you’re shy.
+    text_vi: Tuyệt vời! Và cứ nói tiếp nhé, dù em nhút nhát.
+  - id: l14
+    speaker: B
+    text_en: I’m not as shy as before. I’d rather make mistakes than say nothing.
+    text_vi: Em không còn nhút nhát như trước nữa. Em thà mắc lỗi còn hơn không nói gì.
+  - id: l15
+    speaker: A
+    text_en: That’s the best answer I’ve heard all year!
+    text_vi: Đó là câu trả lời hay nhất cô nghe cả năm nay!
+
+focus_words: [partner, information, website, form, wonderful, shy, mistake]
+
+senses:
+  be: linking
+  'be#1': auxiliary
+  'be#2': auxiliary
+  'be#6': auxiliary
+  work: work
+  hard: adverb
+  in: in
+  see: see
+  that: that
+  'that#2': conjunction
+  last: previous
+  so: degree
+  have: own
+  'have#1': auxiliary
+  'have#2': causative
+  do: auxiliary
+  'do#2': action
+  to: infinitive
+  next: following
+  wish: verb
+  could: ability
+  'could#2': request
+  must: deduction
+  'must#2': obligation
+  as: comparison
+  where: where
+  then: in_that_case
+  too: also
+  one: pronoun
+  take: photo
+  keep: continue
+  speak: speak
+  make: create
+  answer: noun
+
+ignore: [Phong, Australia]
+
+dictation:
+  - segment: l8
+    before: Really? Could you tell me where I can find more
+    answer: information
+    after: '?'
+  - segment: l9
+    before: I’ll send you a website. The
+    answer: form
+    after: must be sent before March.
+  - segment: l14
+    before: I’m not as shy as before. I’d rather make
+    answer: mistakes
+    after: than say nothing.
+
+questions:
+  - prompt: Who checked Phong’s story?
+    options:
+      - Ms. Reed
+      - His partner
+      - His brother
+    correct: 1
+    feedback_ok: 'Đúng: “My partner had checked it before I sent it.”'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn nói về truyện của Phong.
+    evidence: l4
+  - prompt: What does Phong want to do?
+    options:
+      - Study in Australia
+      - Write a book
+      - Become a teacher
+    correct: 0
+    feedback_ok: 'Đúng: “I wish I could study in Australia.”'
+    feedback_wrong: Chưa đúng. Nghe lại câu trả lời cho “what you want to do next”.
+    evidence: l6
+  - prompt: What does Phong already have for the form?
+    options:
+      - A letter from Ms. Reed
+      - The money
+      - A photo
+    correct: 2
+    feedback_ok: 'Đúng: tuần trước Phong đã đi chụp ảnh.'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn nói về ảnh.
+    evidence: l12
+
+grammar:
+  - point: review-days-31-44
+    segment: l1
+    match: you've been working … haven't you
+    note: Hoàn thành tiếp diễn (ngày 31) + câu hỏi đuôi (ngày 36).
+  - point: review-days-31-44
+    segment: l3
+    match: so good that
+    note: so … that (ngày 33).
+  - point: review-days-31-44
+    segment: l4
+    match: had checked … before I sent
+    note: Quá khứ hoàn thành (ngày 32).
+  - point: review-days-31-44
+    segment: l5
+    match: Do you know what you want
+    note: Câu hỏi gián tiếp (ngày 37).
+  - point: review-days-31-44
+    segment: l6
+    match: wish I could … must be
+    note: wish (ngày 43); suy đoán với must (ngày 34).
+  - point: review-days-31-44
+    segment: l7
+    match: as expensive as
+    note: as … as (ngày 40).
+  - point: review-days-31-44
+    segment: l9
+    match: must be sent
+    note: Bị động với must (ngày 35).
+  - point: review-days-31-44
+    segment: l10
+    match: I'd better start
+    note: had better (ngày 41).
+  - point: review-days-31-44
+    segment: l12
+    match: had one taken … in case I needed
+    note: have something done (ngày 44); in case (ngày 42).
+  - point: review-days-31-44
+    segment: l13
+    match: even though you're
+    note: even though (ngày 39).
+  - point: review-days-31-44
+    segment: l14
+    match: I'd rather make … than say
+    note: would rather … than (ngày 41).

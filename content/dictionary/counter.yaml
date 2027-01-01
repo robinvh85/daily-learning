@@ -1,0 +1,13 @@
+lemma: counter
+ipa_us: /ˈkaʊntər/
+cefr: B1
+oxford3000: false
+forms: [counters]
+senses:
+  - key: counter
+    pos: noun
+    vi: quầy (phục vụ)
+    en: a long table where people are served in a shop, bank or airport
+    collocations: [at the counter, the ticket counter]
+    example: Please pay at the counter.
+status: draft

@@ -1,0 +1,12 @@
+lemma: loudly
+ipa_us: /ˈlaʊdli/
+cefr: A2
+oxford3000: true
+senses:
+  - key: loudly
+    pos: adverb
+    vi: to, ầm ĩ
+    en: with a lot of noise
+    collocations: [talk loudly, laugh loudly]
+    example: They were talking loudly on the bus.
+status: draft

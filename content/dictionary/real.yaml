@@ -1,0 +1,12 @@
+lemma: real
+ipa_us: /ˈriːəl/
+cefr: A1
+oxford3000: true
+senses:
+  - key: real
+    pos: adjective
+    vi: thật, thực sự
+    en: not false or only imagined
+    collocations: [a real friend, real life]
+    example: Is that a real flower?
+status: draft

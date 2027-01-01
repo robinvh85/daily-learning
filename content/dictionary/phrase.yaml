@@ -1,0 +1,13 @@
+lemma: phrase
+ipa_us: /freɪz/
+cefr: A2
+oxford3000: true
+forms: [phrases]
+senses:
+  - key: phrase
+    pos: noun
+    vi: cụm từ, mẫu câu
+    en: a group of words used together
+    collocations: [a useful phrase, learn a phrase]
+    example: I learned five new phrases today.
+status: draft

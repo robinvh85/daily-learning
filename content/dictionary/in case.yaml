@@ -1,0 +1,13 @@
+lemma: in case
+ipa_us: /ɪn ˈkeɪs/
+cefr: B1
+oxford3000: false
+is_phrase: true
+senses:
+  - key: in_case
+    pos: conjunction
+    vi: phòng khi
+    en: because something might happen
+    collocations: [in case it rains, in case you get lost]
+    example: Take a coat in case it gets cold.
+status: draft

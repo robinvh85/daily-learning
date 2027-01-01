@@ -10,4 +10,10 @@ senses:
     en: to say or write something back to someone who has asked or written to you
     collocations: [answer a question, answer an email, answer the phone]
     example: Please answer my message when you are free.
+  - key: noun
+    pos: noun
+    vi: câu trả lời
+    en: what you say or write when someone asks you something
+    collocations: [a good answer, the right answer]
+    example: I don’t know the answer.
 status: reviewed

@@ -1,0 +1,13 @@
+lemma: breath
+ipa_us: /breθ/
+cefr: B1
+oxford3000: true
+forms: [breaths]
+senses:
+  - key: breath
+    pos: noun
+    vi: hơi thở
+    en: the air that goes in and out of your body
+    collocations: [take a breath, out of breath]
+    example: Take a deep breath and relax.
+status: draft

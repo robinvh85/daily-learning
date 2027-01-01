@@ -1,0 +1,13 @@
+lemma: orange
+ipa_us: /ˈɔːrɪndʒ/
+cefr: A1
+oxford3000: true
+forms: [oranges]
+senses:
+  - key: color
+    pos: noun
+    vi: màu cam
+    en: the color between red and yellow
+    collocations: [bright orange, dark orange]
+    example: Orange is my favorite color.
+status: draft

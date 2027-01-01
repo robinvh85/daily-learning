@@ -1,0 +1,163 @@
+# Listening lesson (day 43). Original dialogue, en-US voices A/B.
+# A = Amy. B = Mr. Hill, an old friend of her family. They are in his garden.
+kind: listening
+level: B1
+topic: home
+title: I Wish I Had a Garden
+order: 43
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: What a beautiful garden, Mr. Hill! I wish I had one.
+    text_vi: Vườn đẹp quá bác Hill ơi! Ước gì cháu có một khu vườn.
+  - id: l2
+    speaker: B
+    text_en: Thanks, but I wish it weren’t so big. It’s a lot of work.
+    text_vi: Cảm ơn cháu, nhưng bác ước nó đừng to thế. Nhiều việc lắm.
+  - id: l3
+    speaker: A
+    text_en: I live on the twelfth floor. I wish I could grow tomatoes.
+    text_vi: Cháu ở tầng mười hai. Ước gì cháu trồng được cà chua.
+  - id: l4
+    speaker: B
+    text_en: You can! You only need a sunny balcony.
+    text_vi: Được chứ! Cháu chỉ cần một ban công có nắng.
+  - id: l5
+    speaker: A
+    text_en: I wish my balcony got more sun. It’s dark all day.
+    text_vi: Ước gì ban công nhà cháu có nhiều nắng hơn. Cả ngày tối om.
+  - id: l6
+    speaker: B
+    text_en: Then try mint. It doesn’t need much sun.
+    text_vi: Vậy thử bạc hà đi. Nó không cần nhiều nắng.
+  - id: l7
+    speaker: A
+    text_en: My plants always die. I wish I knew why.
+    text_vi: Cây cháu trồng lúc nào cũng chết. Ước gì cháu biết vì sao.
+  - id: l8
+    speaker: B
+    text_en: How often do you water them?
+    text_vi: Bao lâu cháu tưới một lần?
+  - id: l9
+    speaker: A
+    text_en: Every day. Is that bad?
+    text_vi: Ngày nào cũng tưới. Vậy không tốt ạ?
+  - id: l10
+    speaker: B
+    text_en: Very bad! Once a week is enough.
+    text_vi: Rất không tốt! Mỗi tuần một lần là đủ.
+  - id: l11
+    speaker: A
+    text_en: I wish you lived closer. You could teach me.
+    text_vi: Ước gì bác ở gần hơn. Bác có thể dạy cháu.
+  - id: l12
+    speaker: B
+    text_en: Come on Sunday. I’ll give you some mint, and you can help me here.
+    text_vi: Chủ nhật qua đây. Bác cho ít bạc hà, còn cháu phụ bác một tay.
+  - id: l13
+    speaker: A
+    text_en: With all this grass?
+    text_vi: Với cả đám cỏ này ạ?
+  - id: l14
+    speaker: B
+    text_en: Yes. I wish I had a younger back!
+    text_vi: Ừ. Ước gì cái lưng bác trẻ lại!
+
+focus_words: [garden, grow, balcony, mint, plant, water, grass, back]
+
+senses:
+  wish: verb
+  have: own
+  one: pronoun
+  so: very
+  work: work
+  on: place
+  'on#2': day
+  floor: level
+  could: ability
+  get: obtain
+  dark: no_light
+  then: in_that_case
+  much: amount
+  plant: noun
+  die: die
+  do: auxiliary
+  water: verb
+  be: linking
+  that: that
+  once: one_time
+  close: near
+  back: body
+
+ignore: [Hill]
+
+dictation:
+  - segment: l4
+    before: You can! You only need a sunny
+    answer: balcony
+    after: '.'
+  - segment: l10
+    before: Very bad! Once a
+    answer: week
+    after: is enough.
+  - segment: l13
+    before: With all this
+    answer: grass
+    after: '?'
+
+questions:
+  - prompt: Why doesn’t Mr. Hill love everything about his garden?
+    options:
+      - It is too dark
+      - It is too much work
+      - It has no tomatoes
+    correct: 1
+    feedback_ok: 'Đúng: vườn to nên nhiều việc.'
+    feedback_wrong: Chưa đúng. Nghe lại câu trả lời đầu tiên của bác Hill.
+    evidence: l2
+  - prompt: Why do Amy’s plants die?
+    options:
+      - She waters them too often
+      - She forgets to water them
+      - They get too much sun
+    correct: 0
+    feedback_ok: 'Đúng: Amy tưới mỗi ngày, trong khi một tuần một lần là đủ.'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn hỏi về tưới cây.
+    evidence: l10
+  - prompt: What does Mr. Hill want Amy to do on Sunday?
+    options:
+      - Buy some tomatoes
+      - Clean her balcony
+      - Help him with the grass
+    correct: 2
+    feedback_ok: 'Đúng: bác cho bạc hà, đổi lại Amy phụ làm cỏ.'
+    feedback_wrong: Chưa đúng. Nghe lại ba câu cuối.
+    evidence: l12
+
+grammar:
+  - point: wish-past
+    segment: l1
+    match: wish I had
+    note: 'Thực tế: cháu không có vườn.'
+  - point: wish-past
+    segment: l2
+    match: wish it weren't
+    note: 'Thực tế: It is very big.'
+  - point: wish-past
+    segment: l3
+    match: wish I could grow
+  - point: wish-past
+    segment: l5
+    match: wish my balcony got
+    note: 'got: quá khứ của get.'
+  - point: wish-past
+    segment: l7
+    match: wish I knew
+    note: "Thực tế: I don't know why."
+  - point: wish-past
+    segment: l11
+    match: wish you lived
+  - point: wish-past
+    segment: l14
+    match: wish I had

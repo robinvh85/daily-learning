@@ -1,0 +1,14 @@
+lemma: had better
+ipa_us: /ˌhæd ˈbetər/
+cefr: B1
+oxford3000: false
+is_phrase: true
+forms: ["I'd better", "you'd better", "we'd better"]
+senses:
+  - key: had_better
+    pos: phrase
+    vi: nên, tốt hơn là nên (lời khuyên mạnh)
+    en: used to say what someone should do now
+    collocations: ["you'd better go", "you'd better not wait"]
+    example: We’d better leave now.
+status: draft

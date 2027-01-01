@@ -1,0 +1,102 @@
+slug: have-something-done
+title: have something done – thuê, nhờ người làm
+title_en: Have something done
+level: B1
+group: verb-patterns
+summary: Dùng khi mình không tự làm mà thuê hoặc nhờ người khác làm cho, ví dụ cắt tóc, sửa xe, chụp
+  ảnh thẻ.
+discover:
+  question: '"I''d like to have my hair cut" và "I''d like to cut my hair" khác nhau thế nào? Ai là
+    người cắt?'
+  answer: have my hair cut là người khác cắt cho tôi. cut my hair là tôi tự cắt. Công thức là have +
+    đồ vật + V3.
+form:
+  - label: Hiện tại
+    pattern: S + have / has + O + V3
+    example: She has her hair cut every month.
+  - label: Quá khứ
+    pattern: S + had + O + V3
+    example: We had the roof repaired.
+  - label: Tương lai
+    pattern: S + will have + O + V3
+    example: I will have my bike fixed tomorrow.
+  - label: Sau động từ khác
+    pattern: want to / would like to + have + O + V3
+    example: I'd like to have this coat cleaned.
+  - label: Nghi vấn
+    pattern: Do / Did + S + have + O + V3?
+    example: Where did you have it done?
+usage:
+  - Thuê dịch vụ - have my car washed, have a photo taken, have the house painted.
+  - Nói rõ ai làm thì thêm by - We had the lights fixed by an electrician.
+  - Khi nói chuyện, có thể dùng get thay cho have - I got my hair cut.
+signals:
+  - have my hair cut
+  - have it fixed
+  - have a photo taken
+common_mistakes:
+  - wrong: I cut my hair at the salon yesterday.
+    right: I had my hair cut at the salon yesterday.
+    why: Thợ cắt cho mình → had my hair cut.
+  - wrong: I had repaired my bike by a friend.
+    right: I had my bike repaired by a friend.
+    why: Đồ vật đứng giữa have và V3.
+  - wrong: We had the walls paint.
+    right: We had the walls painted.
+    why: Động từ cuối phải ở dạng V3.
+exercises:
+  - type: choice
+    prompt: She has her hair ___ every month.
+    options:
+      - cutting
+      - cut
+      - to cut
+    correct: 1
+    explain: have + O + V3 (cut, cut, cut).
+  - type: choice
+    prompt: We ___ last week by a photographer.
+    options:
+      - had taken a photo
+      - took a photo
+      - had a photo taken
+    correct: 2
+    explain: Có thợ chụp cho → had + a photo + taken.
+  - type: choice
+    prompt: Where did you have your phone ___?
+    options:
+      - fix
+      - fixed
+      - fixing
+    correct: 1
+    explain: have + O + V3.
+  - type: gap
+    prompt: I want to have my car ___ (wash).
+    answer: washed
+    explain: have + O + V3.
+  - type: gap
+    prompt: He had his passport photo ___ (take) yesterday.
+    answer: taken
+    explain: have + O + V3 - take, took, taken.
+  - type: order
+    words:
+      - blue
+      - the
+      - walls
+      - had
+      - painted
+      - we
+    answer: We had the walls painted blue.
+    explain: had + O + V3.
+  - type: find_error
+    sentence: I had my bike repair yesterday.
+    wrong: repair
+    right: repaired
+    explain: have + O + V3.
+  - type: find_error
+    sentence: My teeth are bad. I will have checked them tomorrow.
+    wrong: have checked them
+    right: have them checked
+    explain: Đồ vật đứng giữa have và V3.
+detect: \b(have|has|had|having) (it|them|one|(my|your|her|his|the|a|our) ([\w']+
+  ){1,4}?)\s?\w+(ed|en|ut|ne)\b
+status: draft

@@ -1,0 +1,13 @@
+lemma: hobby
+ipa_us: /ˈhɑːbi/
+cefr: A1
+oxford3000: true
+forms: [hobbies]
+senses:
+  - key: hobby
+    pos: noun
+    vi: sở thích
+    en: something you enjoy doing in your free time
+    collocations: [my favorite hobby, have a hobby]
+    example: Cooking is my hobby.
+status: draft

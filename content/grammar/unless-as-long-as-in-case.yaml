@@ -1,0 +1,96 @@
+slug: unless-as-long-as-in-case
+title: unless, as long as và in case
+title_en: Unless, as long as and in case
+level: B1
+group: sentence
+summary: Ba cách nói điều kiện ngoài if. unless = trừ khi; as long as = miễn là; in case = phòng khi.
+discover:
+  question: Trong "Bring a raincoat in case it rains", người ta mang áo mưa trước hay sau khi trời
+    mưa? unless có thể đổi thành if thế nào?
+  answer:
+    Mang sẵn từ trước, vì có thể sẽ mưa. unless = if ... not - "unless you practice" là "if you
+    don't practice".
+form:
+  - label: unless (trừ khi)
+    pattern: S + V + unless + hiện tại đơn
+    example: I won't go unless you come with me.
+  - label: as long as (miễn là)
+    pattern: S + can / will + V + as long as + hiện tại đơn
+    example: You can stay as long as you are quiet.
+  - label: in case (phòng khi)
+    pattern: S + V + in case + hiện tại đơn
+    example: Take a coat in case it gets cold.
+usage:
+  - Cả ba đều dùng hiện tại đơn khi nói về tương lai, không dùng will ngay sau chúng.
+  - unless đã có nghĩa phủ định, nên động từ sau nó thường ở dạng khẳng định.
+  - in case khác if - "I'll take an umbrella in case it rains" là mang sẵn; "I'll take an umbrella
+    if it rains" là mưa mới mang.
+signals:
+  - unless
+  - as long as
+  - in case
+common_mistakes:
+  - wrong: I won't go unless you don't come.
+    right: I won't go unless you come.
+    why: unless đã có nghĩa phủ định (= if not).
+  - wrong: Take a coat in case it will be cold.
+    right: Take a coat in case it is cold.
+    why: Sau in case dùng hiện tại đơn, không dùng will.
+  - wrong: You can borrow it as long as you will be careful.
+    right: You can borrow it as long as you are careful.
+    why: Sau as long as dùng hiện tại đơn.
+exercises:
+  - type: choice
+    prompt: You can use my laptop ___ you are careful.
+    options:
+      - unless
+      - as long as
+      - in case
+    correct: 1
+    explain: miễn là → as long as.
+  - type: choice
+    prompt: We'll be late ___ we leave now.
+    options:
+      - unless
+      - if
+      - as long as
+    correct: 0
+    explain: Không đi bây giờ thì sẽ trễ → unless.
+  - type: choice
+    prompt: I'll write down the address ___ I forget it.
+    options:
+      - unless
+      - as long as
+      - in case
+    correct: 2
+    explain: phòng khi quên → in case.
+  - type: gap
+    prompt: Take some water in case you ___ (get) thirsty.
+    answer: get
+    explain: Sau in case dùng hiện tại đơn.
+  - type: gap
+    prompt: '"If you don''t hurry, you will miss the bus." → ___ you hurry, you will miss the bus.'
+    answer: Unless
+    explain: If ... not = unless.
+  - type: order
+    words:
+      - are
+      - come
+      - as long as
+      - You can
+      - quiet
+      - you
+    answer: You can come as long as you are quiet.
+    explain: as long as + hiện tại đơn.
+  - type: find_error
+    sentence: I can't help you unless you don't tell me the problem.
+    wrong: don't tell
+    right: tell
+    explain: unless đã mang nghĩa phủ định.
+  - type: find_error
+    sentence: Bring a raincoat in case it will rain.
+    wrong: will rain
+    right: rains
+    explain: Sau in case dùng hiện tại đơn.
+detect: \b(unless|as long as|in case)\b
+status: draft

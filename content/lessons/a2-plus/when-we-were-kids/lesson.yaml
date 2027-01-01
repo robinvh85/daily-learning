@@ -87,6 +87,8 @@ senses:
   sound: seem
   one: number
   stop: quit
+  ride: ride
+  hard: difficult
 
 ignore: [David, US]
 

@@ -1,0 +1,13 @@
+lemma: agree
+ipa_us: /əˈɡriː/
+cefr: A1
+oxford3000: true
+forms: [agrees, agreed, agreeing]
+senses:
+  - key: agree
+    pos: verb
+    vi: đồng ý
+    en: to have the same opinion as someone
+    collocations: [agree with someone, I agree]
+    example: I agree with you about the color.
+status: draft

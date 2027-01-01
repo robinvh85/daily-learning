@@ -1,0 +1,12 @@
+lemma: August
+ipa_us: /ˈɔːɡəst/
+cefr: A1
+oxford3000: true
+senses:
+  - key: august
+    pos: noun
+    vi: tháng Tám
+    en: the eighth month of the year
+    collocations: [in August, last August]
+    example: It is very hot here in August.
+status: draft

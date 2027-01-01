@@ -1,0 +1,12 @@
+lemma: himself
+ipa_us: /hɪmˈself/
+cefr: A2
+oxford3000: true
+senses:
+  - key: himself
+    pos: pronoun
+    vi: tự anh ấy, chính ông ấy
+    en: used when a man does something without help, or to himself
+    collocations: [by himself, do it himself]
+    example: He painted the room himself.
+status: draft

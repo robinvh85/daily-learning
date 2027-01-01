@@ -1,0 +1,102 @@
+slug: so-such-that
+title: so ... that và such ... that
+title_en: So ... that, such ... that
+level: B1
+group: sentence
+summary: Dùng để nói một điều ở mức cao đến nỗi dẫn đến một kết quả. so đi với tính từ hoặc trạng
+  từ; such đi với danh từ.
+discover:
+  question: So sánh "so small that" và "such a cold morning that". Sau so là loại từ gì? Sau such có gì khác?
+  answer:
+    Sau so chỉ có tính từ hoặc trạng từ (small). Sau such là cả cụm có danh từ (a cold morning).
+    Sau that là kết quả.
+form:
+  - label: so + tính từ / trạng từ
+    pattern: so + adj / adv + that + kết quả
+    example: The shop is so small that only three people can stand inside.
+  - label: such + danh từ đếm được số ít
+    pattern: such + a / an + adj + danh từ + that + kết quả
+    example: It was such a cold day that we stayed home.
+  - label: such + danh từ số nhiều / không đếm được
+    pattern: such + adj + danh từ + that + kết quả
+    example: They were such good cakes that I bought ten.
+  - label: so much / so many
+    pattern: so much / so many + danh từ + that + kết quả
+    example: There were so many people that I couldn't move.
+usage:
+  - Nói kết quả của một mức độ rất cao - I was so tired that I fell asleep on the bus.
+  - Khi nói chuyện, có thể bỏ that - I was so tired I fell asleep.
+  - so và such cũng dùng một mình để nhấn mạnh - It's so cold! It was such a nice day!
+signals:
+  - so ... that
+  - such a ... that
+  - so much
+  - so many
+common_mistakes:
+  - wrong: It was so cold day that we stayed home.
+    right: It was such a cold day that we stayed home.
+    why: Có danh từ (day) → such a.
+  - wrong: The movie was such boring that I fell asleep.
+    right: The movie was so boring that I fell asleep.
+    why: Chỉ có tính từ, không có danh từ → so.
+  - wrong: He was very tired that he couldn't walk.
+    right: He was so tired that he couldn't walk.
+    why: '"đến nỗi mà" là so ... that, không dùng very ... that.'
+exercises:
+  - type: choice
+    prompt: The soup was ___ hot that I couldn't eat it.
+    options:
+      - such
+      - so
+      - very
+    correct: 1
+    explain: hot là tính từ, không có danh từ → so.
+  - type: choice
+    prompt: It was ___ good movie that I watched it twice.
+    options:
+      - so
+      - such
+      - such a
+    correct: 2
+    explain: movie là danh từ đếm được số ít → such a.
+  - type: choice
+    prompt: There were so ___ people that we couldn't sit down.
+    options:
+      - much
+      - many
+      - a lot
+    correct: 1
+    explain: people đếm được số nhiều → so many.
+  - type: gap
+    prompt: He spoke ___ quickly that I didn't understand.
+    answer: so
+    explain: quickly là trạng từ → so.
+  - type: gap
+    prompt: They are ___ friendly people that everyone likes them.
+    answer: such
+    explain: Có danh từ số nhiều (people) → such, không có a.
+  - type: order
+    words:
+      - I
+      - slept
+      - I
+      - ten
+      - until
+      - so
+      - that
+      - was
+      - tired
+    answer: I was so tired that I slept until ten.
+    explain: so + adj + that + kết quả.
+  - type: find_error
+    sentence: It was so beautiful day that we went to the beach.
+    wrong: so beautiful day
+    right: such a beautiful day
+    explain: Có danh từ day → such a.
+  - type: find_error
+    sentence: The box was very heavy that I couldn't carry it.
+    wrong: very heavy
+    right: so heavy
+    explain: Có that + kết quả → so, không dùng very.
+detect: \b(so|such)\b.*\bthat\b
+status: draft

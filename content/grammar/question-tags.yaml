@@ -1,0 +1,101 @@
+slug: question-tags
+title: Câu hỏi đuôi
+title_en: Question tags
+level: B1
+group: sentence
+summary: Câu hỏi ngắn thêm vào cuối câu để xác nhận hoặc gợi chuyện, giống "nhỉ", "phải không" trong
+  tiếng Việt.
+discover:
+  question: So sánh "It's hot, isn't it?" và "You haven't tried it, have you?". Khi nào đuôi là phủ
+    định, khi nào là khẳng định?
+  answer:
+    Câu chính khẳng định thì đuôi phủ định (It's → isn't it). Câu chính phủ định thì đuôi khẳng
+    định (haven't → have you).
+form:
+  - label: Với be
+    pattern: S + is / are / was ..., isn't / aren't / wasn't + đại từ?
+    example: It's cold, isn't it?
+  - label: Với động từ thường
+    pattern: S + V ..., don't / doesn't / didn't + đại từ?
+    example: You live here, don't you?
+  - label: Với have, can, will
+    pattern: S + have / can / will ..., haven't / can't / won't + đại từ?
+    example: We've met before, haven't we?
+  - label: Câu chính phủ định
+    pattern: S + isn't / don't / can't ..., is / do / can + đại từ?
+    example: You don't like coffee, do you?
+usage:
+  - Xác nhận điều mình nghĩ là đúng - You're Emma, aren't you?
+  - Bắt chuyện nhẹ nhàng - It's a beautiful day, isn't it?
+  - Đuôi luôn dùng đại từ (he, she, it, they...), không lặp lại tên - Julia is nice, isn't she?
+signals:
+  - isn't it?
+  - don't you?
+  - haven't you?
+  - can you?
+common_mistakes:
+  - wrong: You live here, isn't it?
+    right: You live here, don't you?
+    why: Tiếng Việt dùng "phải không" cho mọi câu, tiếng Anh thì đuôi phải theo động từ của câu.
+  - wrong: It's cold, is it not it?
+    right: It's cold, isn't it?
+    why: Đuôi chỉ gồm trợ động từ + n't + đại từ.
+  - wrong: You don't drive, don't you?
+    right: You don't drive, do you?
+    why: Câu chính phủ định → đuôi khẳng định.
+exercises:
+  - type: choice
+    prompt: She is your sister, ___?
+    options:
+      - is she
+      - doesn't she
+      - isn't she
+    correct: 2
+    explain: Câu khẳng định với is → isn't she.
+  - type: choice
+    prompt: You work in a bank, ___?
+    options:
+      - aren't you
+      - don't you
+      - isn't it
+    correct: 1
+    explain: Động từ thường work → don't you.
+  - type: choice
+    prompt: They didn't come yesterday, ___?
+    options:
+      - didn't they
+      - do they
+      - did they
+    correct: 2
+    explain: Câu phủ định với didn't → did they.
+  - type: gap
+    prompt: You can swim, ___ you?
+    answer: can't
+    explain: Câu khẳng định với can → can't.
+  - type: gap
+    prompt: He hasn't called, ___ he?
+    answer: has
+    explain: Câu phủ định với hasn't → has.
+  - type: order
+    words:
+      - you
+      - you
+      - will
+      - won't
+      - forget
+    answer: You won't forget, will you?
+    explain: won't → will you.
+  - type: find_error
+    sentence: You like spicy food, aren't you?
+    wrong: aren't you
+    right: don't you
+    explain: like là động từ thường → don't you.
+  - type: find_error
+    sentence: Tom isn't here, isn't he?
+    wrong: isn't he
+    right: is he
+    explain: Câu chính phủ định → đuôi khẳng định.
+detect: ",
+  (is|are|was|were|do|does|did|have|has|can|will|isn't|aren't|wasn't|weren't|don't|doesn't|didn't|h\
+  aven't|hasn't|can't|won't) (i|you|he|she|it|we|they)\\?"
+status: draft

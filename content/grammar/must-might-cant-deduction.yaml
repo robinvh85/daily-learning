@@ -1,0 +1,104 @@
+slug: must-might-cant-deduction
+title: Suy đoán với must, might, can't
+title_en: Deduction with must, might, can't
+level: B1
+group: modals
+summary: Dùng để đoán về hiện tại dựa vào điều mình thấy. must be là gần như chắc chắn đúng, might
+  be là có thể, can't be là chắc chắn không.
+discover:
+  question: Người nói có biết chắc ai ở trong nhà không? must be, might be, can't be khác nhau ở mức độ nào?
+  answer:
+    Họ đang đoán. must be - gần như chắc chắn đúng; might be - có thể đúng, không chắc; can't be
+    - chắc chắn không phải.
+form:
+  - label: Gần như chắc chắn đúng
+    pattern: S + must + V
+    example: She must be tired.
+  - label: Có thể đúng
+    pattern: S + might / may / could + V
+    example: He might be at home.
+  - label: Chắc chắn không đúng
+    pattern: S + can't + V
+    example: It can't be true.
+  - label: Đoán việc đang diễn ra
+    pattern: S + must / might / can't + be + V-ing
+    example: They must be sleeping.
+usage:
+  - must - có bằng chứng rõ. The lights are on. Someone must be home.
+  - might - chỉ là một khả năng. Ask Kevin. He might know.
+  - can't - bằng chứng cho thấy điều đó vô lý. She can't be hungry. She has just eaten.
+  - Trái nghĩa của must be (chắc là) khi suy đoán là can't be, không phải mustn't be.
+signals:
+  - The lights are on
+  - I'm sure
+  - maybe
+  - I don't know
+common_mistakes:
+  - wrong: He must to be at home.
+    right: He must be at home.
+    why: Sau must là động từ nguyên mẫu, không có to.
+  - wrong: It mustn't be Lan. She is in Hanoi.
+    right: It can't be Lan. She is in Hanoi.
+    why: Suy đoán "chắc chắn không" → can't. mustn't là cấm.
+  - wrong: She must tired.
+    right: She must be tired.
+    why: tired là tính từ nên cần be.
+exercises:
+  - type: choice
+    prompt: You have worked for twelve hours. You ___ be tired!
+    options:
+      - can't
+      - must
+      - might not
+    correct: 1
+    explain: Có bằng chứng rõ → must.
+  - type: choice
+    prompt: That ___ be Tom. Tom is in Japan this week.
+    options:
+      - must
+      - might
+      - can't
+    correct: 2
+    explain: Tom đang ở Nhật → không thể là Tom.
+  - type: choice
+    prompt: I'm not sure where Anna is. She ___ be in the kitchen.
+    options:
+      - must
+      - might
+      - can't
+    correct: 1
+    explain: Không chắc → might.
+  - type: choice
+    prompt: The baby is very quiet. He must be ___.
+    options:
+      - sleep
+      - sleeps
+      - sleeping
+    correct: 2
+    explain: Đoán việc đang diễn ra → must be + V-ing.
+  - type: gap
+    prompt: You have a big house and three cars. You must ___ (be) rich!
+    answer: be
+    explain: must + V nguyên mẫu.
+  - type: order
+    words:
+      - might
+      - this
+      - Kevin
+      - to
+      - bag
+      - belong
+    answer: This bag might belong to Kevin.
+    explain: might + V nguyên mẫu.
+  - type: find_error
+    sentence: He must to know the answer. He is the teacher.
+    wrong: must to know
+    right: must know
+    explain: Sau must không có to.
+  - type: find_error
+    sentence: It mustn't be the manager. She is on vacation.
+    wrong: mustn't be
+    right: can't be
+    explain: Suy đoán "không thể nào" → can't be.
+detect: \b(must|might|can't|could) (be|still|\w+)\b
+status: draft

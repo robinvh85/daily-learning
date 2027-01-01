@@ -1,0 +1,13 @@
+lemma: detective
+ipa_us: /dɪˈtektɪv/
+cefr: A2
+oxford3000: true
+forms: [detectives]
+senses:
+  - key: detective
+    pos: noun
+    vi: thám tử; (detective story) trinh thám
+    en: a person who looks for the truth about a crime
+    collocations: [a detective story, a famous detective]
+    example: I love reading detective stories.
+status: draft

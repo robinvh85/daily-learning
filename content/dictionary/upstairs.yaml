@@ -1,0 +1,12 @@
+lemma: upstairs
+ipa_us: /ˌʌpˈsterz/
+cefr: A1
+oxford3000: true
+senses:
+  - key: upstairs
+    pos: adverb
+    vi: trên lầu, lên lầu
+    en: on or to a higher floor
+    collocations: [go upstairs, live upstairs]
+    example: The bedrooms are upstairs.
+status: draft

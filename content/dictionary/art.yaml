@@ -1,0 +1,13 @@
+lemma: art
+ipa_us: /ɑːrt/
+cefr: A1
+oxford3000: true
+forms: [arts]
+senses:
+  - key: art
+    pos: noun
+    vi: nghệ thuật, mỹ thuật
+    en: paintings and drawings, or a skill in doing something well
+    collocations: [an art school, modern art]
+    example: We study art on Fridays.
+status: draft

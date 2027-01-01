@@ -21,4 +21,10 @@ senses:
     en: used after some verbs instead of repeating what was just said
     collocations: [I hope so, I think so, I don't think so]
     example: “Is the shop open today?” “I think so.”
+  - key: degree
+    pos: adverb
+    vi: '(so … that) đến mức, đến nỗi'
+    en: '(so … that) used to say how much something is, with a result'
+    collocations: [so tired that, so cold that]
+    example: I was so tired that I fell asleep on the bus.
 status: reviewed

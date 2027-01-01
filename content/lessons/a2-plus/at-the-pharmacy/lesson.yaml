@@ -96,6 +96,7 @@ senses:
   see: understand
   'see#2': examine # "should see a doctor."
   then: in_that_case
+  water: water
 
 ignore: []
 

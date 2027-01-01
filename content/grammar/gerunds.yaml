@@ -1,0 +1,107 @@
+slug: gerunds
+title: V-ing làm chủ ngữ và sau giới từ
+title_en: Gerunds as subjects and after prepositions
+level: B1
+group: verb-patterns
+summary: Khi muốn dùng một hành động như danh từ, thêm -ing vào động từ. Dùng ở đầu câu làm chủ ngữ
+  và sau mọi giới từ.
+discover:
+  question: Trong "Walking is the cheapest hobby" và "tired of sitting", V-ing đứng ở vị trí của loại từ nào?
+  answer: Nó đứng ở chỗ của danh từ - làm chủ ngữ (Walking is ...) hoặc đi sau giới từ (of, without,
+    by, before, about).
+form:
+  - label: Làm chủ ngữ
+    pattern: V-ing ... + động từ số ít
+    example: Walking is good for you.
+  - label: Sau giới từ
+    pattern: giới từ + V-ing
+    example: She left without saying goodbye.
+  - label: Sau tính từ + giới từ
+    pattern: good at / interested in / tired of / afraid of + V-ing
+    example: I'm interested in joining the club.
+  - label: Nói cách làm
+    pattern: by + V-ing
+    example: You can learn a lot by reading.
+  - label: Phủ định
+    pattern: not + V-ing
+    example: Not sleeping enough is bad for you.
+usage:
+  - Làm chủ ngữ, động từ theo sau chia số ít - Eating vegetables is healthy.
+  - Sau mọi giới từ (in, at, of, for, about, without, before, after, by) đều là V-ing - Thank you
+    for helping me.
+  - look forward to cũng có to là giới từ - I look forward to meeting you.
+signals:
+  - before
+  - after
+  - without
+  - by
+  - good at
+  - interested in
+  - thank you for
+common_mistakes:
+  - wrong: I'm interested in learn English.
+    right: I'm interested in learning English.
+    why: Sau giới từ in → V-ing.
+  - wrong: Learn English is fun.
+    right: Learning English is fun.
+    why: Động từ làm chủ ngữ phải thêm -ing.
+  - wrong: Thank you for help me.
+    right: Thank you for helping me.
+    why: Sau giới từ for → V-ing.
+exercises:
+  - type: choice
+    prompt: ___ every day is good for your health.
+    options:
+      - Swim
+      - Swimming
+      - Swims
+    correct: 1
+    explain: Hành động làm chủ ngữ → V-ing.
+  - type: choice
+    prompt: He left without ___ goodbye.
+    options:
+      - say
+      - to say
+      - saying
+    correct: 2
+    explain: Sau without → V-ing.
+  - type: choice
+    prompt: Playing video games ___ fun.
+    options:
+      - are
+      - is
+      - be
+    correct: 1
+    explain: V-ing làm chủ ngữ → động từ số ít.
+  - type: gap
+    prompt: She is good at ___ (cook).
+    answer: cooking
+    explain: Sau giới từ at → V-ing.
+  - type: gap
+    prompt: Turn off the lights before ___ (leave).
+    answer: leaving
+    explain: before + V-ing; bỏ e rồi thêm -ing.
+  - type: order
+    words:
+      - bus
+      - waiting
+      - I
+      - the
+      - for
+      - am
+      - of
+      - tired
+    answer: I am tired of waiting for the bus.
+    explain: tired of + V-ing.
+  - type: find_error
+    sentence: Thank you for call me yesterday.
+    wrong: call
+    right: calling
+    explain: Sau for → V-ing.
+  - type: find_error
+    sentence: Read books helps me relax.
+    wrong: Read
+    right: Reading
+    explain: Hành động làm chủ ngữ → Reading.
+detect: \b(of|in|at|for|about|without|before|after|by|than|despite) \w+ing\b|^\w+ing\b
+status: draft

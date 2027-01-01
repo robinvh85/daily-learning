@@ -1,0 +1,13 @@
+lemma: painting
+ipa_us: /ˈpeɪntɪŋ/
+cefr: A1
+oxford3000: true
+forms: [paintings]
+senses:
+  - key: painting
+    pos: noun
+    vi: bức tranh
+    en: a picture made with paint
+    collocations: [a beautiful painting, a painting of the sea]
+    example: There is a painting above the sofa.
+status: draft

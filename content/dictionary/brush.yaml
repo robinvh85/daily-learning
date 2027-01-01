@@ -1,0 +1,13 @@
+lemma: brush
+ipa_us: /brʌʃ/
+cefr: A2
+oxford3000: true
+forms: [brushes]
+senses:
+  - key: brush
+    pos: noun
+    vi: cọ vẽ, bàn chải
+    en: a tool with short hairs for painting or cleaning
+    collocations: [a small brush, a paint brush]
+    example: She washed the brush after painting.
+status: draft

@@ -1,0 +1,12 @@
+lemma: huge
+ipa_us: /hjuːdʒ/
+cefr: A2
+oxford3000: true
+senses:
+  - key: huge
+    pos: adjective
+    vi: rất to, khổng lồ
+    en: very big
+    collocations: [a huge house, huge feet]
+    example: They live in a huge house.
+status: draft

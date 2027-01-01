@@ -1,0 +1,13 @@
+lemma: concert
+ipa_us: /ˈkɑːnsərt/
+cefr: A1
+oxford3000: true
+forms: [concerts]
+senses:
+  - key: concert
+    pos: noun
+    vi: buổi hòa nhạc
+    en: a show where people play music
+    collocations: [go to a concert, a concert ticket]
+    example: The concert starts at eight.
+status: draft

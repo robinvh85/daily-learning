@@ -1,0 +1,13 @@
+lemma: airport
+ipa_us: /ˈerpɔːrt/
+cefr: A1
+oxford3000: true
+forms: [airports]
+senses:
+  - key: airport
+    pos: noun
+    vi: sân bay
+    en: a place where planes arrive and leave
+    collocations: [go to the airport, at the airport]
+    example: We got to the airport at six.
+status: draft

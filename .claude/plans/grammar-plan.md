@@ -6,6 +6,8 @@
 > và `npm run test:e2e` trước khi deploy.
 > **Ngày 16–30 (2026-12-31):** đã soạn 30 bài (`content/lessons/a2-plus/` ngày 16–22, `content/lessons/b1/`
 > ngày 23–30) và 15 điểm ngữ pháp theo bảng 6.2. Điểm ngữ pháp và từ mới ở `status: draft`, chờ duyệt.
+> **Ngày 31–45 (2027-01-01):** đã soạn 30 bài B1 (`content/lessons/b1/`) và 15 điểm ngữ pháp theo bảng 6.3.
+> Điểm ngữ pháp và từ mới ở `status: draft`, chờ duyệt.
 > Liên quan: [`dailylearning-v1-plan.md`](dailylearning-v1-plan.md) (format bài học, từ điển, daily plan)
 
 ## 1. Mục tiêu
@@ -289,6 +291,26 @@ Danh sách theo thứ tự (A2+ → B1). Cột cuối là câu đã có trong b�
 
 Mạo từ a / an / the và đại từ bất định (something, anyone…) không làm điểm riêng ở chặng này, chỉ
 đưa vào mục "lỗi người Việt hay mắc" của các điểm liên quan.
+
+### 6.3 Ngày 31–45 (B1)
+
+| Ngày | Điểm ngữ pháp |
+|---|---|
+| 31 | Hiện tại hoàn thành tiếp diễn (`present-perfect-continuous`) |
+| 32 | Quá khứ hoàn thành (`past-perfect`) |
+| 33 | so … that / such … that (`so-such-that`) |
+| 34 | Suy đoán: must / might / can't (`must-might-cant-deduction`) |
+| 35 | Bị động với have been / will be / must be (`passive-perfect-modals`) |
+| 36 | Câu hỏi đuôi (`question-tags`) |
+| 37 | Câu hỏi gián tiếp (`indirect-questions`) |
+| 38 | V-ing làm chủ ngữ và sau giới từ (`gerunds`) |
+| 39 | although / even though / despite (`although-despite`) |
+| 40 | So sánh as … as (`as-as-comparison`) |
+| 41 | would rather / had better (`would-rather-had-better`) |
+| 42 | unless / as long as / in case (`unless-as-long-as-in-case`) |
+| 43 | wish + quá khứ đơn (`wish-past`) |
+| 44 | have something done (`have-something-done`) |
+| 45 | Ôn tập tổng hợp ngày 31–44 (`review-days-31-44`) |
 
 ## 7. Các phase
 

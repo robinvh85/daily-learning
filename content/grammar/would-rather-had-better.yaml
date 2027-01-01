@@ -1,0 +1,105 @@
+slug: would-rather-had-better
+title: would rather và had better
+title_en: Would rather and had better
+level: B1
+group: modals
+summary: would rather + V nói mình thích làm gì hơn. had better + V là lời khuyên mạnh cho lúc này,
+  không làm thì sẽ có chuyện không hay.
+discover:
+  question: '"I''d rather stay here" và "We''d better close the windows". Câu nào nói về sở thích,
+    câu nào là lời khuyên?'
+  answer:
+    I'd rather (= I would rather) nói sở thích. We'd better (= We had better) là lời khuyên. Cả
+    hai đều đi với động từ nguyên mẫu không có to.
+form:
+  - label: Thích hơn
+    pattern: S + would rather + V (+ than + V)
+    example: I'd rather walk than take the bus.
+  - label: Không muốn
+    pattern: S + would rather not + V
+    example: I'd rather not go out tonight.
+  - label: Hỏi sở thích
+    pattern: Would you rather + V + or + V?
+    example: Would you rather eat here or go out?
+  - label: Nên (lời khuyên mạnh)
+    pattern: S + had better + V
+    example: You'd better hurry.
+  - label: Không nên
+    pattern: S + had better not + V
+    example: You'd better not be late.
+usage:
+  - would rather - chọn một trong hai điều. I'd rather have tea than coffee.
+  - had better - khuyên cho một việc cụ thể ngay lúc này; mạnh hơn should. It's raining. You'd
+    better take a coat.
+  - had better có had nhưng nói về hiện tại hoặc tương lai, không phải quá khứ.
+signals:
+  - "'d rather"
+  - than
+  - "'d better"
+  - "'d better not"
+common_mistakes:
+  - wrong: I would rather to stay home.
+    right: I would rather stay home.
+    why: Sau would rather là động từ không có to.
+  - wrong: You'd better to go now.
+    right: You'd better go now.
+    why: Sau had better là động từ không có to.
+  - wrong: You'd better don't tell him.
+    right: You'd better not tell him.
+    why: Phủ định là had better not + V.
+exercises:
+  - type: choice
+    prompt: I'd rather ___ at home tonight.
+    options:
+      - to stay
+      - staying
+      - stay
+    correct: 2
+    explain: would rather + V không có to.
+  - type: choice
+    prompt: It's very late. You ___ go to bed.
+    options:
+      - would rather
+      - "'d better"
+      - had
+    correct: 1
+    explain: Lời khuyên → had better.
+  - type: choice
+    prompt: I'd rather cook ___ eat out.
+    options:
+      - or
+      - that
+      - than
+    correct: 2
+    explain: would rather + V + than + V.
+  - type: gap
+    prompt: You'd better ___ (not / drive). You are too tired.
+    answer: not drive
+    explain: had better not + V.
+  - type: gap
+    prompt: Would you rather ___ (watch) a movie or play a game?
+    answer: watch
+    explain: Would you rather + V.
+  - type: order
+    words:
+      - talk
+      - about
+      - I
+      - it
+      - not
+      - rather
+      - would
+    answer: I would rather not talk about it.
+    explain: would rather not + V.
+  - type: find_error
+    sentence: We'd better to leave now.
+    wrong: to leave
+    right: leave
+    explain: Sau had better không có to.
+  - type: find_error
+    sentence: You had better don't touch that.
+    wrong: don't touch
+    right: not touch
+    explain: Phủ định - had better not + V.
+detect: \b(would rather|'d rather|had better|'d better|you rather)\b
+status: draft

@@ -1,0 +1,19 @@
+lemma: plant
+ipa_us: /plænt/
+cefr: A1
+oxford3000: true
+forms: [plants, planted, planting]
+senses:
+  - key: noun
+    pos: noun
+    vi: cây (nhỏ), cây trồng
+    en: a living thing that grows in the ground
+    collocations: [water the plants, a green plant]
+    example: This plant needs more water.
+  - key: verb
+    pos: verb
+    vi: trồng (cây)
+    en: to put a tree or plant in the ground
+    collocations: [plant a tree]
+    example: We planted a tree behind the house.
+status: draft

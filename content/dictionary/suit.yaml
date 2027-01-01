@@ -1,0 +1,13 @@
+lemma: suit
+ipa_us: /suːt/
+cefr: A2
+oxford3000: true
+forms: [suits]
+senses:
+  - key: suit
+    pos: noun
+    vi: bộ com-lê, bộ vest
+    en: a jacket and pants made from the same cloth
+    collocations: [a black suit, wear a suit]
+    example: He wears a suit to work.
+status: draft

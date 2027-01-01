@@ -2,7 +2,7 @@ lemma: color
 ipa_us: /ˈkʌlər/
 cefr: A1
 oxford3000: true
-forms: [colors]
+forms: [colors, colored, coloring]
 senses:
   - key: color
     pos: noun
@@ -10,4 +10,10 @@ senses:
     en: red, blue, green, etc.
     collocations: [a bright color, my favorite color, what color]
     example: What color is your new car?
+  - key: dye
+    pos: verb
+    vi: nhuộm (tóc), tô màu
+    en: to change the color of something
+    collocations: [color my hair]
+    example: My aunt colors her hair black.
 status: reviewed

@@ -1,0 +1,13 @@
+lemma: bench
+ipa_us: /bentʃ/
+cefr: A2
+oxford3000: false
+forms: [benches]
+senses:
+  - key: bench
+    pos: noun
+    vi: băng ghế dài
+    en: a long seat for two or more people, often in a park
+    collocations: [sit on a bench, a park bench]
+    example: They ate lunch on a bench.
+status: draft

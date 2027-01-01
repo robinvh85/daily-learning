@@ -1,0 +1,157 @@
+# Listening lesson (day 31). Original dialogue, en-US voices A/B.
+# A = Chloe. B = Minh, her friend. He is an hour late for dinner.
+kind: listening
+level: B1
+topic: daily-life
+title: Where Have You Been?
+order: 31
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: Minh! I’ve been calling you for an hour.
+    text_vi: Minh! Mình gọi cho cậu cả tiếng đồng hồ rồi.
+  - id: l2
+    speaker: B
+    text_en: I’m so sorry. My phone died.
+    text_vi: Mình xin lỗi nhiều nhé. Điện thoại mình hết pin.
+  - id: l3
+    speaker: A
+    text_en: I’ve been standing here since six o’clock. Was the traffic bad?
+    text_vi: Mình đứng đây từ sáu giờ đấy. Đường kẹt xe à?
+  - id: l4
+    speaker: B
+    text_en: No, I’ve been helping an old man.
+    text_vi: Không, nãy giờ mình giúp một ông cụ.
+  - id: l5
+    speaker: A
+    text_en: An old man? What happened?
+    text_vi: Ông cụ nào? Có chuyện gì vậy?
+  - id: l6
+    speaker: B
+    text_en: He was lost. He couldn’t remember his address.
+    text_vi: Ông bị lạc. Ông không nhớ nổi địa chỉ nhà.
+  - id: l7
+    speaker: A
+    text_en: Oh no. So what did you do?
+    text_vi: Ôi không. Thế cậu làm gì?
+  - id: l8
+    speaker: B
+    text_en: I bought him some tea, and we talked. Then he showed me a photo of his house.
+    text_vi: Mình mua trà cho ông, rồi hai ông cháu nói chuyện. Sau đó ông cho mình xem ảnh ngôi nhà.
+  - id: l9
+    speaker: A
+    text_en: Did you recognize the place?
+    text_vi: Cậu có nhận ra chỗ đó không?
+  - id: l10
+    speaker: B
+    text_en: Yes, it was behind the market. His daughter was crying when she opened the door.
+    text_vi: Có, ở sau chợ. Lúc mở cửa, con gái ông đang khóc.
+  - id: l11
+    speaker: A
+    text_en: Poor woman. How long have you been walking?
+    text_vi: Tội chị ấy quá. Cậu đi bộ bao lâu rồi?
+  - id: l12
+    speaker: B
+    text_en: About forty minutes. I’m exhausted.
+    text_vi: Khoảng bốn mươi phút. Mình mệt lử rồi.
+  - id: l13
+    speaker: A
+    text_en: OK, I’m not angry anymore. Are you hungry?
+    text_vi: Thôi được, mình hết giận rồi. Cậu đói không?
+  - id: l14
+    speaker: B
+    text_en: Very! I haven’t eaten since breakfast.
+    text_vi: Đói lắm! Từ bữa sáng đến giờ mình chưa ăn gì.
+  - id: l15
+    speaker: A
+    text_en: Good. I asked the restaurant to keep our table.
+    text_vi: Tốt. Mình đã nhờ nhà hàng giữ bàn cho tụi mình.
+
+focus_words: [address, recognize, market, exhausted, hungry, table, lost]
+
+senses:
+  be: linking
+  'be#1': auxiliary
+  'be#2': auxiliary
+  'be#4': auxiliary
+  'be#7': auxiliary
+  'be#8': auxiliary
+  call: phone
+  for: duration
+  so: so
+  'so#1': very
+  die: battery
+  lose: lost
+  do: auxiliary
+  'do#2': action
+  then: then
+  open: thing
+  have: auxiliary
+  walk: verb
+  about: approximately
+  to: infinitive
+  keep: store
+
+ignore: [Minh]
+
+dictation:
+  - segment: l6
+    before: He was lost. He couldn’t remember his
+    answer: address
+    after: '.'
+  - segment: l10
+    before: Yes, it was behind the
+    answer: market
+    after: . His daughter was crying when she opened the door.
+  - segment: l12
+    before: About forty minutes. I’m
+    answer: exhausted
+    after: '.'
+
+questions:
+  - prompt: Why didn’t Minh answer his phone?
+    options:
+      - He was driving
+      - His phone had no battery
+      - He was angry
+    correct: 1
+    feedback_ok: 'Đúng: “My phone died.”'
+    feedback_wrong: Chưa đúng. Nghe lại lời xin lỗi của Minh.
+    evidence: l2
+  - prompt: How did Minh find the old man’s house?
+    options:
+      - He called the police
+      - The old man remembered the address
+      - He saw a photo and knew the place
+    correct: 2
+    feedback_ok: 'Đúng: ông cụ cho Minh xem ảnh và Minh nhận ra chỗ đó.'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn hai người uống trà.
+    evidence: l8
+  - prompt: What will they probably do next?
+    options:
+      - Eat at the restaurant
+      - Go home
+      - Look for a taxi
+    correct: 0
+    feedback_ok: 'Đúng: cô ấy đã nhờ nhà hàng giữ bàn.'
+    feedback_wrong: Chưa đúng. Nghe lại câu cuối.
+    evidence: l15
+
+grammar:
+  - point: present-perfect-continuous
+    segment: l1
+    match: I've been calling
+    note: 'for an hour: khoảng thời gian.'
+  - point: present-perfect-continuous
+    segment: l3
+    match: I've been standing
+    note: "since six o'clock: mốc bắt đầu."
+  - point: present-perfect-continuous
+    segment: l4
+    match: I've been helping
+    note: 'Giải thích lý do đến trễ: việc vừa kéo dài tới lúc này.'
+  - point: present-perfect-continuous
+    segment: l11
+    match: How long have you been walking
+    note: 'Câu hỏi về khoảng thời gian: How long + have you been + V-ing.'

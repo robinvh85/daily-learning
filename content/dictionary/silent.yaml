@@ -1,0 +1,12 @@
+lemma: silent
+ipa_us: /ˈsaɪlənt/
+cefr: B1
+oxford3000: true
+senses:
+  - key: silent
+    pos: adjective
+    vi: im lặng
+    en: saying nothing or making no sound
+    collocations: [stay silent, a silent room]
+    example: Everyone was silent for a minute.
+status: draft

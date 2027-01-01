@@ -16,4 +16,10 @@ senses:
     en: (dried) with the water taken out so that it can be kept for a long time
     collocations: [dried squid, dried fruit, dried fish]
     example: My mother buys dried fish at the market.
+  - key: not_wet
+    pos: adjective
+    vi: khô, không ướt
+    en: not wet
+    collocations: [dry socks, dry hair]
+    example: Put on some dry clothes.
 status: reviewed

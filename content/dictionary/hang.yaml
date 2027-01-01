@@ -1,0 +1,13 @@
+lemma: hang
+ipa_us: /hæŋ/
+cefr: A2
+oxford3000: true
+forms: [hangs, hung, hanging]
+senses:
+  - key: hang
+    pos: verb
+    vi: treo
+    en: to put or be somewhere with the top part fixed and the bottom free
+    collocations: [hang on the wall, hang a picture]
+    example: Your coat is hanging by the door.
+status: draft

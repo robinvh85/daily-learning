@@ -1,0 +1,13 @@
+lemma: edge
+ipa_us: /edʒ/
+cefr: B1
+oxford3000: true
+forms: [edges]
+senses:
+  - key: edge
+    pos: noun
+    vi: mép, rìa
+    en: the part of something where it ends
+    collocations: [near the edge, the edge of the table]
+    example: Don’t put your cup near the edge of the table.
+status: draft

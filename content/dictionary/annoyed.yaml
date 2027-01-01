@@ -1,0 +1,12 @@
+lemma: annoyed
+ipa_us: /əˈnɔɪd/
+cefr: B1
+oxford3000: true
+senses:
+  - key: annoyed
+    pos: adjective
+    vi: khó chịu, bực mình
+    en: a little angry
+    collocations: [feel annoyed, annoyed with someone]
+    example: She was annoyed because I was late.
+status: draft

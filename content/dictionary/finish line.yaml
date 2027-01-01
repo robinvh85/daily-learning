@@ -1,0 +1,14 @@
+lemma: finish line
+ipa_us: /ˈfɪnɪʃ laɪn/
+cefr: B1
+oxford3000: false
+is_phrase: true
+forms: [finish lines]
+senses:
+  - key: finish_line
+    pos: noun
+    vi: vạch đích
+    en: the line at the end of a race
+    collocations: [cross the finish line]
+    example: She was smiling at the finish line.
+status: draft

@@ -1,0 +1,13 @@
+lemma: dirty
+ipa_us: /ˈdɜːrti/
+cefr: A1
+oxford3000: true
+forms: [dirtier, dirtiest]
+senses:
+  - key: dirty
+    pos: adjective
+    vi: bẩn
+    en: not clean
+    collocations: [dirty hands, a dirty floor]
+    example: My shoes are dirty.
+status: draft

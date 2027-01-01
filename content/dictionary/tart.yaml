@@ -1,0 +1,13 @@
+lemma: tart
+ipa_us: /tɑːrt/
+cefr: B2
+oxford3000: false
+forms: [tarts]
+senses:
+  - key: tart
+    pos: noun
+    vi: bánh tart (vỏ giòn, nhân ngọt)
+    en: a small, open pie with a sweet filling
+    collocations: [an egg tart, a fruit tart]
+    example: I had an egg tart with my coffee.
+status: draft

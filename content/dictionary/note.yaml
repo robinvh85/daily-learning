@@ -1,0 +1,13 @@
+lemma: note
+ipa_us: /noʊt/
+cefr: A2
+oxford3000: true
+forms: [notes]
+senses:
+  - key: music
+    pos: noun
+    vi: nốt nhạc
+    en: a single sound in music
+    collocations: [a high note, play a note]
+    example: She sang the last note very well.
+status: draft

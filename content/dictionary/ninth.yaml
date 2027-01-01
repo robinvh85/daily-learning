@@ -1,0 +1,12 @@
+lemma: ninth
+ipa_us: /naɪnθ/
+cefr: A1
+oxford3000: true
+senses:
+  - key: ninth
+    pos: number
+    vi: thứ chín
+    en: number 9 in order
+    collocations: [the ninth floor]
+    example: My office is on the ninth floor.
+status: draft

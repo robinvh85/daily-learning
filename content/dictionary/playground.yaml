@@ -1,0 +1,13 @@
+lemma: playground
+ipa_us: /ˈpleɪɡraʊnd/
+cefr: A2
+oxford3000: false
+forms: [playgrounds]
+senses:
+  - key: playground
+    pos: noun
+    vi: sân chơi
+    en: a place where children play outside
+    collocations: [a school playground, in the playground]
+    example: The children are in the playground.
+status: draft

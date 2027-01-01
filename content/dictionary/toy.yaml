@@ -1,0 +1,13 @@
+lemma: toy
+ipa_us: /tɔɪ/
+cefr: A2
+oxford3000: true
+forms: [toys]
+senses:
+  - key: toy
+    pos: noun
+    vi: đồ chơi
+    en: a thing that children play with
+    collocations: [a new toy, play with toys]
+    example: The boy put his toys in a box.
+status: draft

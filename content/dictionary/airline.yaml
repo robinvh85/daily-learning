@@ -1,0 +1,13 @@
+lemma: airline
+ipa_us: /ˈerlaɪn/
+cefr: A2
+oxford3000: true
+forms: [airlines]
+senses:
+  - key: airline
+    pos: noun
+    vi: hãng hàng không
+    en: a company that flies people by plane
+    collocations: [a cheap airline, call the airline]
+    example: The airline lost my bag.
+status: draft

@@ -109,6 +109,7 @@ senses:
   next: following
   time: time
   stop: quit
+  hard: difficult
 
 ignore: []
 

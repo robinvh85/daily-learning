@@ -94,6 +94,7 @@ senses:
   visit#2: noun # "our next visit"
   plan: verb
   next: following
+  play: play
 
 ignore: [Da Lat, Ho Chi Minh City]
 

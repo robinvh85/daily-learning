@@ -10,4 +10,10 @@ senses:
     en: to reach a particular age
     collocations: [turn thirty, turn eighteen next year]
     example: My son turns ten in May.
+  - key: become
+    pos: verb
+    vi: chuyển sang, trở nên (màu gì)
+    en: to become a different color or state
+    collocations: [turn red, turn cold]
+    example: The leaves turn yellow in the fall.
 status: reviewed

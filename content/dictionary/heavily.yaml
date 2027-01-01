@@ -1,0 +1,12 @@
+lemma: heavily
+ipa_us: /ˈhevɪli/
+cefr: B1
+oxford3000: false
+senses:
+  - key: heavily
+    pos: adverb
+    vi: '(mưa) to, nhiều; nặng'
+    en: a lot, in large amounts
+    collocations: [rain heavily, snow heavily]
+    example: It rained heavily all night.
+status: draft

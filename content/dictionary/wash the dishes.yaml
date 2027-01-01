@@ -1,0 +1,14 @@
+lemma: wash the dishes
+ipa_us: /ˌwɑːʃ ðə ˈdɪʃɪz/
+cefr: A1
+oxford3000: false
+is_phrase: true
+forms: [washes the dishes, washed the dishes, washing the dishes]
+senses:
+  - key: wash_the_dishes
+    pos: phrase
+    vi: rửa bát
+    en: to clean plates and cups after a meal
+    collocations: [wash the dishes after dinner]
+    example: I cook, and my brother washes the dishes.
+status: draft

@@ -1,0 +1,12 @@
+lemma: another
+ipa_us: /əˈnʌðər/
+cefr: A1
+oxford3000: true
+senses:
+  - key: another
+    pos: determiner
+    vi: một (người, cái) khác; thêm một … nữa
+    en: one more, or a different one
+    collocations: [another cup, another day]
+    example: Can I have another glass of water?
+status: draft

@@ -1,0 +1,125 @@
+slug: review-days-31-44
+title: Ôn tập tổng hợp ngày 31–44
+title_en: Review (days 31-44)
+level: B1
+group: review
+summary: Không có quy tắc mới. Hôm nay bạn nhìn lại các điểm ngữ pháp của ngày 31 đến 44 trong bài
+  đọc và bài nghe, rồi làm bài luyện tập trộn nhiều điểm.
+discover:
+  question: Mỗi phần tô đậm dùng một điểm ngữ pháp bạn đã học từ ngày 31. Bạn nhận ra đó là điểm nào
+    trước khi xem ghi chú không?
+  answer: Ví dụ - "have been learning" là hoàn thành tiếp diễn; "had never finished" là quá khứ hoàn
+    thành; "must be a teacher" là suy đoán; "where the post office is" là câu hỏi gián tiếp; "wish I
+    could" là điều ước trái với hiện tại.
+form:
+  - label: Hoàn thành tiếp diễn (ngày 31)
+    pattern: have / has + been + V-ing
+    example: I have been learning English for six weeks.
+  - label: Quá khứ hoàn thành (ngày 32)
+    pattern: had + V3
+    example: The train had left when I arrived.
+  - label: so / such ... that (ngày 33)
+    pattern: so + adj + that · such (a) + adj + danh từ + that
+    example: I was so tired that I fell asleep.
+  - label: Suy đoán (ngày 34)
+    pattern: must / might / can't + be
+    example: You must be a teacher.
+  - label: Bị động mở rộng (ngày 35)
+    pattern: have been / will be / must be + V3
+    example: The form must be sent before March.
+  - label: Câu hỏi đuôi (ngày 36)
+    pattern: khẳng định, đuôi phủ định? · phủ định, đuôi khẳng định?
+    example: You are still studying, aren't you?
+  - label: Câu hỏi gián tiếp (ngày 37)
+    pattern: Do you know + từ để hỏi + S + V?
+    example: Do you know where the post office is?
+  - label: V-ing như danh từ (ngày 38)
+    pattern: V-ing + động từ số ít · giới từ + V-ing
+    example: Learning every day is important.
+  - label: although / despite (ngày 39)
+    pattern: although + S + V · despite + danh từ / V-ing
+    example: Although it wasn't easy, I kept going.
+  - label: as ... as (ngày 40)
+    pattern: (not) as + adj + as
+    example: I'm not as shy as before.
+  - label: would rather / had better (ngày 41)
+    pattern: would rather / had better + V
+    example: I'd better start tonight.
+  - label: unless / as long as / in case (ngày 42)
+    pattern: + hiện tại đơn
+    example: I forget words unless I use them.
+  - label: wish (ngày 43)
+    pattern: wish + S + V-ed / V2 / could
+    example: I wish I could speak faster.
+  - label: have something done (ngày 44)
+    pattern: have + O + V3
+    example: I had a photo taken last week.
+usage:
+  - Sau must, might, had better, would rather luôn là động từ nguyên mẫu, không có to.
+  - Sau giới từ và sau despite là V-ing hoặc danh từ; sau although là mệnh đề.
+  - Sau unless, as long as, in case dùng hiện tại đơn, không dùng will.
+  - wish lùi động từ về quá khứ nhưng nói về hiện tại.
+common_mistakes:
+  - wrong: Although it was hard, but I kept going.
+    right: Although it was hard, I kept going.
+    why: Đã có Although thì không thêm but.
+  - wrong: Do you know where is the bank?
+    right: Do you know where the bank is?
+    why: Câu hỏi gián tiếp không đảo động từ.
+  - wrong: I wish I can speak faster.
+    right: I wish I could speak faster.
+    why: Sau wish, can → could.
+exercises:
+  - type: choice
+    prompt: She ___ for the bus since seven o'clock.
+    options:
+      - waits
+      - is waiting
+      - has been waiting
+    correct: 2
+    explain: since + việc còn kéo dài → has been waiting (ngày 31).
+  - type: choice
+    prompt: When we got to the movie theater, the movie ___.
+    options:
+      - had already started
+      - has already started
+      - already starts
+    correct: 0
+    explain: Phim bắt đầu trước → had + V3 (ngày 32).
+  - type: choice
+    prompt: It was ___ beautiful song that I cried.
+    options:
+      - so
+      - such
+      - such a
+    correct: 2
+    explain: Có danh từ song → such a (ngày 33).
+  - type: gap
+    prompt: She is interested in ___ (learn) Japanese.
+    answer: learning
+    explain: Sau giới từ in → V-ing (ngày 38).
+  - type: gap
+    prompt: I want to have my hair ___ (cut) tomorrow.
+    answer: cut
+    explain: have + O + V3; V3 của cut là cut (ngày 44).
+  - type: order
+    words:
+      - had
+      - better
+      - you
+      - be
+      - not
+      - late
+    answer: You had better not be late.
+    explain: had better not + V (ngày 41).
+  - type: find_error
+    sentence: Can you tell me where is the station?
+    wrong: is the station
+    right: the station is
+    explain: 'Câu hỏi gián tiếp: S + V (ngày 37).'
+  - type: find_error
+    sentence: My city isn't as big than yours.
+    wrong: than
+    right: as
+    explain: not as ... as (ngày 40).
+status: draft

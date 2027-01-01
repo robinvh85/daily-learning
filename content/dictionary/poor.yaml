@@ -1,0 +1,13 @@
+lemma: poor
+ipa_us: /pʊr/
+cefr: A1
+oxford3000: true
+forms: [poorer, poorest]
+senses:
+  - key: pity
+    pos: adjective
+    vi: tội nghiệp
+    en: used to say that you feel sorry for someone
+    collocations: [poor woman, poor thing]
+    example: The poor dog is hungry.
+status: draft

@@ -1,0 +1,13 @@
+lemma: condition
+ipa_us: /kənˈdɪʃn/
+cefr: A2
+oxford3000: true
+forms: [conditions]
+senses:
+  - key: condition
+    pos: noun
+    vi: tình trạng
+    en: the state that something is in
+    collocations: [in good condition, in bad condition]
+    example: The bike is old but in good condition.
+status: draft

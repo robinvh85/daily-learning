@@ -1,0 +1,159 @@
+# Listening lesson (day 34). Original dialogue, en-US voices A/B.
+# A = Grace. B = Paul. They are in the office and find a bag.
+kind: listening
+level: B1
+topic: work
+title: Whose Bag Is This?
+order: 34
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: Paul, there’s a bag under the table. Is it yours?
+    text_vi: Paul, có cái túi dưới gầm bàn. Của anh à?
+  - id: l2
+    speaker: B
+    text_en: No, mine is here. It might be Linda’s.
+    text_vi: Không, của tôi đây rồi. Có thể là của Linda.
+  - id: l3
+    speaker: A
+    text_en: It can’t be hers. She didn’t come to work today.
+    text_vi: Không thể là của cô ấy được. Hôm nay cô ấy không đi làm.
+  - id: l4
+    speaker: B
+    text_en: Hmm. Is there a name on it?
+    text_vi: Hừm. Trên túi có tên không?
+  - id: l5
+    speaker: A
+    text_en: No, but there’s a pair of running shoes inside.
+    text_vi: Không, nhưng bên trong có một đôi giày chạy.
+  - id: l6
+    speaker: B
+    text_en: Then it must belong to Kevin. He runs every evening.
+    text_vi: Vậy chắc chắn là của Kevin. Tối nào cậu ấy cũng chạy bộ.
+  - id: l7
+    speaker: A
+    text_en: These shoes are tiny! They can’t be Kevin’s.
+    text_vi: Đôi giày này bé xíu! Không thể là của Kevin.
+  - id: l8
+    speaker: B
+    text_en: You’re right. His feet are huge.
+    text_vi: Đúng rồi. Chân cậu ấy to đùng.
+  - id: l9
+    speaker: A
+    text_en: Look, there’s also a math book and a lunch box.
+    text_vi: Này, còn có cả sách toán và hộp cơm nữa.
+  - id: l10
+    speaker: B
+    text_en: A math book? It must be a child’s bag.
+    text_vi: Sách toán á? Chắc chắn là túi của trẻ con.
+  - id: l11
+    speaker: A
+    text_en: Wait. Who brought a child to the office today?
+    text_vi: Khoan. Hôm nay ai dẫn con tới văn phòng nhỉ?
+  - id: l12
+    speaker: B
+    text_en: The boss did! Her daughter was drawing in the meeting room.
+    text_vi: Sếp chứ ai! Con gái sếp ngồi vẽ trong phòng họp đấy.
+  - id: l13
+    speaker: A
+    text_en: Then she must be looking for it right now.
+    text_vi: Vậy chắc giờ cô bé đang tìm túi.
+  - id: l14
+    speaker: B
+    text_en: Her mother’s car might still be downstairs. Let’s run!
+    text_vi: Xe của mẹ cô bé có thể vẫn còn ở dưới. Chạy thôi!
+
+focus_words: [pair, shoe, belong to, tiny, huge, math, downstairs]
+
+senses:
+  be: linking
+  'be#2': location
+  'be#9': auxiliary
+  'be#10': auxiliary
+  'be#11': location
+  to: direction
+  work: workplace
+  on: place
+  run: move
+  then: in_that_case
+  must: deduction
+  right: correct
+  book: book
+  who: question
+  do: auxiliary
+  her: her
+  in: in
+  still: continuing
+
+ignore: [Paul, Linda, Kevin]
+
+dictation:
+  - segment: l5
+    before: No, but there’s a pair of running
+    answer: shoes
+    after: inside.
+  - segment: l8
+    before: You’re right. His feet are
+    answer: huge
+    after: '.'
+  - segment: l9
+    before: Look, there’s also a
+    answer: math
+    after: book and a lunch box.
+
+questions:
+  - prompt: Why can’t the bag be Linda’s?
+    options:
+      - Her bag is black
+      - She isn’t at work today
+      - She doesn’t like running
+    correct: 1
+    feedback_ok: 'Đúng: “She didn’t come to work today.”'
+    feedback_wrong: Chưa đúng. Nghe lại câu trả lời về Linda.
+    evidence: l3
+  - prompt: Why can’t the shoes be Kevin’s?
+    options:
+      - They are too small
+      - They are too old
+      - He never runs
+    correct: 0
+    feedback_ok: 'Đúng: đôi giày bé xíu, còn chân Kevin rất to.'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn nói về đôi giày.
+    evidence: l7
+  - prompt: Who does the bag probably belong to?
+    options:
+      - The boss
+      - Paul
+      - The boss’s daughter
+    correct: 2
+    feedback_ok: 'Đúng: có sách toán, và con gái sếp đã ở văn phòng hôm nay.'
+    feedback_wrong: Chưa đúng. Nghe lại phần cuối.
+    evidence: l12
+
+grammar:
+  - point: must-might-cant-deduction
+    segment: l2
+    match: might be
+    note: Đoán, không chắc.
+  - point: must-might-cant-deduction
+    segment: l3
+    match: can't be
+    note: Có bằng chứng ngược lại → không thể.
+  - point: must-might-cant-deduction
+    segment: l6
+    match: must belong
+    note: Có giày chạy → gần như chắc là Kevin.
+  - point: must-might-cant-deduction
+    segment: l7
+    match: can't be
+  - point: must-might-cant-deduction
+    segment: l10
+    match: must be
+  - point: must-might-cant-deduction
+    segment: l13
+    match: must be looking
+    note: 'must be + V-ing: chắc đang làm gì.'
+  - point: must-might-cant-deduction
+    segment: l14
+    match: might still be

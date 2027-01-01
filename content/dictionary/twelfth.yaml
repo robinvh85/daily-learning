@@ -1,0 +1,12 @@
+lemma: twelfth
+ipa_us: /twelfθ/
+cefr: A1
+oxford3000: true
+senses:
+  - key: twelfth
+    pos: number
+    vi: thứ mười hai
+    en: number 12 in order
+    collocations: [the twelfth floor]
+    example: Her office is on the twelfth floor.
+status: draft

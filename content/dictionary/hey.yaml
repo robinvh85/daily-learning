@@ -1,0 +1,11 @@
+lemma: hey
+ipa_us: /heɪ/
+cefr: A1
+oxford3000: true
+senses:
+  - key: hey
+    pos: exclamation
+    vi: này, chào
+    en: used to say hello or to get someone’s attention
+    example: Hey, wait for me!
+status: draft

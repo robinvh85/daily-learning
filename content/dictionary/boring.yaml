@@ -1,0 +1,12 @@
+lemma: boring
+ipa_us: /ˈbɔːrɪŋ/
+cefr: A1
+oxford3000: true
+senses:
+  - key: boring
+    pos: adjective
+    vi: chán, tẻ nhạt
+    en: not interesting
+    collocations: [a boring movie, a boring job]
+    example: The meeting was long and boring.
+status: draft

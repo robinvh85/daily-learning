@@ -1,0 +1,186 @@
+# Reading lesson (day 31). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: B1
+topic: hobbies
+title: Learning the Guitar at Fifty
+order: 31
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: My father is fifty, and he has been learning the guitar for eight months.
+    text_vi: Bố tôi năm mươi tuổi, và ông đã học ghi-ta được tám tháng nay.
+  - id: p1s2
+    paragraph: 1
+    text_en: When he was young, he wanted to play in a band, but guitars were too expensive.
+    text_vi: Hồi trẻ, ông muốn chơi trong một ban nhạc, nhưng đàn ghi-ta quá đắt.
+  - id: p1s3
+    paragraph: 1
+    text_en: Last spring, my sister gave him one for his birthday.
+    text_vi: Mùa xuân năm ngoái, chị tôi tặng ông một cây đàn nhân dịp sinh nhật.
+  - id: p2s1
+    paragraph: 2
+    text_en: Since then, he has been practicing every evening after dinner.
+    text_vi: Từ đó, tối nào sau bữa cơm ông cũng luyện tập.
+  - id: p2s2
+    paragraph: 2
+    text_en: At first, the sound was terrible, and our neighbor’s dog barked at him.
+    text_vi: Lúc đầu, tiếng đàn nghe rất tệ, và con chó nhà hàng xóm sủa ông.
+  - id: p2s3
+    paragraph: 2
+    text_en: His fingers hurt, and he often forgot the notes.
+    text_vi: Ngón tay ông đau, và ông hay quên nốt.
+  - id: p2s4
+    paragraph: 2
+    text_en: But he didn’t stop.
+    text_vi: Nhưng ông không bỏ cuộc.
+  - id: p3s1
+    paragraph: 3
+    text_en: He has been taking lessons online from a young teacher in Hue.
+    text_vi: Ông đang học trực tuyến với một cô giáo trẻ ở Huế.
+  - id: p3s2
+    paragraph: 3
+    text_en: She is only twenty, but she is very patient.
+    text_vi: Cô mới hai mươi tuổi, nhưng rất kiên nhẫn.
+  - id: p3s3
+    paragraph: 3
+    text_en: “You have been working hard,” she told him last week.
+    text_vi: “Dạo này chú chăm chỉ lắm,” tuần trước cô nói với ông.
+  - id: p3s4
+    paragraph: 3
+    text_en: “I can hear the difference.”
+    text_vi: “Cháu nghe thấy sự khác biệt rồi ạ.”
+  - id: p4s1
+    paragraph: 4
+    text_en: My mother has been listening to the same three songs since August.
+    text_vi: Mẹ tôi đã nghe đi nghe lại đúng ba bài hát từ hồi tháng Tám.
+  - id: p4s2
+    paragraph: 4
+    text_en: She says she knows every word now.
+    text_vi: Mẹ bảo giờ mẹ thuộc từng lời.
+  - id: p4s3
+    paragraph: 4
+    text_en: Sometimes she sings in the kitchen while he plays in the living room.
+    text_vi: Đôi khi mẹ hát trong bếp còn bố đàn ngoài phòng khách.
+  - id: p5s1
+    paragraph: 5
+    text_en: Yesterday, our neighbor knocked on the door.
+    text_vi: Hôm qua, bác hàng xóm gõ cửa.
+  - id: p5s2
+    paragraph: 5
+    text_en: We thought he was angry about the noise.
+    text_vi: Cả nhà tưởng bác bực vì ồn.
+  - id: p5s3
+    paragraph: 5
+    text_en: “I’ve been waiting for the next song,” he said.
+    text_vi: “Tôi chờ bài tiếp theo nãy giờ,” bác nói.
+  - id: p5s4
+    paragraph: 5
+    text_en: “Why did you stop?”
+    text_vi: “Sao lại dừng thế?”
+
+focus_words: [guitar, band, practice, bark, finger, note, patient, knock, noise]
+
+senses:
+  be: linking
+  'be#2': auxiliary
+  'be#5': auxiliary
+  'be#7': auxiliary
+  'be#10': auxiliary
+  'be#11': auxiliary
+  'be#13': auxiliary
+  have: auxiliary
+  for: duration
+  'for#2': reason
+  to: infinitive
+  play: music
+  in: in
+  too: too
+  last: previous
+  one: pronoun
+  then: at_that_time
+  sound: noise
+  at: place
+  stop: quit
+  take: test
+  work: work
+  hard: adverb
+  on: place
+  about: topic
+  next: following
+  do: auxiliary
+
+ignore: [Hue]
+
+questions:
+  - prompt: What did the writer’s father want to do when he was young?
+    options:
+      - Teach music
+      - Play in a band
+      - Sell guitars
+    correct: 1
+    feedback_ok: 'Đúng: “He wanted to play in a band.”'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 1.
+    evidence: p1s2
+  - prompt: How did he get his guitar?
+    options:
+      - It was a birthday present
+      - He bought it online
+      - A neighbor gave it to him
+    correct: 0
+    feedback_ok: 'Đúng: chị của người viết tặng ông nhân dịp sinh nhật.'
+    feedback_wrong: Chưa đúng. Đọc câu cuối của đoạn 1.
+    evidence: p1s3
+  - prompt: What is true about his teacher?
+    options:
+      - She lives next door
+      - She is fifty years old
+      - She teaches him online
+    correct: 2
+    feedback_ok: 'Đúng: “He has been taking lessons online from a young teacher in Hue.”'
+    feedback_wrong: Chưa đúng. Đọc câu đầu của đoạn 3.
+    evidence: p3s1
+  - prompt: Why does the writer’s mother know every word of the songs?
+    options:
+      - She wrote them
+      - She has heard them many times
+      - She used to be a singer
+    correct: 1
+    feedback_ok: 'Đúng: mẹ đã nghe đi nghe lại ba bài đó từ tháng Tám.'
+    feedback_wrong: Chưa đúng. Đọc câu đầu của đoạn 4.
+    evidence: p4s1
+  - prompt: Why did the neighbor knock on the door?
+    options:
+      - He wanted to hear more music
+      - He was angry about the noise
+      - His dog was lost
+    correct: 0
+    feedback_ok: 'Đúng: bác đang chờ bài tiếp theo.'
+    feedback_wrong: Chưa đúng. Cả nhà chỉ tưởng bác bực. Đọc hai câu cuối.
+    evidence: p5s3
+
+grammar:
+  - point: present-perfect-continuous
+    segment: p1s1
+    match: has been learning
+    note: Bắt đầu tám tháng trước và vẫn đang học.
+  - point: present-perfect-continuous
+    segment: p2s1
+    match: has been practicing
+    note: “Since then” + have / has been + V-ing.
+  - point: present-perfect-continuous
+    segment: p3s1
+    match: has been taking
+  - point: present-perfect-continuous
+    segment: p3s3
+    match: have been working
+    note: 'Nhấn vào quá trình: dạo gần đây chăm luyện tập.'
+  - point: present-perfect-continuous
+    segment: p4s1
+    match: has been listening
+    note: since + mốc thời gian (August).
+  - point: present-perfect-continuous
+    segment: p5s3
+    match: I've been waiting
+    note: I've = I have.

@@ -1,0 +1,12 @@
+lemma: special
+ipa_us: /ˈspeʃl/
+cefr: A1
+oxford3000: true
+senses:
+  - key: special
+    pos: adjective
+    vi: đặc biệt
+    en: different from what is normal, often better
+    collocations: [a special day, special clothes]
+    example: Today is a special day for our family.
+status: draft

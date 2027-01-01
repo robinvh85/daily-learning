@@ -1,0 +1,178 @@
+# Reading lesson (day 35). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: B1
+topic: environment
+title: A Park Under the Bridge
+order: 35
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: For years, the space under the old bridge was a parking lot.
+    text_vi: Suốt nhiều năm, khoảng đất dưới cây cầu cũ là bãi đỗ xe.
+  - id: p1s2
+    paragraph: 1
+    text_en: It was dark and dirty, and nobody wanted to walk there at night.
+    text_vi: Chỗ đó tối và bẩn, ban đêm không ai muốn đi qua.
+  - id: p1s3
+    paragraph: 1
+    text_en: Now everything has been changed.
+    text_vi: Giờ thì mọi thứ đã được thay đổi.
+  - id: p2s1
+    paragraph: 2
+    text_en: The old cars have been taken away, and the ground has been cleaned.
+    text_vi: Những chiếc xe cũ đã được dọn đi, và mặt đất đã được làm sạch.
+  - id: p2s2
+    paragraph: 2
+    text_en: Forty trees have been planted along the river.
+    text_vi: Bốn mươi cái cây đã được trồng dọc bờ sông.
+  - id: p2s3
+    paragraph: 2
+    text_en: The walls have been painted by students from a nearby art school.
+    text_vi: Các bức tường đã được sinh viên một trường mỹ thuật gần đó sơn lại.
+  - id: p3s1
+    paragraph: 3
+    text_en: The work isn’t finished yet.
+    text_vi: Công việc vẫn chưa xong.
+  - id: p3s2
+    paragraph: 3
+    text_en: A playground will be built next spring, and more lights will be added.
+    text_vi: Mùa xuân tới sẽ có một sân chơi được xây, và sẽ lắp thêm đèn.
+  - id: p3s3
+    paragraph: 3
+    text_en: Some benches must be repaired because the last flood damaged them.
+    text_vi: Vài băng ghế phải được sửa vì trận lụt vừa rồi làm hỏng.
+  - id: p4s1
+    paragraph: 4
+    text_en: There are also some rules.
+    text_vi: Ở đây cũng có vài quy định.
+  - id: p4s2
+    paragraph: 4
+    text_en: Dogs must be kept on a leash, and trash must be taken home.
+    text_vi: Chó phải được xích dây, và rác phải được mang về nhà.
+  - id: p4s3
+    paragraph: 4
+    text_en: Music can be played until nine in the evening.
+    text_vi: Được mở nhạc đến chín giờ tối.
+  - id: p5s1
+    paragraph: 5
+    text_en: Last night, I walked there with my grandfather.
+    text_vi: Tối qua, tôi đi dạo ở đó với ông.
+  - id: p5s2
+    paragraph: 5
+    text_en: He remembers a small market under the bridge many years ago.
+    text_vi: Ông nhớ ngày xưa dưới cầu từng có một cái chợ nhỏ.
+  - id: p5s3
+    paragraph: 5
+    text_en: “A place can be forgotten for a long time,” he said.
+    text_vi: “Một nơi có thể bị lãng quên rất lâu,” ông nói.
+  - id: p5s4
+    paragraph: 5
+    text_en: “But it can always be loved again.”
+    text_vi: “Nhưng lúc nào nó cũng có thể được yêu thương trở lại.”
+
+focus_words: [bridge, parking lot, dirty, ground, plant, playground, bench, repair, leash, trash]
+
+senses:
+  for: duration
+  be: auxiliary
+  'be#1': linking
+  'be#2': linking
+  dark: no_light
+  to: infinitive
+  walk: verb
+  at: time
+  have: auxiliary
+  change: verb
+  take: transport
+  clean: verb
+  plant: verb
+  by: agent
+  work: work
+  next: following
+  must: obligation
+  last: previous
+  keep: continue
+  on: place
+  play: music
+  in: time
+  time: time
+
+ignore: []
+
+questions:
+  - prompt: What was under the bridge before?
+    options:
+      - A river park
+      - A parking lot
+      - A school
+    correct: 1
+    feedback_ok: 'Đúng: “The space under the old bridge was a parking lot.”'
+    feedback_wrong: Chưa đúng. Đọc câu đầu tiên.
+    evidence: p1s1
+  - prompt: Who painted the walls?
+    options:
+      - Art students
+      - The writer’s grandfather
+      - Children from the playground
+    correct: 0
+    feedback_ok: 'Đúng: “painted by students from a nearby art school”.'
+    feedback_wrong: Chưa đúng. Đọc câu cuối của đoạn 2.
+    evidence: p2s3
+  - prompt: What will happen next spring?
+    options:
+      - More trees will be cut
+      - The bridge will be closed
+      - A playground will be built
+    correct: 2
+    feedback_ok: 'Đúng: “A playground will be built next spring.”'
+    feedback_wrong: Chưa đúng. Đọc đoạn 3.
+    evidence: p3s2
+  - prompt: What must visitors do with their trash?
+    options:
+      - Put it under the benches
+      - Take it home
+      - Give it to the staff
+    correct: 1
+    feedback_ok: 'Đúng: “Trash must be taken home.”'
+    feedback_wrong: Chưa đúng. Đọc đoạn 4.
+    evidence: p4s2
+  - prompt: What does the grandfather mean at the end?
+    options:
+      - The market will open again
+      - Old places should be closed
+      - A forgotten place can become special again
+    correct: 2
+    feedback_ok: 'Đúng: nơi bị lãng quên vẫn có thể được yêu thương trở lại.'
+    feedback_wrong: Chưa đúng. Đọc lại hai câu cuối.
+    evidence: p5s4
+
+grammar:
+  - point: passive-perfect-modals
+    segment: p1s3
+    match: has been changed
+    note: have / has been + V3.
+  - point: passive-perfect-modals
+    segment: p2s1
+    match: have been taken … has been cleaned
+    note: cars (số nhiều) → have; ground (số ít) → has.
+  - point: passive-perfect-modals
+    segment: p2s3
+    match: have been painted by
+    note: by + người làm.
+  - point: passive-perfect-modals
+    segment: p3s2
+    match: will be built … will be added
+    note: 'will be + V3: sẽ được làm.'
+  - point: passive-perfect-modals
+    segment: p3s3
+    match: must be repaired
+    note: 'must be + V3: phải được làm.'
+  - point: passive-perfect-modals
+    segment: p4s2
+    match: must be kept … must be taken
+  - point: passive-perfect-modals
+    segment: p5s3
+    match: can be forgotten
+    note: 'can be + V3: có thể được / bị.'

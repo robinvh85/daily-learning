@@ -10,4 +10,10 @@ senses:
     en: to stop living
     collocations: [the plant died, die of something]
     example: My plants died because I forgot to water them.
+  - key: battery
+    pos: verb
+    vi: '(pin, điện thoại) hết pin'
+    en: '(of a battery or phone) to stop working because there is no power'
+    collocations: [my phone died]
+    example: My phone died on the way home.
 status: draft

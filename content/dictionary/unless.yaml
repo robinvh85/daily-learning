@@ -1,0 +1,12 @@
+lemma: unless
+ipa_us: /ənˈles/
+cefr: B1
+oxford3000: true
+senses:
+  - key: unless
+    pos: conjunction
+    vi: trừ khi
+    en: if … not
+    collocations: [unless it rains, unless you ask]
+    example: I won’t go unless you come with me.
+status: draft

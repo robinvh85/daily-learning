@@ -1,0 +1,172 @@
+# Reading lesson (day 34). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: B1
+topic: daily-life
+title: The Light Next Door
+order: 34
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: The house next door has been empty for two years.
+    text_vi: Ngôi nhà bên cạnh bỏ trống đã hai năm.
+  - id: p1s2
+    paragraph: 1
+    text_en: So last Tuesday, when I saw a light in the window, I stopped washing the dishes.
+    text_vi: Nên thứ Ba tuần trước, khi thấy ánh đèn ở cửa sổ, tôi ngừng rửa bát.
+  - id: p1s3
+    paragraph: 1
+    text_en: “Someone must be in there,” I told my wife.
+    text_vi: “Chắc chắn có người trong đó,” tôi nói với vợ.
+  - id: p2s1
+    paragraph: 2
+    text_en: She came to the window and looked.
+    text_vi: Cô ấy lại gần cửa sổ nhìn.
+  - id: p2s2
+    paragraph: 2
+    text_en: “It can’t be the owner,” she said.
+    text_vi: “Không thể là chủ nhà được,” cô ấy nói.
+  - id: p2s3
+    paragraph: 2
+    text_en: “He lives in Canada now.”
+    text_vi: “Giờ ông ấy sống ở Canada mà.”
+  - id: p2s4
+    paragraph: 2
+    text_en: “It might be a thief,” I said quietly.
+    text_vi: “Có khi là trộm,” tôi nói khẽ.
+  - id: p3s1
+    paragraph: 3
+    text_en: Then we heard music.
+    text_vi: Rồi chúng tôi nghe thấy tiếng nhạc.
+  - id: p3s2
+    paragraph: 3
+    text_en: “A thief can’t be so loud,” my wife said, and she laughed.
+    text_vi: “Trộm thì không thể ồn thế được,” vợ tôi nói rồi cười.
+  - id: p3s3
+    paragraph: 3
+    text_en: “It must be a new neighbor.”
+    text_vi: “Chắc hẳn là hàng xóm mới.”
+  - id: p3s4
+    paragraph: 3
+    text_en: But there was no car, no boxes, and no furniture.
+    text_vi: Nhưng chẳng có xe, chẳng có thùng đồ, cũng chẳng có nội thất gì.
+  - id: p4s1
+    paragraph: 4
+    text_en: I took a flashlight and knocked on the door.
+    text_vi: Tôi cầm đèn pin sang gõ cửa.
+  - id: p4s2
+    paragraph: 4
+    text_en: A teenage girl opened it with a brush in her hand.
+    text_vi: Một cô bé tuổi teen ra mở cửa, tay cầm cây cọ.
+  - id: p4s3
+    paragraph: 4
+    text_en: There were beautiful paintings on every wall.
+    text_vi: Trên mọi bức tường đều có tranh rất đẹp.
+  - id: p5s1
+    paragraph: 5
+    text_en: “You must be Mr. Long,” she said.
+    text_vi: “Chú hẳn là chú Long,” cô bé nói.
+  - id: p5s2
+    paragraph: 5
+    text_en: “My uncle is the owner of this house, and he told me about you.”
+    text_vi: “Nhà này của bác cháu, và bác có kể về chú.”
+  - id: p5s3
+    paragraph: 5
+    text_en: “He said you might come with a flashlight.”
+    text_vi: “Bác bảo thể nào chú cũng có thể cầm đèn pin sang.”
+
+focus_words: [empty, light, wash the dishes, thief, loud, flashlight, brush, painting]
+
+senses:
+  have: auxiliary
+  be: linking
+  'be#2': location
+  for: duration
+  so: so
+  'so#2': very
+  last: previous
+  see: see
+  in: in
+  stop: quit
+  must: deduction
+  to: direction
+  then: then
+  take: hold
+  on: place
+  open: thing
+  her: her
+  about: topic
+
+ignore: [Canada, Long]
+
+questions:
+  - prompt: Why was the writer surprised to see a light?
+    options:
+      - It was very bright
+      - Nobody had lived there for two years
+      - It was late at night
+    correct: 1
+    feedback_ok: 'Đúng: ngôi nhà bỏ trống đã hai năm.'
+    feedback_wrong: Chưa đúng. Đọc câu đầu tiên.
+    evidence: p1s1
+  - prompt: Why can’t it be the owner?
+    options:
+      - He lives in another country
+      - He is asleep
+      - He doesn’t like music
+    correct: 0
+    feedback_ok: 'Đúng: “He lives in Canada now.”'
+    feedback_wrong: Chưa đúng. Đọc đoạn 2.
+    evidence: p2s3
+  - prompt: Why did his wife laugh?
+    options:
+      - She saw the thief
+      - The music was funny
+      - A real thief would be quiet
+    correct: 2
+    feedback_ok: 'Đúng: trộm thì không thể ồn như vậy.'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 3.
+    evidence: p3s2
+  - prompt: What was the girl doing in the house?
+    options:
+      - Cleaning it
+      - Painting
+      - Moving furniture
+    correct: 1
+    feedback_ok: 'Đúng: tay cô bé cầm cọ và trên tường có nhiều tranh.'
+    feedback_wrong: Chưa đúng. Đọc đoạn 4.
+    evidence: p4s2
+  - prompt: Who is the girl?
+    options:
+      - A new neighbor
+      - The writer’s daughter
+      - Someone from the owner’s family
+    correct: 2
+    feedback_ok: 'Đúng: “My uncle is the owner of this house.”'
+    feedback_wrong: Chưa đúng. Đọc đoạn cuối.
+    evidence: p5s2
+
+grammar:
+  - point: must-might-cant-deduction
+    segment: p1s3
+    match: must be
+    note: Có ánh đèn → chắc chắn có người.
+  - point: must-might-cant-deduction
+    segment: p2s2
+    match: can't be
+    note: Chủ nhà ở Canada → không thể là ông ấy.
+  - point: must-might-cant-deduction
+    segment: p2s4
+    match: might be
+    note: Chỉ đoán, không chắc.
+  - point: must-might-cant-deduction
+    segment: p3s2
+    match: can't be
+  - point: must-might-cant-deduction
+    segment: p3s3
+    match: must be
+  - point: must-might-cant-deduction
+    segment: p5s1
+    match: must be
+    note: 'Lần đầu gặp, đoán đúng tên: “You must be…”.'

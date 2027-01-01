@@ -1,0 +1,12 @@
+lemma: possible
+ipa_us: /ˈpɑːsəbl/
+cefr: A1
+oxford3000: true
+senses:
+  - key: possible
+    pos: adjective
+    vi: có thể, có thể được
+    en: able to happen or be done
+    collocations: [as soon as possible, if possible]
+    example: Is it possible to change my ticket?
+status: draft

@@ -97,6 +97,7 @@ senses:
   like: enjoy
   as: role
   kind: kind
+  answer: answer
 
 ignore: [Linda, Tom]
 

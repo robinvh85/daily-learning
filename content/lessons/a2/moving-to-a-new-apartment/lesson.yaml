@@ -95,6 +95,7 @@ senses:
   so: so
   next: following
   finally: at_last
+  hard: difficult
 
 ignore: []
 

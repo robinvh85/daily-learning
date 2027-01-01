@@ -1,0 +1,13 @@
+lemma: grandma
+ipa_us: /ˈɡrænmɑː/
+cefr: A2
+oxford3000: false
+forms: [grandmas]
+senses:
+  - key: grandma
+    pos: noun
+    vi: bà (cách gọi thân mật)
+    en: an informal word for grandmother
+    collocations: [visit Grandma]
+    example: Grandma makes the best soup.
+status: draft

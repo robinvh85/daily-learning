@@ -1,0 +1,12 @@
+lemma: shrimp
+ipa_us: /ʃrɪmp/
+cefr: A2
+oxford3000: false
+senses:
+  - key: shrimp
+    pos: noun
+    vi: tôm
+    en: a small sea animal that you can eat
+    collocations: [fried shrimp, buy some shrimp]
+    example: This soup has shrimp in it.
+status: draft

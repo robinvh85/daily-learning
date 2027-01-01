@@ -1,0 +1,13 @@
+lemma: as soon as
+ipa_us: /əz ˈsuːn əz/
+cefr: A2
+oxford3000: false
+is_phrase: true
+senses:
+  - key: as_soon_as
+    pos: conjunction
+    vi: ngay khi
+    en: immediately after something happens
+    collocations: [as soon as I get home, as soon as you can]
+    example: Call me as soon as you arrive.
+status: draft

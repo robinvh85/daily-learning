@@ -1,0 +1,12 @@
+lemma: wooden
+ipa_us: /ˈwʊdn/
+cefr: A2
+oxford3000: true
+senses:
+  - key: wooden
+    pos: adjective
+    vi: bằng gỗ
+    en: made of wood
+    collocations: [a wooden box, a wooden table]
+    example: We sat at a long wooden table.
+status: draft

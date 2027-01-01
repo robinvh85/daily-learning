@@ -1,0 +1,13 @@
+lemma: file
+ipa_us: /faɪl/
+cefr: A2
+oxford3000: true
+forms: [files]
+senses:
+  - key: file
+    pos: noun
+    vi: tệp, hồ sơ
+    en: information kept together on a computer or in a folder
+    collocations: [open a file, send a file]
+    example: I can’t open this file.
+status: draft

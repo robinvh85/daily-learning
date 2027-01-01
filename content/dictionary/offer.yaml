@@ -1,0 +1,13 @@
+lemma: offer
+ipa_us: /ˈɔːfər/
+cefr: A2
+oxford3000: true
+forms: [offers, offered, offering]
+senses:
+  - key: offer
+    pos: verb
+    vi: mời, đề nghị (cho, giúp)
+    en: to ask someone if they would like something
+    collocations: [offer someone tea, offer to help]
+    example: He offered me a seat.
+status: draft

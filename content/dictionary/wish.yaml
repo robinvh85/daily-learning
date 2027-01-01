@@ -1,0 +1,19 @@
+lemma: wish
+ipa_us: /wɪʃ/
+cefr: A2
+oxford3000: true
+forms: [wishes, wished, wishing]
+senses:
+  - key: verb
+    pos: verb
+    vi: ước, ước gì
+    en: to want something that is not true now
+    collocations: [I wish I had, I wish I could]
+    example: I wish I had more free time.
+  - key: noun
+    pos: noun
+    vi: điều ước
+    en: something that you want to happen
+    collocations: [make a wish]
+    example: Close your eyes and make a wish.
+status: draft

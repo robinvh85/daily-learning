@@ -1,0 +1,13 @@
+lemma: bar
+ipa_us: /bɑːr/
+cefr: A2
+oxford3000: true
+forms: [bars]
+senses:
+  - key: bar
+    pos: noun
+    vi: quán (uống nước, hát…), quầy bar
+    en: a place where people go to drink or have fun
+    collocations: [a karaoke bar, a coffee bar]
+    example: They met at a bar near the river.
+status: draft

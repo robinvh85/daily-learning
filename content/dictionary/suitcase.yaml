@@ -1,0 +1,13 @@
+lemma: suitcase
+ipa_us: /ˈsuːtkeɪs/
+cefr: A2
+oxford3000: false
+forms: [suitcases]
+senses:
+  - key: suitcase
+    pos: noun
+    vi: va li
+    en: a case for carrying your clothes when you travel
+    collocations: [pack a suitcase, a heavy suitcase]
+    example: My suitcase is too heavy.
+status: draft

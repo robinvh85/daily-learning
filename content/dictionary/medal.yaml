@@ -1,0 +1,13 @@
+lemma: medal
+ipa_us: /ˈmedl/
+cefr: B1
+oxford3000: true
+forms: [medals]
+senses:
+  - key: medal
+    pos: noun
+    vi: huy chương
+    en: a small piece of metal given to someone who wins or finishes a race
+    collocations: [win a medal, a gold medal]
+    example: She won a medal at school.
+status: draft

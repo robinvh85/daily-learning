@@ -1,0 +1,164 @@
+# Listening lesson (day 40). Original dialogue, en-US voices A/B.
+# A = Kate. B = Alex, her husband. They are planning a trip.
+kind: listening
+level: B1
+topic: travel
+title: Train or Plane?
+order: 40
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: Should we take the train or the plane to Nha Trang?
+    text_vi: Mình đi tàu hay máy bay vào Nha Trang đây?
+  - id: l2
+    speaker: B
+    text_en: The plane. The train isn’t as fast.
+    text_vi: Máy bay đi. Tàu không nhanh bằng.
+  - id: l3
+    speaker: A
+    text_en: True, but the plane isn’t as cheap as the train.
+    text_vi: Đúng, nhưng máy bay không rẻ bằng tàu.
+  - id: l4
+    speaker: B
+    text_en: How big is the difference?
+    text_vi: Chênh nhau nhiều không?
+  - id: l5
+    speaker: A
+    text_en: The plane costs twice as much as the train.
+    text_vi: Máy bay đắt gấp đôi tàu.
+  - id: l6
+    speaker: B
+    text_en: Hmm. But is the train as comfortable as the plane?
+    text_vi: Hừm. Nhưng tàu có thoải mái bằng máy bay không?
+  - id: l7
+    speaker: A
+    text_en: Yes! We can have beds and a big window.
+    text_vi: Có chứ! Mình có giường nằm và cửa sổ lớn.
+  - id: l8
+    speaker: B
+    text_en: I don’t sleep as well on trains as you do.
+    text_vi: Anh ngủ trên tàu không ngon bằng em.
+  - id: l9
+    speaker: A
+    text_en: You slept like a baby last time!
+    text_vi: Lần trước anh ngủ say như em bé ấy!
+  - id: l10
+    speaker: B
+    text_en: OK, maybe. What about the airport?
+    text_vi: Ừ, chắc vậy. Còn sân bay thì sao?
+  - id: l11
+    speaker: A
+    text_en: It’s not as close as the station. We need a taxi to get there.
+    text_vi: Không gần bằng ga. Mình phải đi taxi tới đó.
+  - id: l12
+    speaker: B
+    text_en: So the plane isn’t as fast as I thought.
+    text_vi: Vậy là máy bay không nhanh như anh tưởng.
+  - id: l13
+    speaker: A
+    text_en: Exactly. And the view isn’t as beautiful.
+    text_vi: Chính xác. Mà cảnh cũng không đẹp bằng.
+  - id: l14
+    speaker: B
+    text_en: All right, you win. Let’s take the train.
+    text_vi: Thôi được, em thắng. Mình đi tàu.
+  - id: l15
+    speaker: A
+    text_en: Great! I’ll book the tickets as soon as I get home.
+    text_vi: Tuyệt! Về đến nhà là em đặt vé ngay.
+
+focus_words: [difference, comfortable, close, view, win, book, as soon as]
+
+senses:
+  take: transport
+  train: train
+  to: infinitive
+  'to#1': direction
+  as: comparison
+  fast: quick
+  be: linking
+  much: amount
+  have: own
+  well: well
+  on: place
+  do: auxiliary
+  like: similar
+  last: previous
+  time: occasion
+  about: topic
+  close: near
+  get: arrive
+  so: so
+  book: reserve
+
+ignore: [Nha Trang]
+
+dictation:
+  - segment: l6
+    before: Hmm. But is the train as
+    answer: comfortable
+    after: as the plane?
+  - segment: l11
+    before: It’s not as close as the
+    answer: station
+    after: . We need a taxi to get there.
+  - segment: l13
+    before: Exactly. And the
+    answer: view
+    after: isn’t as beautiful.
+
+questions:
+  - prompt: What is true about the prices?
+    options:
+      - The plane is two times the price of the train
+      - They are the same
+      - The train is more expensive
+    correct: 0
+    feedback_ok: 'Đúng: “The plane costs twice as much as the train.”'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn nói về giá.
+    evidence: l5
+  - prompt: What does Alex say about sleeping on trains?
+    options:
+      - He loves it
+      - He doesn’t sleep as well as Kate
+      - He has never tried it
+    correct: 1
+    feedback_ok: 'Đúng: “I don’t sleep as well on trains as you do.”'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn nói về giường nằm.
+    evidence: l8
+  - prompt: What do they decide?
+    options:
+      - To take the plane
+      - To stay at home
+      - To take the train
+    correct: 2
+    feedback_ok: 'Đúng: “Let’s take the train.”'
+    feedback_wrong: Chưa đúng. Nghe lại hai câu cuối.
+    evidence: l14
+
+grammar:
+  - point: as-as-comparison
+    segment: l2
+    match: isn't as fast
+    note: Đã rõ so với gì thì bỏ được vế “as the plane”.
+  - point: as-as-comparison
+    segment: l3
+    match: isn't as cheap as
+  - point: as-as-comparison
+    segment: l5
+    match: twice as much as
+  - point: as-as-comparison
+    segment: l6
+    match: as comfortable as
+  - point: as-as-comparison
+    segment: l8
+    match: as well … as you do
+    note: well là trạng từ của good.
+  - point: as-as-comparison
+    segment: l11
+    match: not as close as
+  - point: as-as-comparison
+    segment: l12
+    match: isn't as fast as I thought
+    note: Sau as có thể là mệnh đề.

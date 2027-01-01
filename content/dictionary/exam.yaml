@@ -1,0 +1,13 @@
+lemma: exam
+ipa_us: /ɪɡˈzæm/
+cefr: A1
+oxford3000: true
+forms: [exams]
+senses:
+  - key: exam
+    pos: noun
+    vi: kỳ thi, bài thi
+    en: an important test of what you know
+    collocations: [pass an exam, take an exam]
+    example: I have an English exam on Monday.
+status: draft

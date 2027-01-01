@@ -1,0 +1,14 @@
+lemma: movie theater
+ipa_us: /ˈmuːvi ˌθiːətər/
+cefr: A2
+oxford3000: false
+is_phrase: true
+forms: [movie theaters]
+senses:
+  - key: movie_theater
+    pos: noun
+    vi: rạp chiếu phim
+    en: a place where you go to watch movies
+    collocations: [go to the movie theater]
+    example: The movie theater is next to the mall.
+status: draft

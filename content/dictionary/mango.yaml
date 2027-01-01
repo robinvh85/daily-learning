@@ -1,0 +1,13 @@
+lemma: mango
+ipa_us: /ˈmæŋɡoʊ/
+cefr: A2
+oxford3000: false
+forms: [mangoes, mangos]
+senses:
+  - key: mango
+    pos: noun
+    vi: quả xoài
+    en: a sweet yellow fruit from hot countries
+    collocations: [a sweet mango, mango juice]
+    example: These mangoes are very sweet.
+status: draft

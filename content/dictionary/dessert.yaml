@@ -1,0 +1,13 @@
+lemma: dessert
+ipa_us: /dɪˈzɜːrt/
+cefr: A2
+oxford3000: false
+forms: [desserts]
+senses:
+  - key: dessert
+    pos: noun
+    vi: món tráng miệng
+    en: sweet food that you eat after a meal
+    collocations: [have dessert, for dessert]
+    example: We had fruit for dessert.
+status: draft

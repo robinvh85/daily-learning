@@ -1,0 +1,13 @@
+lemma: replace
+ipa_us: /rɪˈpleɪs/
+cefr: A2
+oxford3000: true
+forms: [replaces, replaced, replacing]
+senses:
+  - key: replace
+    pos: verb
+    vi: thay, thay thế
+    en: to put a new thing in the place of an old one
+    collocations: [replace a part, replace the battery]
+    example: We need to replace the old fridge.
+status: draft

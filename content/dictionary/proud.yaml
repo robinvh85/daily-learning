@@ -1,0 +1,13 @@
+lemma: proud
+ipa_us: /praʊd/
+cefr: A2
+oxford3000: true
+forms: [prouder, proudest]
+senses:
+  - key: proud
+    pos: adjective
+    vi: tự hào
+    en: pleased about something you or someone else has done
+    collocations: [proud of you, feel proud]
+    example: Her parents are proud of her.
+status: draft

@@ -94,6 +94,7 @@ senses:
   get: arrive
   by: means
   book: reserve
+  train: train
 
 ignore: [Hue, Long, Vietnam]
 

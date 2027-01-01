@@ -82,6 +82,8 @@ senses:
   floor: level
   at: time
   that: that
+  report: document
+  play: play
 
 ignore: []
 

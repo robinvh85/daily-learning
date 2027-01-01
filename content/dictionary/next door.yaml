@@ -1,0 +1,13 @@
+lemma: next door
+ipa_us: /ˌnekst ˈdɔːr/
+cefr: A2
+oxford3000: false
+is_phrase: true
+senses:
+  - key: next_door
+    pos: phrase
+    vi: '(ở) nhà bên cạnh'
+    en: in the next house or room
+    collocations: [live next door, the house next door]
+    example: A young couple lives next door.
+status: draft

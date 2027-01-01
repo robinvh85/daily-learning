@@ -1,0 +1,13 @@
+lemma: photographer
+ipa_us: /fəˈtɑːɡrəfər/
+cefr: A2
+oxford3000: true
+forms: [photographers]
+senses:
+  - key: photographer
+    pos: noun
+    vi: thợ chụp ảnh, nhiếp ảnh gia
+    en: a person who takes photos
+    collocations: [a wedding photographer]
+    example: The photographer asked us to smile.
+status: draft

@@ -1,0 +1,13 @@
+lemma: twin
+ipa_us: /twɪn/
+cefr: A2
+oxford3000: true
+forms: [twins]
+senses:
+  - key: twin
+    pos: noun
+    vi: người sinh đôi
+    en: one of two children born at the same time to the same mother
+    collocations: [a twin sister, they are twins]
+    example: The twins wear the same clothes.
+status: draft

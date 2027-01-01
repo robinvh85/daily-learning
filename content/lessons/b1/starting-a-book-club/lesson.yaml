@@ -1,0 +1,175 @@
+# Listening lesson (day 38). Original dialogue, en-US voices A/B.
+# A = Sophie. B = Jack, her coworker.
+kind: listening
+level: B1
+topic: hobbies
+title: Starting a Book Club
+order: 38
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: Jack, are you interested in joining a book club?
+    text_vi: Jack, cậu có muốn tham gia câu lạc bộ sách không?
+  - id: l2
+    speaker: B
+    text_en: Maybe. I like reading, but I’m not good at talking about books.
+    text_vi: Có thể. Mình thích đọc, nhưng nói về sách thì mình không giỏi.
+  - id: l3
+    speaker: A
+    text_en: Don’t worry about being perfect. We just share ideas.
+    text_vi: Đừng lo phải hoàn hảo. Tụi mình chỉ chia sẻ ý kiến thôi.
+  - id: l4
+    speaker: B
+    text_en: Who is “we”?
+    text_vi: “Tụi mình” là những ai?
+  - id: l5
+    speaker: A
+    text_en: Well, only me. But I’m thinking about inviting some coworkers.
+    text_vi: À, mới có mình mình. Nhưng mình đang tính mời vài đồng nghiệp.
+  - id: l6
+    speaker: B
+    text_en: So I’m the first member! Where would we meet?
+    text_vi: Vậy mình là thành viên đầu tiên! Tụi mình gặp ở đâu?
+  - id: l7
+    speaker: A
+    text_en: At my apartment. Meeting at home is cheaper than going to a café.
+    text_vi: Ở căn hộ của mình. Gặp ở nhà rẻ hơn ra quán cà phê.
+  - id: l8
+    speaker: B
+    text_en: True. How often?
+    text_vi: Đúng. Bao lâu một lần?
+  - id: l9
+    speaker: A
+    text_en: Once a month. Finishing a book in a week is too hard.
+    text_vi: Mỗi tháng một lần. Đọc xong một cuốn trong một tuần thì khó quá.
+  - id: l10
+    speaker: B
+    text_en: I agree. I’m afraid of reading long novels.
+    text_vi: Đồng ý. Mình sợ đọc tiểu thuyết dài lắm.
+  - id: l11
+    speaker: A
+    text_en: Then let’s start by choosing a short one.
+    text_vi: Vậy mình bắt đầu bằng việc chọn một cuốn ngắn đi.
+  - id: l12
+    speaker: B
+    text_en: How about a detective story?
+    text_vi: Truyện trinh thám thì sao?
+  - id: l13
+    speaker: A
+    text_en: Great idea. Thank you for helping me!
+    text_vi: Ý hay đấy. Cảm ơn cậu đã giúp mình!
+  - id: l14
+    speaker: B
+    text_en: No problem. Are there going to be snacks?
+    text_vi: Có gì đâu. Có đồ ăn vặt không?
+  - id: l15
+    speaker: A
+    text_en: Of course. Eating is the most important part!
+    text_vi: Tất nhiên. Ăn uống là phần quan trọng nhất mà!
+
+focus_words: [club, share, invite, member, agree, novel, detective, snack]
+
+senses:
+  be: linking
+  'be#6': auxiliary
+  in: in
+  'in#2': time
+  book: book
+  like: enjoy
+  about: topic
+  who: question
+  well: interjection
+  so: so
+  first: first
+  where: where
+  at: place
+  go: go
+  'go#2': future
+  to: infinitive
+  once: one_time
+  too: too
+  hard: difficult
+  then: in_that_case
+  by: means
+  one: pronoun
+  for: reason
+
+ignore: [Jack]
+
+dictation:
+  - segment: l5
+    before: Well, only me. But I’m thinking about
+    answer: inviting
+    after: some coworkers.
+  - segment: l10
+    before: I agree. I’m afraid of reading long
+    answer: novels
+    after: '.'
+  - segment: l12
+    before: How about a
+    answer: detective
+    after: story?
+
+questions:
+  - prompt: How many members does the club have before Jack joins?
+    options:
+      - None
+      - One
+      - Five
+    correct: 1
+    feedback_ok: 'Đúng: mới chỉ có Sophie.'
+    feedback_wrong: Chưa đúng. Nghe lại câu trả lời cho “Who is we?”.
+    evidence: l5
+  - prompt: Why will they meet at Sophie’s apartment?
+    options:
+      - It is bigger than a café
+      - It is near the office
+      - It is cheaper
+    correct: 2
+    feedback_ok: 'Đúng: “Meeting at home is cheaper than going to a café.”'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn nói về chỗ gặp.
+    evidence: l7
+  - prompt: What kind of book will they read first?
+    options:
+      - A short detective story
+      - A long novel
+      - A cookbook
+    correct: 0
+    feedback_ok: 'Đúng: Sophie muốn chọn cuốn ngắn, Jack đề xuất truyện trinh thám.'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn chọn sách.
+    evidence: l12
+
+grammar:
+  - point: gerunds
+    segment: l1
+    match: interested in joining
+  - point: gerunds
+    segment: l2
+    match: good at talking
+  - point: gerunds
+    segment: l3
+    match: worry about being
+  - point: gerunds
+    segment: l5
+    match: thinking about inviting
+  - point: gerunds
+    segment: l7
+    match: Meeting at home is … going
+    note: 'Meeting làm chủ ngữ; than going: so sánh hai việc.'
+  - point: gerunds
+    segment: l9
+    match: Finishing a book in a week is
+  - point: gerunds
+    segment: l10
+    match: afraid of reading
+  - point: gerunds
+    segment: l11
+    match: by choosing
+  - point: gerunds
+    segment: l13
+    match: Thank you for helping
+    note: thank + người + for + V-ing.
+  - point: gerunds
+    segment: l15
+    match: Eating is

@@ -1,0 +1,13 @@
+lemma: sport
+ipa_us: /spɔːrt/
+cefr: A1
+oxford3000: true
+forms: [sports]
+senses:
+  - key: sport
+    pos: noun
+    vi: môn thể thao
+    en: a game or activity that you do for exercise
+    collocations: [play sports, my favorite sport]
+    example: What sports do you play?
+status: draft

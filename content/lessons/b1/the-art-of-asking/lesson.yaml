@@ -1,0 +1,170 @@
+# Reading lesson (day 37). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: B1
+topic: work
+title: The Art of Asking
+order: 37
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: When I started my job at a travel company, my questions were very direct.
+    text_vi: Khi mới vào làm ở một công ty du lịch, tôi đặt câu hỏi rất thẳng.
+  - id: p1s2
+    paragraph: 1
+    text_en: “Where is the file?” I wrote to a coworker.
+    text_vi: “Tệp đâu?” tôi viết cho một đồng nghiệp.
+  - id: p1s3
+    paragraph: 1
+    text_en: “When will you finish?” I asked another.
+    text_vi: “Khi nào anh xong?” tôi hỏi một người khác.
+  - id: p1s4
+    paragraph: 1
+    text_en: People answered, but their messages were short and not very friendly.
+    text_vi: Mọi người có trả lời, nhưng tin nhắn ngắn và không mấy thân thiện.
+  - id: p2s1
+    paragraph: 2
+    text_en: One day, my manager sat down next to me.
+    text_vi: Một hôm, chị quản lý ngồi xuống cạnh tôi.
+  - id: p2s2
+    paragraph: 2
+    text_en: “Your English is good,” she said, “but do you know why people seem annoyed?”
+    text_vi: “Tiếng Anh của em tốt,” chị nói, “nhưng em có biết vì sao mọi người có vẻ khó chịu không?”
+  - id: p2s3
+    paragraph: 2
+    text_en: I had no idea what the problem was.
+    text_vi: Tôi không hề biết vấn đề là gì.
+  - id: p3s1
+    paragraph: 3
+    text_en: She showed me two emails.
+    text_vi: Chị cho tôi xem hai email.
+  - id: p3s2
+    paragraph: 3
+    text_en: The first one said, “What time is the meeting?”
+    text_vi: 'Email thứ nhất viết: “Mấy giờ họp?”'
+  - id: p3s3
+    paragraph: 3
+    text_en: The second one said, “Could you tell me what time the meeting is?”
+    text_vi: 'Email thứ hai viết: “Anh cho em hỏi mấy giờ họp được không ạ?”'
+  - id: p3s4
+    paragraph: 3
+    text_en: “Which one sounds nicer?” she asked.
+    text_vi: “Cái nào nghe dễ chịu hơn?” chị hỏi.
+  - id: p4s1
+    paragraph: 4
+    text_en: Now I use a few simple phrases every day.
+    text_vi: Giờ ngày nào tôi cũng dùng vài mẫu câu đơn giản.
+  - id: p4s2
+    paragraph: 4
+    text_en: “Do you know if Mr. Park is free?”
+    text_vi: “Anh có biết anh Park có rảnh không ạ?”
+  - id: p4s3
+    paragraph: 4
+    text_en: “Can you tell me where the new files are?”
+    text_vi: “Chị cho em hỏi các tệp mới ở đâu được không ạ?”
+  - id: p5s1
+    paragraph: 5
+    text_en: My questions are longer now, but the answers are longer, too.
+    text_vi: Giờ câu hỏi của tôi dài hơn, nhưng câu trả lời cũng dài hơn.
+  - id: p5s2
+    paragraph: 5
+    text_en: Last week, a coworker even asked me how my weekend was.
+    text_vi: Tuần trước, một đồng nghiệp còn hỏi tôi cuối tuần thế nào.
+
+focus_words: [direct, file, message, seem, annoyed, phrase, answer]
+
+senses:
+  at: place
+  travel: noun
+  be: linking
+  where: where
+  to: recipient
+  answer: noun
+  'answer#1': answer
+  one: pronoun
+  'one#1': number
+  do: auxiliary
+  have: own
+  first: first
+  time: time
+  second: second
+  could: request
+  which: which
+  sound: seem
+  free: available
+  too: also
+  last: previous
+
+ignore: [Park]
+
+questions:
+  - prompt: Where does the writer work?
+    options:
+      - At a hotel
+      - At a travel company
+      - At a school
+    correct: 1
+    feedback_ok: 'Đúng: “my job at a travel company”.'
+    feedback_wrong: Chưa đúng. Đọc câu đầu tiên.
+    evidence: p1s1
+  - prompt: What was wrong with the writer’s questions?
+    options:
+      - They were too long
+      - They had many mistakes
+      - They were too direct
+    correct: 2
+    feedback_ok: 'Đúng: câu hỏi quá thẳng nên người khác thấy khó chịu.'
+    feedback_wrong: Chưa đúng. Đọc đoạn 1 và đoạn 2.
+    evidence: p1s1
+  - prompt: How did the manager help?
+    options:
+      - She compared two emails
+      - She wrote the emails herself
+      - She gave the writer a book
+    correct: 0
+    feedback_ok: 'Đúng: chị cho xem hai email và hỏi cái nào dễ chịu hơn.'
+    feedback_wrong: Chưa đúng. Đọc đoạn 3.
+    evidence: p3s1
+  - prompt: What does the writer do now?
+    options:
+      - Asks fewer questions
+      - Uses more polite phrases
+      - Only calls people
+    correct: 1
+    feedback_ok: 'Đúng: người viết dùng các mẫu câu lịch sự mỗi ngày.'
+    feedback_wrong: Chưa đúng. Đọc đoạn 4.
+    evidence: p4s1
+  - prompt: What does the last sentence show?
+    options:
+      - The coworker was angry
+      - The writer works on weekends
+      - Coworkers are friendlier now
+    correct: 2
+    feedback_ok: 'Đúng: đồng nghiệp giờ còn hỏi thăm cuối tuần.'
+    feedback_wrong: Chưa đúng. So sánh với những tin nhắn “short and not very friendly” ở đoạn 1.
+    evidence: p5s2
+
+grammar:
+  - point: indirect-questions
+    segment: p2s2
+    match: do you know why people seem
+    note: 'Sau why là S + V: people seem, không dùng do.'
+  - point: indirect-questions
+    segment: p2s3
+    match: what the problem was
+    note: Không viết “what was the problem”.
+  - point: indirect-questions
+    segment: p3s3
+    match: Could you tell me what time the meeting is
+    note: 'So với câu trực tiếp: “What time is the meeting?”'
+  - point: indirect-questions
+    segment: p4s2
+    match: Do you know if Mr. Park is
+    note: Câu hỏi có / không → thêm if.
+  - point: indirect-questions
+    segment: p4s3
+    match: Can you tell me where the new files are
+  - point: indirect-questions
+    segment: p5s2
+    match: asked me how my weekend was

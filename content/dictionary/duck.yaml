@@ -1,0 +1,13 @@
+lemma: duck
+ipa_us: /dʌk/
+cefr: A2
+oxford3000: false
+forms: [ducks]
+senses:
+  - key: duck
+    pos: noun
+    vi: con vịt
+    en: a bird that lives near water
+    collocations: [a yellow duck, a baby duck]
+    example: There are some ducks on the lake.
+status: draft

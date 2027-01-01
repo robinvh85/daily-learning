@@ -1,0 +1,13 @@
+lemma: remove
+ipa_us: /rɪˈmuːv/
+cefr: A2
+oxford3000: true
+forms: [removes, removed, removing]
+senses:
+  - key: remove
+    pos: verb
+    vi: gỡ bỏ, lấy đi
+    en: to take something away
+    collocations: [remove a sign, remove the old paint]
+    example: Please remove your bag from the chair.
+status: draft

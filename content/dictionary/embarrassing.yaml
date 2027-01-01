@@ -1,0 +1,12 @@
+lemma: embarrassing
+ipa_us: /ɪmˈbærəsɪŋ/
+cefr: B1
+oxford3000: true
+senses:
+  - key: embarrassing
+    pos: adjective
+    vi: gây ngượng, xấu hổ
+    en: making you feel shy or uncomfortable
+    collocations: [an embarrassing mistake, how embarrassing]
+    example: I forgot her name. It was embarrassing.
+status: draft

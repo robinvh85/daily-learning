@@ -1,0 +1,13 @@
+lemma: ribbon
+ipa_us: /ˈrɪbən/
+cefr: B1
+oxford3000: false
+forms: [ribbons]
+senses:
+  - key: ribbon
+    pos: noun
+    vi: dải ruy băng
+    en: a long, thin piece of cloth used to tie or decorate things
+    collocations: [a red ribbon, tie a ribbon]
+    example: The gift had a blue ribbon on it.
+status: draft

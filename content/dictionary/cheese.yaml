@@ -1,0 +1,12 @@
+lemma: cheese
+ipa_us: /tʃiːz/
+cefr: A1
+oxford3000: true
+senses:
+  - key: cheese
+    pos: noun
+    vi: phô mai
+    en: a yellow or white food made from milk
+    collocations: [a piece of cheese, a cheese sandwich]
+    example: I put some cheese on the bread.
+status: draft

@@ -1,0 +1,112 @@
+slug: as-as-comparison
+title: So sánh bằng với as ... as
+title_en: Comparison with as ... as
+level: B1
+group: comparison
+summary: Dùng as ... as để nói hai bên bằng nhau, not as ... as để nói không bằng, và twice as ...
+  as để nói gấp đôi.
+discover:
+  question: '"My town is not as exciting as her city." Nơi nào sôi động hơn? Tính từ giữa hai chữ as
+    có thêm -er không?'
+  answer: Thành phố của chị sôi động hơn. Giữa as ... as luôn là tính từ nguyên dạng, không thêm -er
+    hay more.
+form:
+  - label: Bằng nhau
+    pattern: as + adj / adv + as
+    example: She is as tall as her mother.
+  - label: Không bằng
+    pattern: not as + adj / adv + as
+    example: The train isn't as fast as the plane.
+  - label: Gấp mấy lần
+    pattern: twice / three times + as + adj + as
+    example: My room is twice as big as yours.
+  - label: Với danh từ
+    pattern: as much / as many + danh từ + as
+    example: I don't have as much time as you.
+  - label: Nhiều / sớm nhất có thể
+    pattern: as + adj / adv + as possible / as S can
+    example: Please come as soon as possible.
+usage:
+  - not as ... as hay dùng hơn less ... than khi nói chuyện - This one isn't as good as that one.
+  - as much + danh từ không đếm được, as many + danh từ đếm được - as much money as, as many books
+    as.
+  - Khi đã rõ đang so với gì, có thể bỏ vế sau - The train is cheap, but it isn't as fast.
+signals:
+  - as ... as
+  - not as ... as
+  - twice as ... as
+  - as soon as possible
+common_mistakes:
+  - wrong: She is as taller as me.
+    right: She is as tall as me.
+    why: Giữa as ... as là tính từ nguyên dạng.
+  - wrong: My phone isn't as good than yours.
+    right: My phone isn't as good as yours.
+    why: Đã dùng as thì vế sau cũng là as, không phải than.
+  - wrong: This bag is as expensive two times as that one.
+    right: This bag is twice as expensive as that one.
+    why: Số lần đứng trước as ... as.
+exercises:
+  - type: choice
+    prompt: Today isn't as cold ___ yesterday.
+    options:
+      - than
+      - as
+      - like
+    correct: 1
+    explain: not as ... as.
+  - type: choice
+    prompt: He runs as ___ as his brother.
+    options:
+      - faster
+      - more fast
+      - fast
+    correct: 2
+    explain: Giữa as ... as là dạng nguyên.
+  - type: choice
+    prompt: I don't have as ___ friends as you.
+    options:
+      - much
+      - many
+      - more
+    correct: 1
+    explain: friends đếm được → as many.
+  - type: gap
+    prompt: This hotel costs ___ as much as that one. It is $100, and that one is $50.
+    answer: twice
+    explain: 100 gấp đôi 50 → twice as much as.
+  - type: order
+    words:
+      - is
+      - hard
+      - as
+      - my old one
+      - not
+      - My new job
+      - as
+    answer: My new job is not as hard as my old one.
+    explain: not as + adj + as.
+  - type: order
+    words:
+      - will
+      - you
+      - soon
+      - possible
+      - call
+      - as
+      - as
+      - I
+    answer: I will call you as soon as possible.
+    explain: as soon as possible.
+  - type: find_error
+    sentence: The bus is not as comfortable than the train.
+    wrong: than
+    right: as
+    explain: not as ... as.
+  - type: find_error
+    sentence: Her English is as better as mine.
+    wrong: better
+    right: good
+    explain: Giữa as ... as là dạng nguyên → good.
+detect: \bas \w+( \w+)*? as\b
+status: draft

@@ -1,0 +1,13 @@
+lemma: Ms
+ipa_us: /mɪz/
+cefr: A1
+oxford3000: false
+forms: [Ms.]
+senses:
+  - key: ms
+    pos: noun
+    vi: cô, chị, bà (đặt trước họ của phụ nữ)
+    en: a title used before a woman’s name
+    collocations: [Ms. Brown]
+    example: Ms. Brown is our new teacher.
+status: draft

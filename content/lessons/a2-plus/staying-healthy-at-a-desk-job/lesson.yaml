@@ -92,6 +92,8 @@ senses:
   take: rest
   so: so
   do: auxiliary
+  water: water
+  'as long as': same_length
 
 ignore: []
 

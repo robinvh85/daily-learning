@@ -1,0 +1,161 @@
+# Listening lesson (day 33). Original dialogue, en-US voices A/B.
+# A = Nina. B = Ben, her coworker. He has almost no voice today.
+kind: listening
+level: B1
+topic: hobbies
+title: How Was the Concert?
+order: 33
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: Hey, Ben! How was the concert last night?
+    text_vi: Chào Ben! Buổi hòa nhạc tối qua thế nào?
+  - id: l2
+    speaker: B
+    text_en: It was amazing! The band was so good that nobody sat down.
+    text_vi: Tuyệt vời! Ban nhạc hay đến mức chẳng ai ngồi.
+  - id: l3
+    speaker: A
+    text_en: Lucky you! Was it crowded?
+    text_vi: Sướng thế! Có đông không?
+  - id: l4
+    speaker: B
+    text_en: It was so crowded that I couldn’t move my arms.
+    text_vi: Đông đến mức mình không nhúc nhích nổi tay.
+  - id: l5
+    speaker: A
+    text_en: That sounds terrible, actually.
+    text_vi: Nghe kinh khủng thật đấy.
+  - id: l6
+    speaker: B
+    text_en: No, it was such a great night that I didn’t care.
+    text_vi: Không, tối đó vui đến mức mình chẳng bận tâm.
+  - id: l7
+    speaker: A
+    text_en: Did they play your favorite song?
+    text_vi: Họ có chơi bài cậu thích nhất không?
+  - id: l8
+    speaker: B
+    text_en: Yes, at the very end. I shouted so loudly that I lost my voice.
+    text_vi: Có, ở tận cuối buổi. Mình hét to đến mức mất cả giọng.
+  - id: l9
+    speaker: A
+    text_en: I can hear that!
+    text_vi: Nghe là biết!
+  - id: l10
+    speaker: B
+    text_en: There was one problem. It was such a long concert that we missed the last bus.
+    text_vi: Chỉ có một vấn đề. Buổi diễn dài đến mức tụi mình lỡ chuyến xe buýt cuối.
+  - id: l11
+    speaker: A
+    text_en: So how did you get home?
+    text_vi: Thế cậu về nhà kiểu gì?
+  - id: l12
+    speaker: B
+    text_en: We walked. It took two hours.
+    text_vi: Tụi mình đi bộ. Mất hai tiếng.
+  - id: l13
+    speaker: A
+    text_en: Two hours? Are you OK today?
+    text_vi: Hai tiếng á? Hôm nay cậu ổn không?
+  - id: l14
+    speaker: B
+    text_en: I’m so tired that I put salt in my coffee this morning.
+    text_vi: Mình mệt đến mức sáng nay bỏ muối vào cà phê.
+  - id: l15
+    speaker: A
+    text_en: Go home and sleep, Ben!
+    text_vi: Về nhà ngủ đi, Ben!
+
+focus_words: [concert, band, crowded, arm, care, loudly, voice, salt]
+
+senses:
+  be: linking
+  last: previous
+  'last#2': final
+  so: degree
+  'so#4': so
+  that: conjunction
+  'that#3': that
+  'that#6': that
+  sound: seem
+  do: auxiliary
+  play: music
+  at: time
+  end: noun
+  lose: not_have
+  one: number
+  miss: miss
+  get: arrive
+  walk: verb
+  take: time
+  in: in
+  go: go
+
+ignore: [Ben]
+
+dictation:
+  - segment: l4
+    before: It was so
+    answer: crowded
+    after: that I couldn’t move my arms.
+  - segment: l8
+    before: Yes, at the very end. I shouted so loudly that I lost my
+    answer: voice
+    after: '.'
+  - segment: l14
+    before: I’m so tired that I put
+    answer: salt
+    after: in my coffee this morning.
+
+questions:
+  - prompt: Why didn’t people sit down at the concert?
+    options:
+      - There were no chairs
+      - The band was very good
+      - It was raining
+    correct: 1
+    feedback_ok: 'Đúng: “The band was so good that nobody sat down.”'
+    feedback_wrong: Chưa đúng. Nghe lại câu trả lời đầu tiên của Ben.
+    evidence: l2
+  - prompt: How did Ben get home?
+    options:
+      - By bus
+      - By taxi
+      - On foot
+    correct: 2
+    feedback_ok: 'Đúng: “We walked. It took two hours.”'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn sau khi lỡ xe buýt.
+    evidence: l12
+  - prompt: Why did Ben put salt in his coffee?
+    options:
+      - He was very tired
+      - He likes salt
+      - It was a joke
+    correct: 0
+    feedback_ok: 'Đúng: mệt quá nên bỏ nhầm muối.'
+    feedback_wrong: Chưa đúng. Nghe lại câu cuối của Ben.
+    evidence: l14
+
+grammar:
+  - point: so-such-that
+    segment: l2
+    match: so good that
+  - point: so-such-that
+    segment: l4
+    match: so crowded that
+  - point: so-such-that
+    segment: l6
+    match: such a great night that
+    note: Có danh từ (night) → such.
+  - point: so-such-that
+    segment: l8
+    match: so loudly that
+    note: so + trạng từ + that.
+  - point: so-such-that
+    segment: l10
+    match: such a long concert that
+  - point: so-such-that
+    segment: l14
+    match: so tired that

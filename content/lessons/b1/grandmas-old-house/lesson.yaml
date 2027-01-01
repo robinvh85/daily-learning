@@ -1,0 +1,168 @@
+# Reading lesson (day 44). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: B1
+topic: home
+title: Grandma’s Old House
+order: 44
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: My grandmother’s house is eighty years old, and last year it was in bad condition.
+    text_vi: Nhà bà tôi đã tám mươi năm tuổi, và năm ngoái nó xuống cấp lắm rồi.
+  - id: p1s2
+    paragraph: 1
+    text_en: The roof leaked, the walls were wet, and one door didn’t close.
+    text_vi: Mái dột, tường ẩm, và một cánh cửa không đóng được.
+  - id: p1s3
+    paragraph: 1
+    text_en: We wanted to build a new house, but Grandma said no.
+    text_vi: Chúng tôi muốn xây nhà mới, nhưng bà không chịu.
+  - id: p2s1
+    paragraph: 2
+    text_en: So we had the roof repaired first.
+    text_vi: Vậy nên trước tiên chúng tôi thuê người sửa mái.
+  - id: p2s2
+    paragraph: 2
+    text_en: Then we had the walls painted the same blue as before.
+    text_vi: Rồi chúng tôi thuê sơn lại tường đúng màu xanh như trước.
+  - id: p2s3
+    paragraph: 2
+    text_en: My father wanted to fix the lights himself, but my mother had them fixed by an electrician.
+    text_vi: Bố tôi muốn tự sửa đèn, nhưng mẹ tôi gọi thợ điện đến sửa.
+  - id: p2s4
+    paragraph: 2
+    text_en: That was a good idea, because Dad once turned off the whole street.
+    text_vi: Đó là ý hay, vì bố từng làm mất điện cả con phố.
+  - id: p3s1
+    paragraph: 3
+    text_en: Not everything is new.
+    text_vi: Không phải cái gì cũng mới.
+  - id: p3s2
+    paragraph: 3
+    text_en: Grandma had her old wooden table cleaned, and she had my grandfather’s clock repaired.
+    text_vi: Bà nhờ người làm sạch chiếc bàn gỗ cũ, và đem sửa chiếc đồng hồ của ông.
+  - id: p3s3
+    paragraph: 3
+    text_en: Nobody had heard it for twenty years.
+    text_vi: Hai mươi năm rồi không ai nghe thấy tiếng nó.
+  - id: p4s1
+    paragraph: 4
+    text_en: When the house was ready, we had a family photo taken in front of it.
+    text_vi: Khi nhà xong, chúng tôi thuê chụp một tấm ảnh gia đình trước nhà.
+  - id: p4s2
+    paragraph: 4
+    text_en: Everyone was smiling except Grandma.
+    text_vi: Ai cũng cười, trừ bà.
+  - id: p4s3
+    paragraph: 4
+    text_en: “What’s wrong?” I asked.
+    text_vi: “Có chuyện gì vậy bà?” tôi hỏi.
+  - id: p5s1
+    paragraph: 5
+    text_en: “I wanted to have my hair cut first,” she said.
+    text_vi: “Bà muốn đi cắt tóc trước đã,” bà nói.
+  - id: p5s2
+    paragraph: 5
+    text_en: So the next day, we had the photo taken again.
+    text_vi: Thế là hôm sau, chúng tôi chụp lại.
+
+focus_words: [condition, roof, leak, electrician, wooden, clock, except, hair]
+
+senses:
+  be: linking
+  last: previous
+  in: in
+  one: number
+  close: stop_open
+  to: infinitive
+  so: so
+  have: causative
+  'have#6': auxiliary
+  first: adverb
+  then: then
+  as: comparison
+  by: agent
+  that: that
+  once: formerly
+  her: her
+  clean: verb
+  for: duration
+  take: photo
+  next: following
+
+ignore: []
+
+questions:
+  - prompt: What did the family want to do at first?
+    options:
+      - Sell the house
+      - Build a new house
+      - Paint the house green
+    correct: 1
+    feedback_ok: 'Đúng: “We wanted to build a new house.”'
+    feedback_wrong: Chưa đúng. Đọc câu cuối của đoạn 1.
+    evidence: p1s3
+  - prompt: Who fixed the lights?
+    options:
+      - An electrician
+      - The writer’s father
+      - The writer’s mother
+    correct: 0
+    feedback_ok: 'Đúng: mẹ gọi thợ điện đến sửa.'
+    feedback_wrong: Chưa đúng. Đọc câu thứ ba của đoạn 2.
+    evidence: p2s3
+  - prompt: Why didn’t the mother want Dad to fix the lights?
+    options:
+      - He was too busy
+      - He was on vacation
+      - He had made a big mistake before
+    correct: 2
+    feedback_ok: 'Đúng: bố từng làm mất điện cả con phố.'
+    feedback_wrong: Chưa đúng. Đọc câu cuối của đoạn 2.
+    evidence: p2s4
+  - prompt: What is special about the clock?
+    options:
+      - It is new
+      - It works again after many years
+      - Grandma bought it last year
+    correct: 1
+    feedback_ok: 'Đúng: hai mươi năm rồi không ai nghe thấy tiếng nó.'
+    feedback_wrong: Chưa đúng. Đọc đoạn 3.
+    evidence: p3s3
+  - prompt: Why did they take the photo again?
+    options:
+      - The photo was too dark
+      - Someone was missing
+      - Grandma wanted a haircut first
+    correct: 2
+    feedback_ok: 'Đúng: “I wanted to have my hair cut first.”'
+    feedback_wrong: Chưa đúng. Đọc đoạn cuối.
+    evidence: p5s1
+
+grammar:
+  - point: have-something-done
+    segment: p2s1
+    match: had the roof repaired
+    note: Thợ sửa, không phải chúng tôi tự sửa.
+  - point: have-something-done
+    segment: p2s2
+    match: had the walls painted
+  - point: have-something-done
+    segment: p2s3
+    match: had them fixed by
+    note: 'So với “fix the lights himself”: tự sửa.'
+  - point: have-something-done
+    segment: p3s2
+    match: had her old wooden table cleaned … had my grandfather's clock repaired
+  - point: have-something-done
+    segment: p4s1
+    match: had a family photo taken
+  - point: have-something-done
+    segment: p5s1
+    match: have my hair cut
+    note: 'cut: V3 giống nguyên mẫu.'
+  - point: have-something-done
+    segment: p5s2
+    match: had the photo taken

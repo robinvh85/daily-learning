@@ -1,0 +1,13 @@
+lemma: electrician
+ipa_us: /ɪˌlekˈtrɪʃn/
+cefr: B1
+oxford3000: false
+forms: [electricians]
+senses:
+  - key: electrician
+    pos: noun
+    vi: thợ điện
+    en: a person whose job is to repair lights and electrical machines
+    collocations: [call an electrician]
+    example: The electrician fixed the lights in an hour.
+status: draft

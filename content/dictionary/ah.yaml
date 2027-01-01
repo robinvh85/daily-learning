@@ -1,0 +1,11 @@
+lemma: ah
+ipa_us: /ɑː/
+cefr: A1
+oxford3000: false
+senses:
+  - key: ah
+    pos: exclamation
+    vi: à, ồ (khi vừa hiểu ra hoặc ngạc nhiên)
+    en: used when you understand something or are surprised
+    example: Ah, now I see the problem.
+status: draft

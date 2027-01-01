@@ -1,0 +1,13 @@
+lemma: leash
+ipa_us: /liːʃ/
+cefr: B2
+oxford3000: false
+forms: [leashes]
+senses:
+  - key: leash
+    pos: noun
+    vi: dây dắt (chó)
+    en: a long piece of leather or rope for holding a dog
+    collocations: [on a leash, a dog leash]
+    example: Please keep your dog on a leash.
+status: draft

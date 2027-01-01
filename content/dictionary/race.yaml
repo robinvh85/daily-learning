@@ -1,0 +1,13 @@
+lemma: race
+ipa_us: /reɪs/
+cefr: A2
+oxford3000: true
+forms: [races]
+senses:
+  - key: race
+    pos: noun
+    vi: cuộc đua
+    en: a competition to see who is the fastest
+    collocations: [win a race, run a race]
+    example: He won the race.
+status: draft

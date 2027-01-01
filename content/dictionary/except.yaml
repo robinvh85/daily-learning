@@ -1,0 +1,12 @@
+lemma: except
+ipa_us: /ɪkˈsept/
+cefr: A2
+oxford3000: true
+senses:
+  - key: except
+    pos: preposition
+    vi: trừ, ngoại trừ
+    en: not including
+    collocations: [everyone except me, except Sunday]
+    example: The shop is open every day except Monday.
+status: draft

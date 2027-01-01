@@ -1,0 +1,170 @@
+# Listening lesson (day 37). Original dialogue, en-US voices A/B.
+# A = Airport staff. B = A passenger.
+kind: listening
+level: B1
+topic: travel
+title: At the Information Desk
+order: 37
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: Good afternoon. How can I help you?
+    text_vi: Xin chào. Tôi giúp gì được cho anh?
+  - id: l2
+    speaker: B
+    text_en: Hello. Could you tell me where gate 24 is?
+    text_vi: Chào cô. Cô cho tôi hỏi cửa 24 ở đâu?
+  - id: l3
+    speaker: A
+    text_en: Sure. Go past the shops and turn left.
+    text_vi: Vâng. Anh đi qua dãy cửa hàng rồi rẽ trái.
+  - id: l4
+    speaker: B
+    text_en: Thank you. Do you know how long it takes?
+    text_vi: Cảm ơn cô. Cô có biết đi mất bao lâu không?
+  - id: l5
+    speaker: A
+    text_en: About ten minutes on foot.
+    text_vi: Khoảng mười phút đi bộ.
+  - id: l6
+    speaker: B
+    text_en: And do you know if the flight to Singapore is on time?
+    text_vi: Cô có biết chuyến bay đi Singapore có đúng giờ không?
+  - id: l7
+    speaker: A
+    text_en: Let me check. I’m afraid it will be an hour late.
+    text_vi: Để tôi kiểm tra. Rất tiếc, chuyến bay sẽ trễ một tiếng.
+  - id: l8
+    speaker: B
+    text_en: Oh. Can you tell me why it’s late?
+    text_vi: Ồ. Cô cho tôi biết vì sao trễ được không?
+  - id: l9
+    speaker: A
+    text_en: There’s a storm over the sea. Nobody knows when it will end.
+    text_vi: Ngoài biển đang có bão. Không ai biết khi nào bão tan.
+  - id: l10
+    speaker: B
+    text_en: I see. I wonder if I can change my seat, too.
+    text_vi: Tôi hiểu rồi. Không biết tôi có đổi chỗ ngồi được không.
+  - id: l11
+    speaker: A
+    text_en: You need to ask the airline about that.
+    text_vi: Chuyện đó anh cần hỏi hãng bay.
+  - id: l12
+    speaker: B
+    text_en: Could you tell me which counter I should go to?
+    text_vi: Cô cho tôi hỏi tôi nên đến quầy nào?
+  - id: l13
+    speaker: A
+    text_en: Counter 12, next to the bookstore.
+    text_vi: Quầy 12, cạnh hiệu sách.
+  - id: l14
+    speaker: B
+    text_en: One last question. Do you know where I can get a good cup of coffee?
+    text_vi: Một câu cuối thôi. Cô có biết chỗ nào có cà phê ngon không?
+  - id: l15
+    speaker: A
+    text_en: Yes! Upstairs. I go there every day.
+    text_vi: Có chứ! Trên lầu. Ngày nào tôi cũng lên đó.
+
+focus_words: [gate, flight, storm, wonder, seat, airline, counter, bookstore]
+
+senses:
+  could: request
+  where: where
+  be: linking
+  go: go
+  do: auxiliary
+  take: time
+  about: topic
+  'about#1': approximately
+  to: infinitive
+  'to#1': direction
+  'to#3': direction
+  over: above
+  end: verb
+  see: understand
+  change: verb
+  too: also
+  that: that
+  which: which
+  one: number
+  last: final
+  get: obtain
+
+ignore: [Singapore]
+
+dictation:
+  - segment: l3
+    before: Sure. Go past the
+    answer: shops
+    after: and turn left.
+  - segment: l9
+    before: There’s a
+    answer: storm
+    after: over the sea. Nobody knows when it will end.
+  - segment: l11
+    before: You need to ask the
+    answer: airline
+    after: about that.
+
+questions:
+  - prompt: Why is the flight late?
+    options:
+      - The plane is broken
+      - There is a storm
+      - The passengers are late
+    correct: 1
+    feedback_ok: 'Đúng: “There’s a storm over the sea.”'
+    feedback_wrong: Chưa đúng. Nghe lại lý do chuyến bay trễ.
+    evidence: l9
+  - prompt: Who can help the passenger change his seat?
+    options:
+      - The airline
+      - The woman at the desk
+      - The bookstore staff
+    correct: 0
+    feedback_ok: 'Đúng: “You need to ask the airline about that.”'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn nói về chỗ ngồi.
+    evidence: l11
+  - prompt: Where is the coffee shop?
+    options:
+      - Near gate 24
+      - Next to the bookstore
+      - Upstairs
+    correct: 2
+    feedback_ok: 'Đúng: quán cà phê ở trên lầu.'
+    feedback_wrong: Chưa đúng. Nghe lại câu cuối.
+    evidence: l15
+
+grammar:
+  - point: indirect-questions
+    segment: l2
+    match: Could you tell me where gate 24 is
+    note: 'Trực tiếp: “Where is gate 24?”'
+  - point: indirect-questions
+    segment: l4
+    match: Do you know how long it takes
+    note: 'Trực tiếp: “How long does it take?” → bỏ does.'
+  - point: indirect-questions
+    segment: l6
+    match: do you know if the flight … is
+    note: Câu hỏi có / không → if.
+  - point: indirect-questions
+    segment: l8
+    match: Can you tell me why it's late
+  - point: indirect-questions
+    segment: l9
+    match: knows when it will end
+    note: 'S + will, không đảo: không viết “when will it end”.'
+  - point: indirect-questions
+    segment: l10
+    match: I wonder if I can
+    note: 'I wonder if…: cách hỏi khéo.'
+  - point: indirect-questions
+    segment: l12
+    match: which counter I should go to
+  - point: indirect-questions
+    segment: l14
+    match: Do you know where I can get

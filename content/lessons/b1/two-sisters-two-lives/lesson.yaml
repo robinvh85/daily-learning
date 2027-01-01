@@ -1,0 +1,171 @@
+# Reading lesson (day 40). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: B1
+topic: family
+title: Two Sisters, Two Lives
+order: 40
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: My sister Linh lives in a city of nine million people, and I live in a town with one traffic light.
+    text_vi: Chị Linh của tôi sống ở thành phố chín triệu dân, còn tôi sống ở một thị trấn có đúng một cột đèn giao thông.
+  - id: p1s2
+    paragraph: 1
+    text_en: We are twins, but our days are not as similar as our faces.
+    text_vi: Chúng tôi là chị em sinh đôi, nhưng ngày thường của hai người không giống nhau như gương mặt.
+  - id: p2s1
+    paragraph: 2
+    text_en: My town is not as exciting as her city.
+    text_vi: Thị trấn của tôi không sôi động bằng thành phố của chị.
+  - id: p2s2
+    paragraph: 2
+    text_en: There is no movie theater, and the shops close at eight.
+    text_vi: Không có rạp chiếu phim, và cửa hàng đóng cửa lúc tám giờ.
+  - id: p2s3
+    paragraph: 2
+    text_en: But my apartment is twice as big as hers, and the air is much cleaner.
+    text_vi: Nhưng căn hộ của tôi rộng gấp đôi của chị, và không khí trong lành hơn nhiều.
+  - id: p3s1
+    paragraph: 3
+    text_en: Linh earns more money, but she doesn’t have as much free time as me.
+    text_vi: Chị Linh kiếm nhiều tiền hơn, nhưng không có nhiều thời gian rảnh bằng tôi.
+  - id: p3s2
+    paragraph: 3
+    text_en: She spends two hours a day in traffic.
+    text_vi: Mỗi ngày chị mất hai tiếng vì kẹt xe.
+  - id: p3s3
+    paragraph: 3
+    text_en: I can walk to work as quickly as she can find her helmet.
+    text_vi: Tôi đi bộ đến chỗ làm cũng nhanh bằng chị tìm ra cái mũ bảo hiểm.
+  - id: p4s1
+    paragraph: 4
+    text_en: When she visits me, she sleeps as much as a cat.
+    text_vi: Khi chị đến thăm tôi, chị ngủ nhiều như mèo.
+  - id: p4s2
+    paragraph: 4
+    text_en: When I visit her, we eat as much street food as we can.
+    text_vi: Khi tôi đến thăm chị, hai chị em ăn đồ ăn vặt vỉa hè nhiều hết mức có thể.
+  - id: p4s3
+    paragraph: 4
+    text_en: After three days, we both want to go home.
+    text_vi: Sau ba ngày, cả hai đều muốn về nhà.
+  - id: p5s1
+    paragraph: 5
+    text_en: People often ask us which life is better.
+    text_vi: Mọi người hay hỏi chúng tôi cuộc sống nào tốt hơn.
+  - id: p5s2
+    paragraph: 5
+    text_en: I think her life is as good as mine, but it is different.
+    text_vi: Tôi nghĩ cuộc sống của chị cũng tốt như của tôi, chỉ là khác nhau.
+  - id: p5s3
+    paragraph: 5
+    text_en: The important thing is that we call each other as often as possible.
+    text_vi: Điều quan trọng là chúng tôi gọi cho nhau thường xuyên nhất có thể.
+
+focus_words: [twin, similar, exciting, twice, earn, helmet, both, possible]
+
+senses:
+  in: in
+  one: number
+  be: linking
+  as: comparison
+  her: her
+  'her#3': object
+  close: stop_open
+  at: time
+  much: amount
+  'much#1': far
+  clean: adjective
+  have: own
+  spend: time
+  walk: verb
+  to: infinitive
+  'to#1': direction
+  work: workplace
+  visit: verb
+  go: go
+  which: which
+  that: conjunction
+  call: phone
+
+ignore: [Linh]
+
+questions:
+  - prompt: How are the sisters similar?
+    options:
+      - They have the same job
+      - They look the same
+      - They live in the same city
+    correct: 1
+    feedback_ok: 'Đúng: hai người là chị em sinh đôi, gương mặt giống nhau.'
+    feedback_wrong: Chưa đúng. Đọc câu thứ hai của đoạn 1.
+    evidence: p1s2
+  - prompt: What is better in the writer’s town?
+    options:
+      - The shops
+      - The movie theater
+      - The apartment size and the air
+    correct: 2
+    feedback_ok: 'Đúng: căn hộ rộng gấp đôi và không khí trong lành hơn.'
+    feedback_wrong: Chưa đúng. Đọc câu cuối của đoạn 2.
+    evidence: p2s3
+  - prompt: Who has more free time?
+    options:
+      - The writer
+      - Linh
+      - They have the same
+    correct: 0
+    feedback_ok: 'Đúng: Linh không có nhiều thời gian rảnh bằng người viết.'
+    feedback_wrong: Chưa đúng. Đọc câu đầu của đoạn 3.
+    evidence: p3s1
+  - prompt: What do they do when the writer visits Linh?
+    options:
+      - Sleep all day
+      - Eat a lot of street food
+      - Go to the movies
+    correct: 1
+    feedback_ok: 'Đúng: “We eat as much street food as we can.”'
+    feedback_wrong: Chưa đúng. Đọc đoạn 4. Ngủ nhiều là khi Linh về thăm.
+    evidence: p4s2
+  - prompt: What does the writer think about the two lives?
+    options:
+      - City life is better
+      - Town life is better
+      - Both are good in different ways
+    correct: 2
+    feedback_ok: 'Đúng: “Her life is as good as mine, but it is different.”'
+    feedback_wrong: Chưa đúng. Đọc đoạn 5.
+    evidence: p5s2
+
+grammar:
+  - point: as-as-comparison
+    segment: p1s2
+    match: not as similar as
+    note: 'not as … as: không bằng.'
+  - point: as-as-comparison
+    segment: p2s1
+    match: not as exciting as
+  - point: as-as-comparison
+    segment: p2s3
+    match: twice as big as
+    note: 'twice as … as: gấp đôi.'
+  - point: as-as-comparison
+    segment: p3s1
+    match: as much free time as
+    note: as much + danh từ không đếm được + as.
+  - point: as-as-comparison
+    segment: p3s3
+    match: as quickly as
+    note: as + trạng từ + as.
+  - point: as-as-comparison
+    segment: p4s2
+    match: as much street food as we can
+    note: 'as … as we can: hết mức có thể.'
+  - point: as-as-comparison
+    segment: p5s2
+    match: as good as
+  - point: as-as-comparison
+    segment: p5s3
+    match: as often as possible

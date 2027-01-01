@@ -1,0 +1,103 @@
+slug: passive-perfect-modals
+title: Bị động với have been, will be, must be
+title_en: Passive with present perfect and modals
+level: B1
+group: sentence
+summary: Câu bị động dùng được với nhiều thì và với động từ khuyết thiếu. Phần cuối luôn là been / be + V3.
+discover:
+  question:
+    '"Everything has been changed", "a playground will be built", "trash must be taken home".
+    Phần nào giống nhau trong cả ba câu?'
+  answer: Đều có be (been hoặc be) + V3. Chỉ phần đứng trước thay đổi - has, will, must.
+form:
+  - label: Hiện tại hoàn thành
+    pattern: S + have / has + been + V3
+    example: The walls have been painted.
+  - label: Tương lai
+    pattern: S + will be + V3
+    example: A new school will be built.
+  - label: Động từ khuyết thiếu
+    pattern: S + can / must / should + be + V3
+    example: Dogs must be kept outside.
+  - label: Phủ định
+    pattern: S + haven't been / won't be / can't be + V3
+    example: The work hasn't been finished.
+  - label: Nghi vấn
+    pattern: Have / Will / Can + S + (been / be) + V3?
+    example: When will it be fixed?
+usage:
+  - Việc đã được làm, kết quả còn thấy - The cars have been taken away.
+  - Việc sẽ được làm - The package will be delivered on Thursday.
+  - Quy định và khả năng, không cần nói ai làm - Trash must be taken home. This door can't be opened.
+signals:
+  - already
+  - yet
+  - by
+  - must
+  - will
+common_mistakes:
+  - wrong: The bridge has been build.
+    right: The bridge has been built.
+    why: Sau been là V3 - build, built, built.
+  - wrong: The problem will fixed tomorrow.
+    right: The problem will be fixed tomorrow.
+    why: Bị động phải có be.
+  - wrong: Phones must turned off.
+    right: Phones must be turned off.
+    why: must + be + V3.
+exercises:
+  - type: choice
+    prompt: The elevator ___ tomorrow.
+    options:
+      - will fix
+      - will be fixed
+      - will be fixing
+    correct: 1
+    explain: Thang máy được sửa → will be + V3.
+  - type: choice
+    prompt: The report has already ___ sent.
+    options:
+      - be
+      - being
+      - been
+    correct: 2
+    explain: has + been + V3.
+  - type: choice
+    prompt: These shoes can't ___ in the washing machine.
+    options:
+      - wash
+      - be washed
+      - been washed
+    correct: 1
+    explain: can't + be + V3.
+  - type: gap
+    prompt: Three new schools have been ___ (build) here.
+    answer: built
+    explain: have been + V3 - build, built, built.
+  - type: gap
+    prompt: This form must be ___ (send) before Friday.
+    answer: sent
+    explain: must be + V3 - send, sent, sent.
+  - type: order
+    words:
+      - by
+      - students
+      - painted
+      - the
+      - walls
+      - been
+      - have
+    answer: The walls have been painted by students.
+    explain: have been + V3 + by + người làm.
+  - type: find_error
+    sentence: The trash must taken home.
+    wrong: must taken
+    right: must be taken
+    explain: Bị động với must cần be.
+  - type: find_error
+    sentence: The old cars have been took away.
+    wrong: have been took
+    right: have been taken
+    explain: V3 của take là taken.
+detect: \b(has|have|will|can|must|should|can't|won't)\b.*\bbeen? \w+\b
+status: draft

@@ -94,6 +94,7 @@ senses:
   at: time
   that: that
   could: request
+  report: document
 
 ignore: [Ben]
 

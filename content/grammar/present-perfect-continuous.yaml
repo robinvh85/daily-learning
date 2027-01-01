@@ -1,0 +1,104 @@
+slug: present-perfect-continuous
+title: Hiện tại hoàn thành tiếp diễn
+title_en: Present perfect continuous
+level: B1
+group: tenses
+summary: Dùng cho việc bắt đầu trong quá khứ, kéo dài và vẫn đang diễn ra (hoặc vừa mới dừng). Nhấn
+  vào quá trình và khoảng thời gian.
+discover:
+  question: Các phần tô đậm đều có been + V-ing. Những việc này bắt đầu khi nào, và bây giờ còn tiếp
+    tục không?
+  answer: Chúng bắt đầu trong quá khứ và còn kéo dài tới lúc nói (for eight months, since August).
+    Công thức là have / has + been + V-ing.
+form:
+  - label: Khẳng định
+    pattern: S + have / has + been + V-ing
+    example: She has been learning English for two years.
+  - label: Phủ định
+    pattern: S + haven't / hasn't + been + V-ing
+    example: I haven't been sleeping well.
+  - label: Nghi vấn
+    pattern: Have / Has + S + been + V-ing?
+    example: Have you been waiting long?
+  - label: Hỏi bao lâu
+    pattern: How long + have / has + S + been + V-ing?
+    example: How long have you been working here?
+usage:
+  - Việc bắt đầu trong quá khứ và vẫn đang tiếp tục - He has been learning the guitar for eight
+    months.
+  - Việc vừa mới dừng, còn thấy kết quả - I'm tired because I've been running.
+  - Nhấn vào quá trình thì dùng dạng tiếp diễn (I've been reading this book); nhấn vào kết quả đã
+    xong thì dùng hiện tại hoàn thành (I've read this book).
+  - Không dùng với động từ chỉ trạng thái như know, like, have (có), be - I have known her for years.
+signals:
+  - for two hours
+  - since Monday
+  - all day
+  - how long
+common_mistakes:
+  - wrong: I am waiting for you since six o'clock.
+    right: I have been waiting for you since six o'clock.
+    why: Việc kéo dài từ quá khứ tới giờ → have been + V-ing, không dùng hiện tại tiếp diễn.
+  - wrong: I have been knowing her for years.
+    right: I have known her for years.
+    why: know là động từ trạng thái, không dùng dạng V-ing.
+  - wrong: She has been work all day.
+    right: She has been working all day.
+    why: Sau been phải là V-ing.
+exercises:
+  - type: choice
+    prompt: It ___ since this morning.
+    options:
+      - is raining
+      - has been raining
+      - rains
+    correct: 1
+    explain: since this morning, mưa vẫn chưa dừng → has been raining.
+  - type: choice
+    prompt: We have been living here ___ ten years.
+    options:
+      - since
+      - for
+      - ago
+    correct: 1
+    explain: ten years là khoảng thời gian → for.
+  - type: choice
+    prompt: How long ___ you been learning English?
+    options:
+      - are
+      - do
+      - have
+    correct: 2
+    explain: How long + have + S + been + V-ing.
+  - type: gap
+    prompt: She has been ___ (talk) on the phone for an hour.
+    answer: talking
+    explain: has been + V-ing.
+  - type: gap
+    prompt: I ___ (wait) for you since five o'clock.
+    answer: have been waiting
+    accept:
+      - "'ve been waiting"
+    explain: since + việc còn kéo dài → have been + V-ing.
+  - type: order
+    words:
+      - they
+      - all
+      - afternoon
+      - been
+      - have
+      - playing
+    answer: They have been playing all afternoon.
+    explain: S + have been + V-ing + khoảng thời gian.
+  - type: find_error
+    sentence: He is working here since 2020.
+    wrong: is working
+    right: has been working
+    explain: since 2020, còn tiếp tục → has been working.
+  - type: find_error
+    sentence: I have been knowing Nam for three years.
+    wrong: have been knowing
+    right: have known
+    explain: know không dùng dạng tiếp diễn.
+detect: \b(have|has|'ve|'s)\b.*\bbeen \w+ing\b
+status: draft

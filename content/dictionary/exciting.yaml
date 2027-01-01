@@ -1,0 +1,12 @@
+lemma: exciting
+ipa_us: /ɪkˈsaɪtɪŋ/
+cefr: A1
+oxford3000: true
+senses:
+  - key: exciting
+    pos: adjective
+    vi: sôi động, thú vị
+    en: making you feel very interested and happy
+    collocations: [an exciting game, exciting news]
+    example: The last part of the movie was exciting.
+status: draft

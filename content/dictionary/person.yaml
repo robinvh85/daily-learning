@@ -1,0 +1,13 @@
+lemma: person
+ipa_us: /ˈpɜːrsn/
+cefr: A1
+oxford3000: true
+forms: [persons]
+senses:
+  - key: person
+    pos: noun
+    vi: người
+    en: one human
+    collocations: [a nice person, a shy person]
+    example: She is a very kind person.
+status: draft

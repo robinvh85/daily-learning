@@ -1,0 +1,13 @@
+lemma: prefer
+ipa_us: /prɪˈfɜːr/
+cefr: A1
+oxford3000: true
+forms: [prefers, preferred, preferring]
+senses:
+  - key: prefer
+    pos: verb
+    vi: thích … hơn
+    en: to like one thing more than another
+    collocations: [prefer tea to coffee]
+    example: I prefer tea to coffee.
+status: draft

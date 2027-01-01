@@ -1,0 +1,12 @@
+lemma: exhausted
+ipa_us: /ɪɡˈzɔːstɪd/
+cefr: B1
+oxford3000: false
+senses:
+  - key: exhausted
+    pos: adjective
+    vi: mệt lử, kiệt sức
+    en: very tired
+    collocations: [feel exhausted, completely exhausted]
+    example: After the long trip, we were exhausted.
+status: draft

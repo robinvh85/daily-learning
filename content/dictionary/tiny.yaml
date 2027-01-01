@@ -1,0 +1,13 @@
+lemma: tiny
+ipa_us: /ˈtaɪni/
+cefr: A2
+oxford3000: true
+forms: [tinier, tiniest]
+senses:
+  - key: tiny
+    pos: adjective
+    vi: bé xíu
+    en: very small
+    collocations: [a tiny room, tiny hands]
+    example: The baby has tiny feet.
+status: draft

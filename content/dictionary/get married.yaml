@@ -1,0 +1,14 @@
+lemma: get married
+ipa_us: /ˌɡet ˈmærid/
+cefr: A2
+oxford3000: false
+is_phrase: true
+forms: [gets married, got married, getting married]
+senses:
+  - key: get_married
+    pos: phrase
+    vi: kết hôn, cưới
+    en: to become husband and wife
+    collocations: [get married in October]
+    example: My cousin got married last year.
+status: draft

@@ -1,0 +1,13 @@
+lemma: beginner
+ipa_us: /bɪˈɡɪnər/
+cefr: A2
+oxford3000: false
+forms: [beginners]
+senses:
+  - key: beginner
+    pos: noun
+    vi: người mới bắt đầu
+    en: a person who is starting to learn something
+    collocations: [a class for beginners, a complete beginner]
+    example: This swimming class is for beginners.
+status: draft

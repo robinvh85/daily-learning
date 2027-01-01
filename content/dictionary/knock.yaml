@@ -1,0 +1,13 @@
+lemma: knock
+ipa_us: /nɑːk/
+cefr: A2
+oxford3000: true
+forms: [knocks, knocked, knocking]
+senses:
+  - key: knock
+    pos: verb
+    vi: gõ (cửa)
+    en: to hit a door so that someone opens it
+    collocations: [knock on the door]
+    example: Please knock before you come in.
+status: draft

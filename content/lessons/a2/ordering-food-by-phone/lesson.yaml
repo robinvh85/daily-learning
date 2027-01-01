@@ -87,6 +87,7 @@ senses:
   drink: drink
   that: that
   free: no_cost
+  over: more_than
 
 ignore: [Golden Bowl, Maple]
 

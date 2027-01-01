@@ -1,0 +1,13 @@
+lemma: lady
+ipa_us: /ˈleɪdi/
+cefr: A2
+oxford3000: true
+forms: [ladies]
+senses:
+  - key: lady
+    pos: noun
+    vi: bà, quý bà, người phụ nữ
+    en: a polite word for a woman
+    collocations: [an old lady, a young lady]
+    example: An old lady helped me find the bus stop.
+status: draft

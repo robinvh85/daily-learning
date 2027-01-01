@@ -1,0 +1,13 @@
+lemma: path
+ipa_us: /pæθ/
+cefr: B1
+oxford3000: true
+forms: [paths]
+senses:
+  - key: path
+    pos: noun
+    vi: lối mòn, đường nhỏ
+    en: a small way that people walk on
+    collocations: [follow the path, a path through the park]
+    example: The path goes down to the river.
+status: draft

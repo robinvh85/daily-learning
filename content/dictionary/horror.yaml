@@ -1,0 +1,12 @@
+lemma: horror
+ipa_us: /ˈhɔːrər/
+cefr: B1
+oxford3000: true
+senses:
+  - key: horror
+    pos: noun
+    vi: '(phim, truyện) kinh dị'
+    en: a kind of movie or story that makes people afraid
+    collocations: [a horror movie, a horror story]
+    example: I can’t sleep after a horror movie.
+status: draft

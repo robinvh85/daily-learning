@@ -1,0 +1,13 @@
+lemma: thief
+ipa_us: /θiːf/
+cefr: A2
+oxford3000: true
+forms: [thieves]
+senses:
+  - key: thief
+    pos: noun
+    vi: kẻ trộm
+    en: a person who takes things that belong to other people
+    collocations: [catch a thief, a car thief]
+    example: The thief took my phone.
+status: draft

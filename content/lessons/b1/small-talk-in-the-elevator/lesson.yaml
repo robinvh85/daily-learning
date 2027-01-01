@@ -1,0 +1,174 @@
+# Reading lesson (day 36). Original text, first person.
+# One segment per sentence; `paragraph` groups sentences into paragraphs (1-based).
+kind: reading
+level: B1
+topic: daily-life
+title: Small Talk in the Elevator
+order: 36
+
+segments:
+  - id: p1s1
+    paragraph: 1
+    text_en: I am a shy person, and I used to hate elevators.
+    text_vi: Tôi là người nhút nhát, và trước đây tôi rất ghét thang máy.
+  - id: p1s2
+    paragraph: 1
+    text_en: You can’t run away from people in an elevator, can you?
+    text_vi: Trong thang máy thì đâu chạy trốn mọi người được, đúng không?
+  - id: p1s3
+    paragraph: 1
+    text_en: So I always looked at my phone and said nothing.
+    text_vi: Nên lúc nào tôi cũng nhìn điện thoại và không nói gì.
+  - id: p2s1
+    paragraph: 2
+    text_en: One morning, an old man from the tenth floor smiled at me.
+    text_vi: Một buổi sáng, một ông cụ ở tầng mười mỉm cười với tôi.
+  - id: p2s2
+    paragraph: 2
+    text_en: “It’s hot today, isn’t it?” he said.
+    text_vi: “Hôm nay nóng nhỉ?” ông nói.
+  - id: p2s3
+    paragraph: 2
+    text_en: “Yes, it is,” I answered, and my face turned red.
+    text_vi: “Vâng ạ,” tôi đáp, và mặt tôi đỏ lên.
+  - id: p2s4
+    paragraph: 2
+    text_en: That was our whole conversation.
+    text_vi: Cả cuộc trò chuyện chỉ có vậy.
+  - id: p3s1
+    paragraph: 3
+    text_en: The next day, he tried again.
+    text_vi: Hôm sau, ông lại thử lần nữa.
+  - id: p3s2
+    paragraph: 3
+    text_en: “You work at the hospital, don’t you?” he asked.
+    text_vi: “Cháu làm ở bệnh viện phải không?” ông hỏi.
+  - id: p3s3
+    paragraph: 3
+    text_en: He had seen my uniform.
+    text_vi: Ông đã nhìn thấy đồng phục của tôi.
+  - id: p3s4
+    paragraph: 3
+    text_en: I told him about my job, and the ride suddenly felt very short.
+    text_vi: Tôi kể cho ông nghe về công việc, và bỗng thấy chuyến thang máy thật ngắn.
+  - id: p4s1
+    paragraph: 4
+    text_en: After that, I started to practice.
+    text_vi: Sau đó, tôi bắt đầu tập.
+  - id: p4s2
+    paragraph: 4
+    text_en: “Your dog is getting big, isn’t he?” I said to a woman on the fifth floor.
+    text_vi: “Chó nhà chị lớn nhanh nhỉ?” tôi nói với một chị ở tầng năm.
+  - id: p4s3
+    paragraph: 4
+    text_en: “You haven’t tried the new bakery, have you?” I asked a student.
+    text_vi: “Em chưa thử tiệm bánh mới phải không?” tôi hỏi một bạn sinh viên.
+  - id: p4s4
+    paragraph: 4
+    text_en: People almost always smiled and answered.
+    text_vi: Hầu như ai cũng mỉm cười và trả lời.
+  - id: p5s1
+    paragraph: 5
+    text_en: A small question isn’t difficult, is it?
+    text_vi: Một câu hỏi nhỏ đâu có khó, đúng không?
+  - id: p5s2
+    paragraph: 5
+    text_en: Now I know eleven neighbors, and the elevator is my favorite place in the building.
+    text_vi: Giờ tôi quen mười một người hàng xóm, và thang máy là nơi tôi thích nhất trong tòa nhà.
+
+focus_words: [shy, hate, elevator, smile, conversation, uniform, ride, practice]
+
+senses:
+  be: linking
+  'be#4': auxiliary
+  in: in
+  so: so
+  one: number
+  floor: level
+  at: place
+  answer: answer
+  turn: become
+  that: that
+  next: following
+  work: work
+  have: auxiliary
+  see: see
+  about: topic
+  ride: noun
+  to: infinitive
+  'to#2': recipient
+  get: become
+  on: place
+
+ignore: []
+
+questions:
+  - prompt: Why did the writer hate elevators?
+    options:
+      - They were too slow
+      - The writer was too shy to talk to people
+      - They were always broken
+    correct: 1
+    feedback_ok: 'Đúng: người viết nhút nhát và không muốn phải nói chuyện.'
+    feedback_wrong: Chưa đúng. Đọc đoạn 1.
+    evidence: p1s1
+  - prompt: What was the first conversation about?
+    options:
+      - The weather
+      - The writer’s job
+      - The old man’s dog
+    correct: 0
+    feedback_ok: 'Đúng: “It’s hot today, isn’t it?”'
+    feedback_wrong: Chưa đúng. Đọc đoạn 2.
+    evidence: p2s2
+  - prompt: How did the old man know about the writer’s job?
+    options:
+      - The writer told him
+      - A neighbor told him
+      - He saw the writer’s uniform
+    correct: 2
+    feedback_ok: 'Đúng: “He had seen my uniform.”'
+    feedback_wrong: Chưa đúng. Đọc đoạn 3.
+    evidence: p3s3
+  - prompt: What did the writer do after that?
+    options:
+      - Used the stairs
+      - Started asking neighbors small questions
+      - Moved to the fifth floor
+    correct: 1
+    feedback_ok: 'Đúng: người viết tập hỏi những câu nhỏ.'
+    feedback_wrong: Chưa đúng. Đọc đoạn 4.
+    evidence: p4s1
+  - prompt: How does the writer feel about the elevator now?
+    options:
+      - It is a great place to meet people
+      - It is still a bad place
+      - It is too crowded
+    correct: 0
+    feedback_ok: 'Đúng: thang máy giờ là nơi người viết thích nhất trong tòa nhà.'
+    feedback_wrong: Chưa đúng. Đọc câu cuối.
+    evidence: p5s2
+
+grammar:
+  - point: question-tags
+    segment: p1s2
+    match: can't … can you
+    note: Câu phủ định (can't) → đuôi khẳng định (can you).
+  - point: question-tags
+    segment: p2s2
+    match: It's … isn't it
+    note: Câu khẳng định (It's) → đuôi phủ định (isn't it).
+  - point: question-tags
+    segment: p3s2
+    match: You work … don't you
+    note: "Động từ thường ở hiện tại → mượn do: don't you."
+  - point: question-tags
+    segment: p4s2
+    match: is getting … isn't he
+  - point: question-tags
+    segment: p4s3
+    match: haven't tried … have you
+    note: haven't → have you.
+  - point: question-tags
+    segment: p5s1
+    match: isn't … is it

@@ -1,0 +1,13 @@
+lemma: son
+ipa_us: /sʌn/
+cefr: A1
+oxford3000: true
+forms: [sons]
+senses:
+  - key: son
+    pos: noun
+    vi: con trai
+    en: a male child of a parent
+    collocations: [my son, a young son]
+    example: Their son is five years old.
+status: draft

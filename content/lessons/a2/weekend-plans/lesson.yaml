@@ -98,6 +98,7 @@ senses:
   her#2: object # "a gift for her"
   her#3: object # "buy her a nice bag"
   clean: verb
+  ride: ride
 
 ignore: [Vy]
 

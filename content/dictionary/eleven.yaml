@@ -1,0 +1,12 @@
+lemma: eleven
+ipa_us: /ɪˈlevn/
+cefr: A1
+oxford3000: true
+senses:
+  - key: eleven
+    pos: number
+    vi: mười một
+    en: the number 11
+    collocations: ["eleven o'clock"]
+    example: He goes to bed at eleven.
+status: draft

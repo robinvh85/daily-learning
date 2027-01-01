@@ -1,0 +1,14 @@
+lemma: post office
+ipa_us: /ˈpoʊst ˌɔːfɪs/
+cefr: A1
+oxford3000: false
+is_phrase: true
+forms: [post offices]
+senses:
+  - key: post_office
+    pos: noun
+    vi: bưu điện
+    en: a place where you can send letters and packages
+    collocations: [go to the post office]
+    example: The post office closes at five.
+status: draft

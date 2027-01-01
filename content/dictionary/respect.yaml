@@ -1,0 +1,13 @@
+lemma: respect
+ipa_us: /rɪˈspekt/
+cefr: B1
+oxford3000: true
+forms: [respects, respected, respecting]
+senses:
+  - key: respect
+    pos: verb
+    vi: tôn trọng
+    en: to treat someone or something in a careful and polite way
+    collocations: [respect the rules, respect your parents]
+    example: You should respect other people’s time.
+status: draft

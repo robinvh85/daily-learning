@@ -1,0 +1,14 @@
+lemma: would rather
+ipa_us: /wʊd ˈræðər/
+cefr: B1
+oxford3000: false
+is_phrase: true
+forms: ["I'd rather", "you'd rather", would you rather]
+senses:
+  - key: would_rather
+    pos: phrase
+    vi: thà … hơn, thích … hơn
+    en: used to say what you prefer
+    collocations: [would rather stay, would rather not go]
+    example: I’d rather walk than take the bus.
+status: draft

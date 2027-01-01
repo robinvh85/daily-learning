@@ -1,0 +1,18 @@
+lemma: must
+ipa_us: /mʌst/
+cefr: A1
+oxford3000: true
+senses:
+  - key: obligation
+    pos: modal verb
+    vi: phải
+    en: used to say that something is necessary
+    collocations: [must go, must wear]
+    example: You must wear a helmet.
+  - key: deduction
+    pos: modal verb
+    vi: chắc là, hẳn là
+    en: used to say that you are almost sure something is true
+    collocations: [must be tired, must be wrong]
+    example: You must be hungry after that long walk.
+status: draft

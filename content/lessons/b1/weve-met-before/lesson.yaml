@@ -1,0 +1,156 @@
+# Listening lesson (day 36). Original dialogue, en-US voices A/B.
+# A = Emma. B = Sam. They meet at a coffee shop.
+kind: listening
+level: B1
+topic: daily-life
+title: We’ve Met Before, Haven’t We?
+order: 36
+
+segments:
+  - id: l1
+    speaker: A
+    text_en: Excuse me. We’ve met before, haven’t we?
+    text_vi: Xin lỗi. Mình gặp nhau rồi phải không nhỉ?
+  - id: l2
+    speaker: B
+    text_en: Hmm, I’m not sure. You’re a friend of Julia’s, aren’t you?
+    text_vi: Hừm, mình không chắc. Bạn là bạn của Julia đúng không?
+  - id: l3
+    speaker: A
+    text_en: Yes! I’m Emma. You were at her party last year, weren’t you?
+    text_vi: Đúng rồi! Mình là Emma. Năm ngoái bạn có dự tiệc của Julia phải không?
+  - id: l4
+    speaker: B
+    text_en: That’s right! I’m Sam. You sang that funny song, didn’t you?
+    text_vi: Đúng vậy! Mình là Sam. Bạn là người hát bài hài hước đó phải không?
+  - id: l5
+    speaker: A
+    text_en: Oh no. You don’t remember that, do you?
+    text_vi: Ôi không. Bạn không nhớ chuyện đó đấy chứ?
+  - id: l6
+    speaker: B
+    text_en: Everyone remembers it!
+    text_vi: Ai mà chẳng nhớ!
+  - id: l7
+    speaker: A
+    text_en: How embarrassing! Anyway, you live near here, don’t you?
+    text_vi: Ngượng quá! Mà thôi, bạn sống gần đây phải không?
+  - id: l8
+    speaker: B
+    text_en: No, I moved last month. I’m just visiting my brother.
+    text_vi: Không, tháng trước mình chuyển đi rồi. Mình chỉ ghé thăm anh trai thôi.
+  - id: l9
+    speaker: A
+    text_en: Julia is getting married soon, isn’t she?
+    text_vi: Julia sắp cưới rồi nhỉ?
+  - id: l10
+    speaker: B
+    text_en: Yes, in October. You’re going to the wedding, aren’t you?
+    text_vi: Ừ, tháng Mười. Bạn sẽ đi đám cưới chứ?
+  - id: l11
+    speaker: A
+    text_en: Of course. I can’t wait!
+    text_vi: Tất nhiên rồi. Mình háo hức quá!
+  - id: l12
+    speaker: B
+    text_en: You won’t sing again, will you?
+    text_vi: Bạn sẽ không hát nữa đấy chứ?
+  - id: l13
+    speaker: A
+    text_en: Well, Julia has already asked me!
+    text_vi: À thì, Julia nhờ mình rồi!
+  - id: l14
+    speaker: B
+    text_en: Then I’ll bring my camera.
+    text_vi: Vậy thì mình sẽ mang máy ảnh.
+
+focus_words: [party, funny, embarrassing, get married, wedding, can't wait, camera]
+
+senses:
+  be: linking
+  'be#2': auxiliary
+  at: place
+  her: her
+  last: previous
+  right: correct
+  that: that
+  do: auxiliary
+  visit: verb
+  in: time
+  go: go
+  to: direction
+  well: interjection
+  have: auxiliary
+  then: in_that_case
+
+ignore: [Julia, Emma, Sam]
+
+dictation:
+  - segment: l4
+    before: That’s right! I’m Sam. You sang that
+    answer: funny
+    after: song, didn’t you?
+  - segment: l8
+    before: No, I moved last month. I’m just
+    answer: visiting
+    after: my brother.
+  - segment: l10
+    before: Yes, in October. You’re going to the
+    answer: wedding
+    after: ', aren’t you?'
+
+questions:
+  - prompt: Where did Emma and Sam first meet?
+    options:
+      - At school
+      - At a wedding
+      - At Julia’s party
+    correct: 2
+    feedback_ok: 'Đúng: họ cùng dự tiệc của Julia năm ngoái.'
+    feedback_wrong: Chưa đúng. Nghe lại câu hỏi thứ hai của Emma.
+    evidence: l3
+  - prompt: Why is Sam near the coffee shop today?
+    options:
+      - He lives there
+      - He is visiting his brother
+      - He is meeting Julia
+    correct: 1
+    feedback_ok: 'Đúng: “I’m just visiting my brother.”'
+    feedback_wrong: Chưa đúng. Nghe lại đoạn hỏi về chỗ ở.
+    evidence: l8
+  - prompt: What will Emma probably do at the wedding?
+    options:
+      - Sing a song
+      - Take photos
+      - Make the cake
+    correct: 0
+    feedback_ok: 'Đúng: Julia đã nhờ Emma hát.'
+    feedback_wrong: Chưa đúng. Nghe lại ba câu cuối.
+    evidence: l13
+
+grammar:
+  - point: question-tags
+    segment: l1
+    match: We've met … haven't we
+    note: have + V3 → haven't we.
+  - point: question-tags
+    segment: l2
+    match: You're … aren't you
+  - point: question-tags
+    segment: l3
+    match: You were … weren't you
+  - point: question-tags
+    segment: l4
+    match: You sang … didn't you
+    note: Quá khứ đơn → didn't.
+  - point: question-tags
+    segment: l5
+    match: don't remember … do you
+  - point: question-tags
+    segment: l9
+    match: is getting married … isn't she
+    note: Tên người (Julia) ở đuôi đổi thành đại từ she.
+  - point: question-tags
+    segment: l12
+    match: won't … will you
+    note: won't → will you.

@@ -2,7 +2,7 @@ lemma: report
 ipa_us: /rɪˈpɔːrt/
 cefr: A2
 oxford3000: true
-forms: [reports]
+forms: [reports, reported, reporting]
 senses:
   - key: document
     pos: noun
@@ -10,4 +10,10 @@ senses:
     en: a document that gives information about something
     collocations: [write a report, a monthly report]
     example: I need to finish this report before lunch.
+  - key: verb
+    pos: verb
+    vi: báo, báo cáo (sự cố, tin tức)
+    en: to tell someone that something has happened
+    collocations: [report a problem]
+    example: Please report any problems to the front desk.
 status: reviewed

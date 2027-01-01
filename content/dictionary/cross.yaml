@@ -1,0 +1,13 @@
+lemma: cross
+ipa_us: /krɔːs/
+cefr: A2
+oxford3000: true
+forms: [crosses, crossed, crossing]
+senses:
+  - key: cross
+    pos: verb
+    vi: băng qua, đi qua
+    en: to go from one side of something to the other
+    collocations: [cross the street, cross a river]
+    example: Look both ways before you cross the street.
+status: draft

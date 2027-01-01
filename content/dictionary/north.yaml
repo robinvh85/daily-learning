@@ -1,0 +1,12 @@
+lemma: north
+ipa_us: /nɔːrθ/
+cefr: A1
+oxford3000: true
+senses:
+  - key: north
+    pos: noun
+    vi: phía bắc, miền bắc
+    en: the direction on your left when you look at the sunrise
+    collocations: [in the north, north of the city]
+    example: It is colder in the north.
+status: draft

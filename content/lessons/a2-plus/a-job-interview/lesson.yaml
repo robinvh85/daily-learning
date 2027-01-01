@@ -91,6 +91,7 @@ senses:
   leave: quit
   like: enjoy
   too: also
+  answer: answer
 
 ignore: [Tuan, Green Hotel]
 

@@ -2,7 +2,7 @@ lemma: smell
 ipa_us: /smel/
 cefr: A2
 oxford3000: true
-forms: [smells]
+forms: [smells, smelled, smelling]
 senses:
   - key: noun
     pos: noun
@@ -10,4 +10,10 @@ senses:
     en: something that you notice with your nose
     collocations: [a nice smell, the smell of coffee]
     example: I love the smell of fresh bread.
+  - key: verb
+    pos: verb
+    vi: có mùi, tỏa mùi
+    en: to have a particular smell
+    collocations: [smell good, smell like garlic]
+    example: The soup smells delicious.
 status: draft

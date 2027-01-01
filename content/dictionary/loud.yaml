@@ -1,0 +1,13 @@
+lemma: loud
+ipa_us: /laʊd/
+cefr: A2
+oxford3000: true
+forms: [louder, loudest]
+senses:
+  - key: loud
+    pos: adjective
+    vi: ồn, to (tiếng)
+    en: making a lot of noise
+    collocations: [loud music, a loud voice]
+    example: The music is too loud.
+status: draft

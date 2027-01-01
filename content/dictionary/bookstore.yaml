@@ -1,0 +1,13 @@
+lemma: bookstore
+ipa_us: /ˈbʊkstɔːr/
+cefr: A2
+oxford3000: false
+forms: [bookstores]
+senses:
+  - key: bookstore
+    pos: noun
+    vi: hiệu sách
+    en: a shop that sells books
+    collocations: [a small bookstore, at the bookstore]
+    example: I bought this novel at the bookstore.
+status: draft

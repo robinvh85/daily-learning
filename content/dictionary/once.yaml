@@ -1,0 +1,18 @@
+lemma: once
+ipa_us: /wʌns/
+cefr: A1
+oxford3000: true
+senses:
+  - key: one_time
+    pos: adverb
+    vi: một lần
+    en: one time
+    collocations: [once a week, once a month]
+    example: I go to the market once a week.
+  - key: formerly
+    pos: adverb
+    vi: từng, có lần
+    en: at some time in the past
+    collocations: [once lived here]
+    example: My uncle once worked on a boat.
+status: draft

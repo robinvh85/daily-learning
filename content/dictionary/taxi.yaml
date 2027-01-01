@@ -1,0 +1,13 @@
+lemma: taxi
+ipa_us: /ˈtæksi/
+cefr: A1
+oxford3000: true
+forms: [taxis]
+senses:
+  - key: taxi
+    pos: noun
+    vi: taxi
+    en: a car with a driver that you pay to take you somewhere
+    collocations: [take a taxi, call a taxi]
+    example: We took a taxi to the hotel.
+status: draft

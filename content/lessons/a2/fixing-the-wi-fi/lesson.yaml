@@ -83,6 +83,7 @@ senses:
   second: unit
   call: phone
   that: that
+  color: color
 
 ignore: [Kevin]
 

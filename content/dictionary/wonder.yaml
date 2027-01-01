@@ -1,0 +1,13 @@
+lemma: wonder
+ipa_us: /ˈwʌndər/
+cefr: B1
+oxford3000: true
+forms: [wonders, wondered, wondering]
+senses:
+  - key: wonder
+    pos: verb
+    vi: tự hỏi, không biết (là)
+    en: to want to know something
+    collocations: [I wonder why, I wonder if]
+    example: I wonder where she lives.
+status: draft

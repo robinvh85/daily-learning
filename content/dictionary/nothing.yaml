@@ -1,0 +1,12 @@
+lemma: nothing
+ipa_us: /ˈnʌθɪŋ/
+cefr: A1
+oxford3000: true
+senses:
+  - key: nothing
+    pos: pronoun
+    vi: không có gì, không gì cả
+    en: not anything
+    collocations: [say nothing, nothing to do]
+    example: There is nothing in the fridge.
+status: draft

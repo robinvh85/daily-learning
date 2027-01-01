@@ -1,0 +1,13 @@
+lemma: smile
+ipa_us: /smaɪl/
+cefr: A1
+oxford3000: true
+forms: [smiles, smiled, smiling]
+senses:
+  - key: smile
+    pos: verb
+    vi: mỉm cười
+    en: to make a happy face
+    collocations: [smile at someone, smile for the camera]
+    example: She smiled and said hello.
+status: draft

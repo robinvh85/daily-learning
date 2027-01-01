@@ -1,0 +1,13 @@
+lemma: even though
+ipa_us: /ˈiːvn ðoʊ/
+cefr: B1
+oxford3000: false
+is_phrase: true
+senses:
+  - key: even_though
+    pos: conjunction
+    vi: dù, mặc dù (nhấn mạnh hơn although)
+    en: used to say that something is surprising after another fact
+    collocations: [even though it was raining]
+    example: He went to work even though he was sick.
+status: draft

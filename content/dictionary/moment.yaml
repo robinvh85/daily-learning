@@ -1,0 +1,13 @@
+lemma: moment
+ipa_us: /ˈmoʊmənt/
+cefr: A1
+oxford3000: true
+forms: [moments]
+senses:
+  - key: moment
+    pos: noun
+    vi: khoảnh khắc, một lúc ngắn
+    en: a very short time
+    collocations: [for a moment, wait a moment]
+    example: Wait a moment, please.
+status: draft

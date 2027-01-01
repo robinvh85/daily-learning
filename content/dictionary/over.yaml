@@ -9,4 +9,10 @@ senses:
     en: more than a number or amount
     collocations: [over $20, over an hour]
     example: There were over fifty people at the meeting.
+  - key: above
+    pos: preposition
+    vi: trên, phía trên
+    en: above something
+    collocations: [over the sea, over the door]
+    example: A plane flew over our house.
 status: reviewed

@@ -1,0 +1,13 @@
+lemma: seem
+ipa_us: /siːm/
+cefr: A2
+oxford3000: true
+forms: [seems, seemed, seeming]
+senses:
+  - key: seem
+    pos: verb
+    vi: có vẻ, dường như
+    en: to look or feel a particular way
+    collocations: [seem happy, seem tired]
+    example: You seem tired today.
+status: draft

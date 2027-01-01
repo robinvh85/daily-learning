@@ -1,0 +1,13 @@
+lemma: girl
+ipa_us: /ɡɜːrl/
+cefr: A1
+oxford3000: true
+forms: [girls]
+senses:
+  - key: girl
+    pos: noun
+    vi: cô bé, cô gái
+    en: a female child or young woman
+    collocations: [a little girl, a girl in my class]
+    example: The girl is reading a book.
+status: draft
