@@ -248,6 +248,7 @@
 
 .primary:hover,
 .primaryLink:hover {
+  color: #fff;
   background: var(--color-blue-hover);
 }
 
